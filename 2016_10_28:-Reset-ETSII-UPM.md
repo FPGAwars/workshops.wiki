@@ -15,6 +15,7 @@
 
 ## Resumen
 
+**Taller piloto de FPGAs libres**. Se comienza con una charla teórica de 30 minutos para dar una visión sobre el mundo de las FPGAs libres. Luego se procede a instalar desde cero todas las herramientas para trabajar con ellas: **Apio**, **Apio-ide** y **Icestudio**. Se muestran ejemplos "hola mundo" (encender leds, contadores, puertas lógicas...) para que los asistentes los sinteticen y carguen en las placas con FPGA libres: icesticks, go-board y Icezums Alhambra. El objetivo es que descubran lo fácil que es sintetizar hardware con estas herramientas
 
 ## Descargas
 
