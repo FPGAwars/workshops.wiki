@@ -9,7 +9,7 @@
 * **Organización**: Asociación de estudiantes [Reset](http://reset.etsii.upm.es)
 * **Ponente**: [Jesús Arroyo](https://github.com/Jesus89)
 * **Duración**: 2 horas
-* **Asistentes**: 
+* **Asistentes**: 10 personas
 * **Fecha**: 28 de Octubre de 2016
 * **Destacado**: Este ha sido el **Primer taller sobre FPGAs libres dado en España**, y uno de los primeros del mundo
 
