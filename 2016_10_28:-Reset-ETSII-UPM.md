@@ -6,7 +6,7 @@
 * [Transparencias en Slideshare]()
 * **Evento**: Ninguno
 * **Lugar**: []()
-* **Organización**: Reset
+* **Organización**: Asociación de estudiantes [Reset](reset.etsii.upm.es)
 * **Ponente**: []()
 * **Duración**: 2 horas
 * **Fecha**: 28 de Octubre de 2016
