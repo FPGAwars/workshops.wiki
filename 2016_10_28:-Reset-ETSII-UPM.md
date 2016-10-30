@@ -21,7 +21,7 @@
 
 | Fichero          |   Descripción  
 |------------------|----------------  
-| []()             |  Presentación. Formato LibreOffice
+| [slides.odp](https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset/presentation/slides.odp)             |  Presentación. Formato LibreOffice
 | []() | Presentación. Formato PDF       
 
 ## Fotos
