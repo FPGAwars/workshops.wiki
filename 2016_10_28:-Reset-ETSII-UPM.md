@@ -1,4 +1,63 @@
 ![](https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset/wiki/Open-fpga-tools-01.png)
 
+## Ficha
+* **Título**: Taller sobre FPGAs libres
+* **Repositorio**: [2016-10-28-Reset](https://github.com/FPGAwars/workshops/tree/master/2016-10-28-Reset)
+* [Transparencias en Slideshare]()
+* **Evento**: Ninguno
+* **Lugar**: []()
+* **Organización**: Reset
+* **Ponente**: []()
+* **Duración**: 2 horas
+* **Fecha**: 28 de Octubre de 2016
+* **Destacado**: Este ha sido el **Primer taller sobre FPGAs libres dado en España**, y uno de los primeros del mundo
+
+## Resumen
+
+
+## Descargas
+
+| Fichero          |   Descripción  
+|------------------|----------------  
+| []()             |  Presentación. Formato LibreOffice
+| []() | Presentación. Formato PDF       
+
+## Fotos
+* [Album de fotos en Google]()
+
+| [[|width=400px]] | [[|width=400px]] |
+|--------|--------|
+| [[|width=400px]] | [[|width=400px]] |
+
+## Más información
+
+* [FPGAs ICE40 de Lattice](http://www.latticesemi.com/Products/FPGAandCPLD/iCE40.aspx)
+* [Proyecto Icestorm](http://www.clifford.at/icestorm/)
+* [Repo github del icestorm](https://github.com/cliffordwolf/icestorm)
+* [APIO](https://github.com/FPGAwars/apio)
+* [APIO-ide](https://github.com/FPGAwars/apio-ide)
+* [Icestudio](https://github.com/FPGAwars/icestudio)
+* [Tarjeta entrenadora Icestick](http://www.latticesemi.com/icestick)
+* [Tarjeta entrenadora Go-board](https://www.nandland.com/blog/go-board-introduction.html)
+* [Tarjeta Entrenadora iCE40-HX8K Beakout Board](http://www.latticesemi.com/en/Products/DevelopmentBoardsAndKits/iCE40HX8KBreakoutBoard.aspx)
+* [Tarjeta Entrenadora Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
+* [Tarjeta Entrenadora Icoboard](http://icoboard.org/icoboard-1-0.html)
+* [Tarjeta Entrenadora Mystorm](https://folknologylabs.wordpress.com/2016/08/17/the-lull-before-the-storm/)
+* [Tarjeta entrenadora iCE40HX1K-EVB (Olimex)](http://iCE40HX1K-EVB/)
+* [Kicad: Herramienta libre de diseño de PCBs](http://kicad-pcb.org/)
+* [FPGAwars](http://fpgawars.github.io/)
+* [Tutorial: Diseño digital para FPGAs, con herramientas libres](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki)
+
+## Créditos
+* Proyecto Icestorm, por [Clifford Wolf](https://github.com/cliffordwolf)
+* Apio, por [Jesús Arroyo](https://github.com/Jesus89)
+* Icestudio, por [Jesús Arroyo](https://github.com/Jesus89)
+* Tarjeta Icezum Alhambra v1.1, por [Eladio Delgado](https://twitter.com/EladioDM)
+* Logo de FPGAwars, por Juanillo Pino
+
+## Agradecimientos
 TODO
+
+
+
 
