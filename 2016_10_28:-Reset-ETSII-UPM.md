@@ -23,7 +23,7 @@
 | []() | Presentación. Formato PDF       
 
 ## Fotos
-* [Album de fotos en Google]()
+* [Album de fotos en Google](https://goo.gl/photos/zwSEeadfqQMRgquS8)
 
 | [[|width=400px]] | [[|width=400px]] |
 |--------|--------|
