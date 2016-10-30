@@ -1,4 +1,4 @@
-# Workshops on libre-FPGAs
+# FPGAwars Workshops
 
 
 TODO
