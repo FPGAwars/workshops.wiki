@@ -5,10 +5,11 @@
 * **Repositorio**: [2016-10-28-Reset](https://github.com/FPGAwars/workshops/tree/master/2016-10-28-Reset)
 * [Transparencias en Slideshare]()
 * **Evento**: Ninguno
-* **Lugar**: []()
+* **Lugar**: [CEI](http://www.cei.upm.es/http://www.cei.upm.es/), Centro de Electrónica Industrial. Escuela Superior de Ingenieros Industriales (ETSII). Universidad Politécnica de Madrid (UPM)
 * **Organización**: Asociación de estudiantes [Reset](http://reset.etsii.upm.es)
-* **Ponente**: []()
+* **Ponente**: [Jesús Arroyo](https://github.com/Jesus89)
 * **Duración**: 2 horas
+* **Asistentes**: 
 * **Fecha**: 28 de Octubre de 2016
 * **Destacado**: Este ha sido el **Primer taller sobre FPGAs libres dado en España**, y uno de los primeros del mundo
 
