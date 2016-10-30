@@ -27,7 +27,7 @@
 ## Fotos
 * [Album de fotos en Google](https://goo.gl/photos/zwSEeadfqQMRgquS8)
 
-| [[|width=400px]] | [[|width=400px]] |
+| [[https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset/wiki/Open-fpga-tools-02.jpg|width=400px]] | [[https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset/wiki/Open-fpga-tools-03.jpg|width=400px]] |
 |--------|--------|
 | [[|width=400px]] | [[|width=400px]] |
 
