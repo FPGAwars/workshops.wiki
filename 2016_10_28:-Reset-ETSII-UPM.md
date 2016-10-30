@@ -21,8 +21,8 @@
 
 | Fichero          |   Descripción  
 |------------------|----------------  
-| [slides.odp](https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset/presentation/slides.odp)             |  Presentación. Formato LibreOffice
-| []() | Presentación. Formato PDF       
+| [slides.odp](https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset/presentation/slides.odp)             |  Guión de actividades. Formato LibreOffice
+| [slides.pdf](https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset/presentation/slides.pdf) | Guión de actividades. Formato PDF       
 
 ## Fotos
 * [Album de fotos en Google](https://goo.gl/photos/zwSEeadfqQMRgquS8)
@@ -30,6 +30,10 @@
 | [[|width=400px]] | [[|width=400px]] |
 |--------|--------|
 | [[|width=400px]] | [[|width=400px]] |
+
+## Conclusiones
+
+TODO
 
 ## Más información
 
