@@ -25,7 +25,7 @@
 |------------------|----------------  
 | [slides.odp](https://github.com/FPGAwars/workshops/tree/master/2016-10-28-Reset-ETSII-UPM/presentation/slides.odp)             |  Guión de actividades. Formato LibreOffice
 | [slides.pdf](https://github.com/FPGAwars/workshops/tree/master/2016-10-28-Reset-ETSII-UPM/presentation/slides.pdf) | Guión de actividades. Formato PDF       
-| [Transparencias de introducción](https://jesus89.github.io/slides/#/) (on-line) | 
+| [https://jesus89.github.io/slides/#/](https://jesus89.github.io/slides/#/)  | Transparencias de introducción. Disponibles on-line
 
 ## Fotos
 * [Album de fotos completo en Google](https://goo.gl/photos/bmBbDS8qXi2pRD2FA)
