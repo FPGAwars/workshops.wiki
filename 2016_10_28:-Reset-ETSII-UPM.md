@@ -30,6 +30,10 @@
 
 | [[https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset/wiki/Open-fpga-tools-02.jpg|width=400px]] | [[https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset/wiki/Open-fpga-tools-03.jpg|width=400px]] |
 |--------|--------|
+| [[https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset/wiki/Open-fpga-tools-04.jpg|width=400px]] | [[https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset/wiki/Open-fpga-tools-05.jpg|width=400px]] |
+| [[|width=400px]] | [[|width=400px]] |
+| [[|width=400px]] | [[|width=400px]] |
+| [[|width=400px]] | [[|width=400px]] |
 | [[|width=400px]] | [[|width=400px]] |
 
 ## Conclusiones
