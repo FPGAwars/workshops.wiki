@@ -36,7 +36,14 @@
 
 ## Conclusiones
 
-TODO
+Este ha sido un **taller piloto**, para empezar a recibir _feedback_ y orientar mejor los próximos talleres y documentaciones. Hay muchas cosas que mejorar todavía:
+
+* *La conexión a internet es crítica*: Todas las herramientas se han instalado por los propios asistentes. La velocidad de conexión era muy baja, lo que ha hecho que se tardase mucho tiempo en instalarlo todo.  **Propuesta de mejora**: Modificar apio/icestudio para poder hacer instalaciones en local lo más rápidamente posible. Intentar crear un pen drive con todas las herramientas en local
+
+* *La línea de comandos confunde a la gente*: Si bien la línea de comandos es muy potente y todos los usuarios de linux la usamos como algo normal, no es así percibido por la gente que está acostumbrada a Windows. Ellos perciben la línea de comandos como algo extraño y difícil de manejar. No tienen intuición. Eso complica bastante las pruebas y genera confusión entre los asistentes. **Propuesta de mejora**: Cambiar el enfoque del taller: en vez de ir de "abajo" hacia arriba (de herramientas de más bajo nivel a más alto), es preferible empezar por el alto nivel (Icestudio). Enseñar conceptos de electrónica digital usando FPGAs libres. Y luego ir bajando de nivel para enseñar las tripas y la arquitectura del stack libre.
+
+* *Para instalar los drivers en Windows hay que tener las placas de la FPGA conectadas*:  En Linux/Mac se pueden instalar los drivers rápidamente en cualquier momento, sin necesidad de tener las placas de las FPGAs, pero esto no es así en Windows. Hasta que no se conecta, no se puede instalar el driver. Esto complica la instalación, y no permite una instalación global en todos los ordenadores windows: es necesario ir uno por uno, conectando la placa e instalando los drivers.  **Propuesta de mejora**: Si en los talleres se sabe de antemano que los ordenadores son Windows, será necesario instalar los drivers antes. Si lo hace el usuario en el taller, genera problemas y retrasos. Se propone también que la instalación sea mucho más fácil: conectar la placa y ejecutar un script, para que todo se instale automáticamente sin tener que estar eligiendo drivers
+
 
 ## Más información
 
