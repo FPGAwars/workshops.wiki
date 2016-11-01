@@ -11,6 +11,7 @@
 * **Duración**: 2 horas
 * **Asistentes**: 10 personas
 * **Fecha**: 28 de Octubre de 2016
+* **Fotos**: [Juan González](https://github.com/Obijuan)
 * **Destacado**: Este ha sido el **Primer taller sobre FPGAs libres dado en España**, y uno de los primeros del mundo
 
 ## Resumen
