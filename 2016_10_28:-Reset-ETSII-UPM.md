@@ -77,7 +77,10 @@ Este ha sido un **taller piloto**, para empezar a recibir _feedback_ y orientar 
 * Logo de FPGAwars, por Juanillo Pino
 
 ## Agradecimientos
-TODO
+
+* A la asociación de estudiantes [Reset](http://reset.etsii.upm.es) por la organización del taller ¡Muchas gracias!
+* Al Centro de Electrónica Industrial ([CEI](http://www.cei.upm.es/http://www.cei.upm.es/)) de la Escuela Superior de Ingenieros de Industriales de la UPM por dejarnos sus laboratorios para poder impartir el taller. ¡Muchísimas gracias!
+ 
 
 
 
