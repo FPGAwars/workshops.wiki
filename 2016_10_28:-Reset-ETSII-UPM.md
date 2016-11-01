@@ -2,7 +2,7 @@
 
 ## Ficha
 * **Título**: Taller sobre FPGAs libres
-* **Repositorio**: [2016-10-28-Reset](https://github.com/FPGAwars/workshops/tree/master/2016-10-28-Reset)
+* **Repositorio**: [2016-10-28-Reset-ETSII-UPM](https://github.com/FPGAwars/workshops/tree/master/https://github.com/FPGAwars/workshops/tree/master/2016-10-28-Reset-ETSII-UPM)
 * [Transparencias en Slideshare]()
 * **Evento**: Ninguno
 * **Lugar**: [CEI](http://www.cei.upm.es/http://www.cei.upm.es/), Centro de Electrónica Industrial. Escuela Superior de Ingenieros Industriales (ETSII). Universidad Politécnica de Madrid (UPM)
@@ -22,11 +22,11 @@
 
 | Fichero          |   Descripción  
 |------------------|----------------  
-| [slides.odp](https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset/presentation/slides.odp)             |  Guión de actividades. Formato LibreOffice
-| [slides.pdf](https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset/presentation/slides.pdf) | Guión de actividades. Formato PDF       
+| [slides.odp](https://github.com/FPGAwars/workshops/raw/master/https://github.com/FPGAwars/workshops/tree/master/2016-10-28-Reset-ETSII-UPM/presentation/slides.odp)             |  Guión de actividades. Formato LibreOffice
+| [slides.pdf](https://github.com/FPGAwars/workshops/raw/master/https://github.com/FPGAwars/workshops/tree/master/2016-10-28-Reset-ETSII-UPM/presentation/slides.pdf) | Guión de actividades. Formato PDF       
 
 ## Fotos
-* [Album de fotos completo en Google](https://goo.gl/photos/zwSEeadfqQMRgquS8)
+* [Album de fotos completo en Google](https://goo.gl/photos/bmBbDS8qXi2pRD2FA)
 
 | [[https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset/wiki/Open-fpga-tools-02.jpg|width=400px]] | [[https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset/wiki/Open-fpga-tools-03.jpg|width=400px]] |
 |--------|--------|
@@ -36,17 +36,15 @@
 
 ## Conclusiones
 
-Este ha sido un **taller piloto**, para empezar a recibir _feedback_ y orientar mejor los próximos talleres y documentaciones. Hay muchas cosas que mejorar todavía:
+Este ha sido un **taller piloto**, para empezar a recibir _feedback_ y orientar mejor los próximos talleres y documentaciones. Éste es el feedback recibido:
 
 * **La conexión a internet es crítica**: Todas las herramientas se han instalado por los propios asistentes. La velocidad de conexión era muy baja, lo que ha hecho que se tardase mucho tiempo en instalarlo todo.  **Propuesta de mejora**: Modificar apio/icestudio para poder hacer instalaciones en local lo más rápidamente posible. Intentar crear un *pen drive* con todas las herramientas en local
 
-* **La línea de comandos confunde a la gente**: Si bien la línea de comandos es muy potente y todos los usuarios de linux la usamos como algo normal, no es así percibido por la gente que está acostumbrada a Windows. Ellos perciben la línea de comandos como algo extraño y difícil de manejar. No tienen intuición. Eso complica bastante las pruebas y genera confusión entre los asistentes. **Propuesta de mejora**: Cambiar el enfoque del taller: en vez de ir de "abajo" hacia arriba (de herramientas de más bajo nivel a más alto), es preferible empezar por el alto nivel (Icestudio). Enseñar conceptos de electrónica digital usando FPGAs libres. Y luego ir bajando de nivel para enseñar las tripas y la arquitectura del stack libre.
+* **La línea de comandos confunde a la gente**: Si bien la línea de comandos es muy potente y todos los usuarios de linux la usamos como algo normal, no es así percibido por la gente que está acostumbrada a Windows. Ellos perciben la línea de comandos como algo extraño y difícil de manejar. Eso complica bastante las pruebas y genera confusión entre los asistentes. **Propuesta de mejora**: Cambiar el enfoque del taller: en vez de ir de "abajo" hacia arriba (de herramientas de más bajo nivel a más alto), es preferible empezar por el alto nivel (Icestudio). Enseñar conceptos de electrónica digital usando FPGAs libres. Y luego ir bajando de nivel para enseñar las tripas y la arquitectura del stack libre.
 
 * **Para instalar los drivers en Windows hay que tener las placas de la FPGA conectadas**:  En Linux/Mac se pueden instalar los drivers rápidamente en cualquier momento, sin necesidad de tener las placas de las FPGAs, pero esto no es así en Windows. Hasta que no se conecta, no se puede instalar el driver. Esto complica la instalación, y no permite una instalación global en todos los ordenadores windows: es necesario ir uno por uno, conectando la placa e instalando los drivers.  **Propuesta de mejora**: Si en los talleres se sabe de antemano que los ordenadores son Windows, será necesario instalar los drivers antes. Si lo hace el usuario en el taller, genera problemas y retrasos. Se propone también que la instalación sea mucho más fácil: conectar la placa y ejecutar un script, para que todo se instale automáticamente sin tener que estar eligiendo drivers
 
 * **Mucha heterogeneidad en las placas**:  Las herramientas apio/icestudio soportan muchas placas diferentes. Es importante enseñarlas en los talleres. Sin embargo, a la hora de hacer pruebas, al tener cada uno uno placa distinta no se puede dar unas instrucciones generales para todos. Y hay que ir mesa por mesa resolviendo problemas. *Propuesta de mejoras*: Empezar usando sólo un tipo de placa en el taller. Hasta ahora no se ha podido hacer poque apenas disponemos de placas con FPGAs libres. En el futuro sí que las tendremos
-
-* **¡Faltan cables!**:  No sólo es necesario llevar las placas al taller... es necesario llevar cables USB para que la gente conecte las placas. **Propuesta de mejora**: Decir a la gente que se lleve su cable del móvil (USB - micro-usb) por si acaso
 
 * **¡Cuidado con los Cables USB de alimentación!**. Hay cables USB que sólo contienen los pines de alimentación (para cargar), pero NO para comunicarse (Ej. Los cables que vienen con los power banks).  Esto provoca que no se detecte la placa y dar la sensación de que o bien la placa no funciona, o bien que no se han instalado bien las herramientas. **Propuesta de mejora**: Asegurarse de que cada asistente tiene un cable CORRECTO antes de realizar las primeras síntesis. Conviene montar un puesto de pruebas y verificar todos los cables y las placas
 
@@ -64,7 +62,7 @@ Este ha sido un **taller piloto**, para empezar a recibir _feedback_ y orientar 
 * [Tarjeta Entrenadora Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
 * [Tarjeta Entrenadora Icoboard](http://icoboard.org/icoboard-1-0.html)
 * [Tarjeta Entrenadora Mystorm](https://folknologylabs.wordpress.com/2016/08/17/the-lull-before-the-storm/)
-* [Tarjeta entrenadora iCE40HX1K-EVB (Olimex)](http://iCE40HX1K-EVB/)
+* [Tarjeta entrenadora iCE40HX1K-EVB (Olimex)](https://www.olimex.com/Products/FPGA/iCE40/iCE40HX1K-EVB/open-source-hardware)
 * [Kicad: Herramienta libre de diseño de PCBs](http://kicad-pcb.org/)
 * [FPGAwars](http://fpgawars.github.io/)
 * [Tutorial: Diseño digital para FPGAs, con herramientas libres](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki)
