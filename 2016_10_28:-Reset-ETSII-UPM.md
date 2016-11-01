@@ -38,7 +38,7 @@
 
 Este ha sido un **taller piloto**, para empezar a recibir _feedback_ y orientar mejor los próximos talleres y documentaciones. Hay muchas cosas que mejorar todavía:
 
-* **La conexión a internet es crítica**: Todas las herramientas se han instalado por los propios asistentes. La velocidad de conexión era muy baja, lo que ha hecho que se tardase mucho tiempo en instalarlo todo.  **Propuesta de mejora**: Modificar apio/icestudio para poder hacer instalaciones en local lo más rápidamente posible. Intentar crear un pen drive con todas las herramientas en local
+* **La conexión a internet es crítica**: Todas las herramientas se han instalado por los propios asistentes. La velocidad de conexión era muy baja, lo que ha hecho que se tardase mucho tiempo en instalarlo todo.  **Propuesta de mejora**: Modificar apio/icestudio para poder hacer instalaciones en local lo más rápidamente posible. Intentar crear un *pen drive* con todas las herramientas en local
 
 * **La línea de comandos confunde a la gente**: Si bien la línea de comandos es muy potente y todos los usuarios de linux la usamos como algo normal, no es así percibido por la gente que está acostumbrada a Windows. Ellos perciben la línea de comandos como algo extraño y difícil de manejar. No tienen intuición. Eso complica bastante las pruebas y genera confusión entre los asistentes. **Propuesta de mejora**: Cambiar el enfoque del taller: en vez de ir de "abajo" hacia arriba (de herramientas de más bajo nivel a más alto), es preferible empezar por el alto nivel (Icestudio). Enseñar conceptos de electrónica digital usando FPGAs libres. Y luego ir bajando de nivel para enseñar las tripas y la arquitectura del stack libre.
 
