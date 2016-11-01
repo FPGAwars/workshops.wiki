@@ -44,6 +44,11 @@ Este ha sido un **taller piloto**, para empezar a recibir _feedback_ y orientar 
 
 * **Para instalar los drivers en Windows hay que tener las placas de la FPGA conectadas**:  En Linux/Mac se pueden instalar los drivers rápidamente en cualquier momento, sin necesidad de tener las placas de las FPGAs, pero esto no es así en Windows. Hasta que no se conecta, no se puede instalar el driver. Esto complica la instalación, y no permite una instalación global en todos los ordenadores windows: es necesario ir uno por uno, conectando la placa e instalando los drivers.  **Propuesta de mejora**: Si en los talleres se sabe de antemano que los ordenadores son Windows, será necesario instalar los drivers antes. Si lo hace el usuario en el taller, genera problemas y retrasos. Se propone también que la instalación sea mucho más fácil: conectar la placa y ejecutar un script, para que todo se instale automáticamente sin tener que estar eligiendo drivers
 
+* **Mucha heterogeneidad en las placas**:  Las herramientas apio/icestudio soportan muchas placas diferentes. Es importante enseñarlas en los talleres. Sin embargo, a la hora de hacer pruebas, al tener cada uno uno placa distinta no se puede dar unas instrucciones generales para todos. Y hay que ir mesa por mesa resolviendo problemas. *Propuesta de mejoras*: Empezar usando sólo un tipo de placa en el taller. Hasta ahora no se ha podido hacer poque apenas disponemos de placas con FPGAs libres. En el futuro sí que las tendremos
+
+* **¡Faltan cables**:  No sólo es necesario llevar las placas al taller... es necesario llevar cables USB para que la gente conecte las placas. **Propuesta de mejora**: Decir a la gente que se lleve su cable del móvil (USB - micro-usb) por si acaso
+
+* **¡Cuidado con los Cables USB de alimentación!**. Hay cables USB que sólo contienen los pines de alimentación (para cargar), pero NO para comunicarse (Ej. Los cables que vienen con los power banks).  Esto provoca que no se detecte la placa y dar la sensación de que o bien la placa no funciona, o bien que no se han instalado bien las herramientas. **Propuesta de mejora**: Asegurarse de que cada asistente tiene un cable CORRECTO antes de realizar las primeras síntesis. Conviene montar un puesto de pruebas y verificar todos los cables y las placas
 
 ## Más información
 
