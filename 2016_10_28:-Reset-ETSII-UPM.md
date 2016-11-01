@@ -1,9 +1,10 @@
-![](https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset/wiki/Open-fpga-tools-01.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset-ETSII-UPM/wiki/Open-fpga-tools-01.png)
 
 ## Ficha
 * **Título**: Taller sobre FPGAs libres
-* **Repositorio**: [2016-10-28-Reset-ETSII-UPM](https://github.com/FPGAwars/workshops/tree/master/https://github.com/FPGAwars/workshops/tree/master/2016-10-28-Reset-ETSII-UPM)
-* [Transparencias en Slideshare]()
+* **Repositorio**: [2016-10-28-Reset-ETSII-UPM](https://github.com/FPGAwars/workshops/tree/master/2016-10-28-Reset-ETSII-UPM)
+* [Transparencias de la introducción](https://jesus89.github.io/slides/)
+* [Transparencias del taller](http://www.slideshare.net/JesusArroyoTorrens/20161028-reset-etsii-upm)
 * **Evento**: Ninguno
 * **Lugar**: [CEI](http://www.cei.upm.es/http://www.cei.upm.es/), Centro de Electrónica Industrial. Escuela Superior de Ingenieros Industriales (ETSII). Universidad Politécnica de Madrid (UPM)
 * **Organización**: Asociación de estudiantes [Reset](http://reset.etsii.upm.es)
@@ -22,17 +23,17 @@
 
 | Fichero          |   Descripción  
 |------------------|----------------  
-| [slides.odp](https://github.com/FPGAwars/workshops/raw/master/https://github.com/FPGAwars/workshops/tree/master/2016-10-28-Reset-ETSII-UPM/presentation/slides.odp)             |  Guión de actividades. Formato LibreOffice
-| [slides.pdf](https://github.com/FPGAwars/workshops/raw/master/https://github.com/FPGAwars/workshops/tree/master/2016-10-28-Reset-ETSII-UPM/presentation/slides.pdf) | Guión de actividades. Formato PDF       
+| [slides.odp](https://github.com/FPGAwars/workshops/tree/master/2016-10-28-Reset-ETSII-UPM/presentation/slides.odp)             |  Guión de actividades. Formato LibreOffice
+| [slides.pdf](https://github.com/FPGAwars/workshops/tree/master/2016-10-28-Reset-ETSII-UPM/presentation/slides.pdf) | Guión de actividades. Formato PDF       
 
 ## Fotos
 * [Album de fotos completo en Google](https://goo.gl/photos/bmBbDS8qXi2pRD2FA)
 
-| [[https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset/wiki/Open-fpga-tools-02.jpg|width=400px]] | [[https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset/wiki/Open-fpga-tools-03.jpg|width=400px]] |
+| [[https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset-ETSII-UPM/wiki/Open-fpga-tools-02.jpg|width=400px]] | [[https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset-ETSII-UPM/wiki/Open-fpga-tools-03.jpg|width=400px]] |
 |--------|--------|
-| [[https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset/wiki/Open-fpga-tools-04.jpg|width=400px]] | [[https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset/wiki/Open-fpga-tools-05.jpg|width=400px]] |
-| [[https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset/wiki/Open-fpga-tools-06.jpg|width=400px]] | [[https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset/wiki/Open-fpga-tools-07.jpg|width=400px]] |
-| [[https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset/wiki/Open-fpga-tools-08.jpg|width=400px]] | [[https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset/wiki/Open-fpga-tools-09.jpg|width=400px]] |
+| [[https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset-ETSII-UPM/wiki/Open-fpga-tools-04.jpg|width=400px]] | [[https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset-ETSII-UPM/wiki/Open-fpga-tools-05.jpg|width=400px]] |
+| [[https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset-ETSII-UPM/wiki/Open-fpga-tools-06.jpg|width=400px]] | [[https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset-ETSII-UPM/wiki/Open-fpga-tools-07.jpg|width=400px]] |
+| [[https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset-ETSII-UPM/wiki/Open-fpga-tools-08.jpg|width=400px]] | [[https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset-ETSII-UPM/wiki/Open-fpga-tools-09.jpg|width=400px]] |
 
 ## Conclusiones
 
