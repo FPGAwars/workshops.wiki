@@ -26,7 +26,7 @@
 | [slides.pdf](https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset/presentation/slides.pdf) | Guión de actividades. Formato PDF       
 
 ## Fotos
-* [Album de fotos en Google](https://goo.gl/photos/zwSEeadfqQMRgquS8)
+* [Album de fotos completo en Google](https://goo.gl/photos/zwSEeadfqQMRgquS8)
 
 | [[https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset/wiki/Open-fpga-tools-02.jpg|width=400px]] | [[https://github.com/FPGAwars/workshops/raw/master/2016-10-28-Reset/wiki/Open-fpga-tools-03.jpg|width=400px]] |
 |--------|--------|
