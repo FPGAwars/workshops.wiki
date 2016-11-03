@@ -22,4 +22,3 @@ Standalone:
 
 Standalone:
 * [**.apio** directory](https://github.com/FPGAwars/workshops/releases/tag/1.0.0)
-* Download **.atom** directory
