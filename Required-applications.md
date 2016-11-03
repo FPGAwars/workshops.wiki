@@ -4,7 +4,7 @@
 * [Icestudio release](https://github.com/FPGAwars/icestudio/releases/tag/0.2.2-rc)
 
 Standalone:
-* Download **.apio** directory
+* Download [**.apio** directory](https://github.com/FPGAwars/workshops/releases/tag/1.0.0)
 
 ### Apio
 
@@ -12,7 +12,7 @@ Standalone:
 * Install `pip install -U apio`
 
 Standalone:
-* Download **.apio** directory
+* Download [**.apio** directory](https://github.com/FPGAwars/workshops/releases/tag/1.0.0)
 
 ### Apio IDE
 
@@ -21,5 +21,5 @@ Standalone:
 * [Apio IDE](https://atom.io/packages/apio-ide) package
 
 Standalone:
-* Download **.apio** directory
+* [**.apio** directory](https://github.com/FPGAwars/workshops/releases/tag/1.0.0)
 * Download **.atom** directory
