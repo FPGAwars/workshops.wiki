@@ -1,4 +1,4 @@
-![]() TODO
+![](https://github.com/FPGAwars/workshops/raw/master/2016-11-05-OSHWDem16/images/workshop-oshwdem16-1.jpg)
 
 ## Ficha
 * **Título**: Taller sobre FPGAs libres
