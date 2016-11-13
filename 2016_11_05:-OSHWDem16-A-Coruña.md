@@ -77,7 +77,9 @@ Este ha sido un **taller de testing**, con unos **40 asistentes**. Ellos traían
 
 ## Agradecimientos
 
-TODO
+* A toda la gente de [BricoLabs](http://bricolabs.cc/), por la organización de la OSHWdem. ¡Muchas gracias!
+* Al [museo Domus](http://mc2coruna.org/domus/) de Coruña, lugar donde se celebró la OSHWdem. ¡Muchísimas gracias!
+* A **Alejandro Taracino** ([Alex TC](https://twitter.com/TCRobotics)), por toda su ayuda y por invitarnos a participar en la OSHWDem. ¡Muchas gracias!
 
 
 
