@@ -32,7 +32,7 @@ NOTA: el filtrado de puertos en la red Wifi (ping no disponible) ha dificultado 
 | [slides-intro](http://www.slideshare.net/JesusArroyoTorrens/20161105-oswdem16-intro)  | Transparencias de introducción.
 
 ## Fotos
-* [Album de fotos completo en Google]() TODO
+* [Album de fotos completo en Google](https://goo.gl/photos/gHqb6zMsQAeMd4fD8)
 
 ## Conclusiones
 
