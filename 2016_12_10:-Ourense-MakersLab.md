@@ -8,9 +8,9 @@
 * **Evento**: [Ourense MakersLab](http://www.lamolinera.net/agenda/ouml2016/)
 * **Lugar**: [La Molinera](http://www.lamolinera.net/), Ourense 
 * **Organización**: [La Molinera](http://www.lamolinera.net/)
-* **Ponente**: []()
+* **Ponente**: [Jesús Arroyo](https://github.com/Jesus89)
 * **Duración**: 2 horas
-* **Asistentes**: 40 personas
+* **Asistentes**: 30 personas
 * **Fecha**: 10 de Diciembre de 2016
 * **Fotos**: [Juan González](https://github.com/Obijuan)
 * **Destacado**: 
