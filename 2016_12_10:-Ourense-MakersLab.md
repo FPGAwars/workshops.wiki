@@ -2,7 +2,7 @@
 
 ## Ficha
 * **Título**: Taller sobre FPGAs libres
-* **Repositorio**: []()
+* **Repositorio**: [2016-12-10-OurenseMakersLab](https://github.com/FPGAwars/workshops/tree/master/2016-12-10-OurenseMakersLab)
 * [Transparencias de la introducción]()
 * [Transparencias del taller]()
 * **Evento**: []()
