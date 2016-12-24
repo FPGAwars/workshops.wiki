@@ -1,4 +1,4 @@
-![]()
+![](https://github.com/FPGAwars/workshops/raw/master/2016-12-10-OurenseMakersLab/images/workshop-makerslab16-1.jpg)
 
 ## Ficha
 * **Título**: Taller sobre FPGAs libres
