@@ -63,7 +63,7 @@
 * A toda la **gente de La Molinera**, por la ayuda y todo el trabajo realizado en la organización ¡Muchísimas gracias!
 * A todos **los voluntarios**, que se dejaron la piel para que todo saliese perfecto. ¡Muchísimas gracias!
 * A **César Pichel**, Director de La Molinera, por la organización de un evento como este. ¡Muchísimas gracias!
-* A **Diego Lale**, enorme maker de Ourense, por invitarnos a todos los makers a participar de este evento, y hacer que fuese una de las jornadas más épicas en las que hemos estado. Fue increible. ¡Muchísimas gracias por todo! Si tu me dices ven, lo dejo todo  :-)
+* A **Diego Lale**, enorme maker de Ourense, por invitarnos a todos los makers a participar de este evento, y hacer que fuese una de las jornadas más épicas en las que hemos estado. Fue increible. ¡Muchísimas gracias por todo! 
 
 
 
