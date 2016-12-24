@@ -27,7 +27,7 @@
 | []()  | Transparencias de introducción.
 
 ## Fotos
-* [Album de fotos completo en Google]()
+* [Album de fotos completo en Google](https://goo.gl/photos/Wtb2zCRD1D93hz4K9)
 
 ## Conclusiones
 
