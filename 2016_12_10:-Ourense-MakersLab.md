@@ -5,9 +5,9 @@
 * **Repositorio**: [2016-12-10-OurenseMakersLab](https://github.com/FPGAwars/workshops/tree/master/2016-12-10-OurenseMakersLab)
 * [Transparencias de la introducción]()
 * [Transparencias del taller]()
-* **Evento**: []()
-* **Lugar**: [](), 
-* **Organización**: [](h
+* **Evento**: [Ourense MakersLab](http://www.lamolinera.net/agenda/ouml2016/)
+* **Lugar**: [La Molinera](http://www.lamolinera.net/), Ourense 
+* **Organización**: [La Molinera](http://www.lamolinera.net/)
 * **Ponente**: []()
 * **Duración**: 2 horas
 * **Asistentes**: 40 personas
