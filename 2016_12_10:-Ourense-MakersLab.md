@@ -6,7 +6,7 @@
 * [Transparencias de la introducción]()
 * [Transparencias del taller]()
 * **Evento**: []()
-* **Lugar**: [Museo Domus](), 
+* **Lugar**: [](), 
 * **Organización**: [](h
 * **Ponente**: []()
 * **Duración**: 2 horas
