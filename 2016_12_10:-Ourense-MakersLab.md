@@ -3,8 +3,8 @@
 ## Ficha
 * **Título**: Taller sobre FPGAs libres
 * **Repositorio**: [2016-12-10-OurenseMakersLab](https://github.com/FPGAwars/workshops/tree/master/2016-12-10-OurenseMakersLab)
-* [Transparencias de la introducción]()
-* [Transparencias del taller]()
+* [Transparencias de la introducción (TODO)]()
+* [Transparencias del taller (TODO)]()
 * **Evento**: [Ourense MakersLab](http://www.lamolinera.net/agenda/ouml2016/)
 * **Lugar**: [La Molinera](http://www.lamolinera.net/), Ourense 
 * **Organización**: [La Molinera](http://www.lamolinera.net/)
@@ -13,24 +13,26 @@
 * **Asistentes**: 30 personas
 * **Fecha**: 10 de Diciembre de 2016
 * **Fotos**: [Juan González](https://github.com/Obijuan)
-* **Destacado**: 
+* **Destacado**: Este fue el III taller sobre FPGAs libres dado en España, el segundo de Galicia, y unos de los primeros en el mundo
 
 ## Resumen
 
+TODO
 
 ## Descargas
 
 | Fichero          |   Descripción  
 |------------------|----------------  
-| []()             |  Guión de actividades. Formato LibreOffice
-| []() | Guión de actividades. Formato PDF       
-| []()  | Transparencias de introducción.
+| [slides-es.odp](https://github.com/FPGAwars/workshops/raw/master/2016-12-10-OurenseMakersLab/presentation/slides-es.odp)             |  Guión de actividades. Formato LibreOffice. Castellano
+| [slides-es.pdf](https://github.com/FPGAwars/workshops/raw/master/2016-12-10-OurenseMakersLab/presentation/slides-es.pdf) | Guión de actividades. Formato PDF. Castellano       
+| [TODO]()  | Transparencias de introducción
 
 ## Fotos
 * [Album de fotos completo en Google](https://goo.gl/photos/Wtb2zCRD1D93hz4K9)
 
 ## Conclusiones
 
+TODO
 
 ## Más información
 
