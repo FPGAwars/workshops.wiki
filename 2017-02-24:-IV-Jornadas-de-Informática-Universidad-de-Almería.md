@@ -53,3 +53,8 @@ Lo que ha ocurrido, es que físicamente, el circuito que hemos hecho en **icestu
 
 Dentro de la FPGA sólo está el bit 1 y un cable que sale por el pin que está conectado directamente al led 0. El **cable amarillo es fijo**. Está en el PCB de la placa. El **cable negro** se ha generado dentro de la FPGA para conectar el 1 con el pin de salida de la FPGA
 
+## Ejercicio 1.1
+
+Encender el led 7 de la icezum Alhambra, en vez 0
+
+
