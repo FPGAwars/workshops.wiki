@@ -79,7 +79,7 @@ Si mirásemos la **FPGA** por dentro, veríamos que ahora ha aparecido **un nuev
 
 Para encender dos leds, se puede utilizar este **circuito equivalente**:
 
-![]()
+![](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/wiki/02_2_Led7-led0-cables-juntos.png)
 
 En él, el cable que llega a cada pin de salida procede del **mismo bit**. El cable que va hacia el led 7, tiene **un punto** que indica que **está conectado** al cable que llega al led 0
 
