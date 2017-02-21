@@ -30,5 +30,9 @@ TODO
 
 ## 1. **Hola mundo**: Encendiendo un led  
 
+Comenzamos haciendo un circuito **Hola mundo**, que simplemente dejará encendido el **led0** de la *Icezum Alhambra*. El circuito está formado por un bit a 1, constante, que se conecta mediante un cable al pin de salida LED0
+
+Para crearlo, seleccionamos el bit a 1 desde el menú superior: **Bit/1**. A continuación ponemos el pin de salida pinchando en **Básico/Salida**. Se nos abre una ventana nuevo donde escribimos la **etiqueta LED**, para indicar que es un pin de salida conectado a un led (pero se le puede poner como nombre el que se quiera). Por último, abrimos el desplegable del pin de salida y seleccionamos **LED0**
+
 
 
