@@ -5,5 +5,5 @@
 
 # Guión
 
-1. Hola mundo: Encendiendo un led
-1.1 Ejercicio: Encender el LED7 de la Icezum Alhambra
+1. Hola mundo: Encendiendo un led  
+1.1 Ejercicio: Encender el LED7 de la Icezum Alhambra  
