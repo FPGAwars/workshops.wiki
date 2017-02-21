@@ -90,3 +90,7 @@ Encender los **leds pares** de la Icezum Alhambra, con 4 cables **separados**
 ### Ejercicio 2.2
 
 Encender los **leds impares** de la icezum Alhambra, con 4 cables **unidos**
+
+## **Led parpadeante**. Bombeo de bits
+
+TODO
