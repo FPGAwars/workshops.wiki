@@ -2,6 +2,8 @@
 
 # FPGAwars Workshops
 
+* **2017/Feb/24**: Taller de Diseño Hardware con FPGAs libres. IV Jornadas de Informática. Universidad de Almaería ([Más información]())
+
 * **2016/Dic/10**: Taller de FPGAs libres en la Ourense MakersLab. La Molinera ([Más información](https://github.com/FPGAwars/workshops/wiki/2016_12_10:-Ourense-MakersLab))
 
 * **2016/Nov/05**: Taller de FPGAs libres en la OSHWDem16, en Coruña. Museo Domus ([Más información](https://github.com/FPGAwars/workshops/wiki/2016_11_05:-OSHWDem16-A-Coru%C3%B1a))
