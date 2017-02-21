@@ -55,6 +55,6 @@ Dentro de la FPGA sólo está el bit 1 y un cable que sale por el pin que está 
 
 ## Ejercicio 1.1
 
-Encender el led 7 de la icezum Alhambra, en vez 0
+Encender el **led 7** de la icezum Alhambra, en vez 0
 
 
