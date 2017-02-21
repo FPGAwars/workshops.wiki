@@ -45,7 +45,8 @@ Para crearlo, seleccionamos el bit a 1 desde el menú superior: **Bit/1**. A con
 
 Ahora lo vamos a **cargar en la icezum Alhambra**. Para ello conectamos la placa al USB y le damos a la opción H**erramientas / Cargar** (O directamente le datos a control-U) . Al cabo de unos segundos tendremos el led 0 encendido, y el resto apagados:
 
-FOTO
+![](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/wiki/Picture-01-hola-mundo.jpg)
+
 
 
 
