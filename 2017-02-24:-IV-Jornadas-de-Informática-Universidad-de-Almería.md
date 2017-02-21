@@ -1,7 +1,7 @@
 # Herramientas y material
 
-* Icestudio 0.3-Beta3
-* Placa Icezum Alhambra
+* [Icestudio 0.3-Beta3](https://github.com/FPGAwars/icestudio/releases/tag/0.3.0-beta3)
+* [Placa Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
 
 # Guión
 
