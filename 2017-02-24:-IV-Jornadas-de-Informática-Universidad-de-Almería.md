@@ -55,10 +55,17 @@ Dentro de la FPGA sólo está el bit 1 y un cable que sale por el pin que está 
 
 ### Ejercicio 1.1
 
-Encender el **led 7** de la icezum Alhambra, en vez 0
+Encender el **led 7** de la icezum Alhambra, en vez del 0
 
 ## 2. **Encendiendo varios leds** 
 
+En electrónica digital, los circuitos funcionan todos en **paralelo**, al mismo tiempo. Por eso, para encender 2 leds, hacemos 2 circuitos "hola mundo". Es decir, tiramos dos cables, uniendo los bits 1 con sus respectivos pines de salida
+
+Partimos del ejemplo "hola mundo". Usando el botón derecho del ratón, **seleccionamos el circuito** y le damos a la opción **Editar/Copiar** (o pulsamos control-c). A continuacion le damos a **Editar/Pegar** (o con control-V) y nos aparecerá la **copia del circuito**, que colocamos debajo.
+
+Cambiamos el desplegable del circuito inferior para cambiar **LED0** por **LED7**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/wiki/02_1_Led7-led0-cables-separados.png)
 
 
 
