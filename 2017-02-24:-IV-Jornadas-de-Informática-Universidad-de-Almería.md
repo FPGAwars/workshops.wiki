@@ -5,12 +5,15 @@
 
 # Guión
 
-1. Hola mundo: Encendiendo un led  
+1. **Hola mundo**: Encendiendo un led  
 1.1 Ejercicio: Encender el LED7 de la Icezum Alhambra  
-2. Encendiendo varios leds  
+2. **Encendiendo varios leds ** 
 2.1 Ejemplo 1: Dos cables separados  
 2.2 Ejemplo 2: Dos cables unidos  
 2.3 Ejercicio: Encender los leds pares de la Icezum Alhambra, con 4 cables separados  
-2.4 Ejercicio: Encender los leds impares de la icezum Alhambra, con 4 cables unidos  
+2.4 Ejercicio: Encender los leds impares de la icezum Alhambra, con 4 cables unidos 
+3. Led parpadeante. Bombeo de bits 
+3.3 Ejercicio: Parpadeo de todos los leds impares a la vez 
+
 
 
