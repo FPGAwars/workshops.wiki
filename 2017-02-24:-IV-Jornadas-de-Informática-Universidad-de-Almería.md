@@ -85,10 +85,8 @@ En él, el cable que llega a cada pin de salida procede del **mismo bit**. El ca
 
 ### Ejercicio 2.1
 
-Encender los leds pares de la Icezum Alhambra, con 4 cables separados  
+Encender los **leds pares** de la Icezum Alhambra, con 4 cables **separados**
 
 ### Ejercicio 2.2
 
-Encender los leds impares de la icezum Alhambra, con 4 cables unidos
-
-
+Encender los **leds impares** de la icezum Alhambra, con 4 cables **unidos**
