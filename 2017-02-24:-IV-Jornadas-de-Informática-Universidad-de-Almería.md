@@ -3,7 +3,7 @@
 * [Icestudio 0.3-Beta3](https://github.com/FPGAwars/icestudio/releases/tag/0.3.0-beta3)
 * [Placa Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
 
-# Guión
+# Contenido
 
 1. **Hola mundo**: Encendiendo un led  
 1.1 Ejercicio: Encender el LED7 de la Icezum Alhambra  
@@ -20,7 +20,15 @@
 4. **Led parpadeante**. Más rápido  
 4.1 Ejercicio: Parpadeo de bits rápido y lento. 4 lentos y 4 rápidos  
 
+TODO
 
+# Guión
+
+## Instalando la colección
+
+TODO
+
+## 1. **Hola mundo**: Encendiendo un led  
 
 
 
