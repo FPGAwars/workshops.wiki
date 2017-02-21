@@ -73,6 +73,8 @@ Cargamos el programa en la placa y vemos cómo ahora **los dos leds están encen
 
 Si mirásemos la **FPGA** por dentro, veríamos que ahora ha aparecido **un nuevo circuito** (Se dice técnicamente que la **FPGA se ha reconfigurado**):
 
+![](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/wiki/Picture-03-led0-led7-fpga.png)
+
 
 
 
