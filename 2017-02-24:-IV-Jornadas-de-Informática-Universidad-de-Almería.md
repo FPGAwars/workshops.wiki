@@ -83,11 +83,11 @@ Para encender dos leds, se puede utilizar este **circuito equivalente**:
 
 En él, el cable que llega a cada pin de salida procede del **mismo bit**. El cable que va hacia el led 7, tiene **un punto** que indica que **está conectado** al cable que llega al led 0
 
-### Ejercicio 1
+### Ejercicio 2.1
 
 Encender los leds pares de la Icezum Alhambra, con 4 cables separados  
 
-### Ejercicio 2
+### Ejercicio 2.2
 
 Encender los leds impares de la icezum Alhambra, con 4 cables unidos
 
