@@ -75,6 +75,14 @@ Si mirásemos la **FPGA** por dentro, veríamos que ahora ha aparecido **un nuev
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/wiki/Picture-03-led0-led7-fpga.png)
 
+### Ejemplo 2: Cables unidos
+
+Para encender dos leds, se puede utilizar este **circuito equivalente**:
+
+![]()
+
+En él, el cable que llega a cada pin de salida procede del **mismo bit**. El cable que va hacia el led 7, tiene **un punto** que indica que **está conectado** al cable que llega al led 0
+
 
 
 
