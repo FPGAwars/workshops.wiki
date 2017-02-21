@@ -20,6 +20,11 @@
 4. **Led parpadeante**. Más rápido  
 4.1 Ejercicio: Parpadeo de bits rápido y lento. 4 lentos y 4 rápidos  
 
+5.  
+6.  
+7.  
+...  
+
 TODO
 
 # Guión
