@@ -14,8 +14,13 @@
 2.3 Ejercicio: Encender los leds pares de la Icezum Alhambra, con 4 cables separados  
 2.4 Ejercicio: Encender los leds impares de la icezum Alhambra, con 4 cables unidos
  
-3. Led parpadeante. Bombeo de bits 
-3.3 Ejercicio: Parpadeo de todos los leds impares a la vez 
+3. **Led parpadeante**. Bombeo de bits  
+3.3 Ejercicio: Parpadeo de todos los leds impares a la vez  
+
+4. **Led parpadeante**. Más rápido  
+4.1 Ejercicio: Parpadeo de bits rápido y lento. 4 lentos y 4 rápidos  
+
+
 
 
 
