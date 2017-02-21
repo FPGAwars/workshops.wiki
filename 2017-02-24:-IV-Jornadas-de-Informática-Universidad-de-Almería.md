@@ -8,7 +8,7 @@
 1. **Hola mundo**: Encendiendo un led  
 1.1 Ejercicio: Encender el LED7 de la Icezum Alhambra  
 
-2. **Encendiendo varios leds ** 
+2. **Encendiendo varios leds** 
 2.1 Ejemplo 1: Dos cables separados  
 2.2 Ejemplo 2: Dos cables unidos  
 2.3 Ejercicio: Encender los leds pares de la Icezum Alhambra, con 4 cables separados  
