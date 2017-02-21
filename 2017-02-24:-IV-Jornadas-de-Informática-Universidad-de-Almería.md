@@ -34,5 +34,8 @@ Comenzamos haciendo un circuito **Hola mundo**, que simplemente dejará encendid
 
 Para crearlo, seleccionamos el bit a 1 desde el menú superior: **Bit/1**. A continuación ponemos el pin de salida pinchando en **Básico/Salida**. Se nos abre una ventana nuevo donde escribimos la **etiqueta LED**, para indicar que es un pin de salida conectado a un led (pero se le puede poner como nombre el que se quiera). Por último, abrimos el desplegable del pin de salida y seleccionamos **LED0**
 
+![](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/wiki/01_1_Hola_Mundo.png)
+
+
 
 
