@@ -47,7 +47,9 @@ Ahora lo vamos a **cargar en la icezum Alhambra**. Para ello conectamos la placa
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/wiki/Picture-01-hola-mundo.jpg)
 
+Lo que ha ocurrido, es que físicamente, el circuito que hemos hecho en icestudio, se ha mapeado en la FPGA. Es como si tuviésemos un chip que tiene exactamente el circuito que hemos diseñado:
 
+![](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/wiki/Picture-01-hola-mundo.jpg)
 
-
+Dentro de la FPGA sólo está el bit 1 y un cable que sale por el pin que está conectado directamente al led 0. El **cable amarillo es fijo**. Está en el PCB de la placa. El **cable negro** se ha generado dentro de la FPGA para conectar el 1 con el pin de salida de la FPGA
 
