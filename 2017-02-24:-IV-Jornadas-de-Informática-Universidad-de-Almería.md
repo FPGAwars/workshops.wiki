@@ -43,7 +43,7 @@ Para crearlo, seleccionamos el bit a 1 desde el menú superior: **Bit/1**. A con
 
 **¡Ya tenemos creado nuestro primer circuito digital!**
 
-Ahora lo vamos a **cargar en la icezum Alhambra**. Para ello conectamos la placa al USB y le damos a la opción H**erramientas / Cargar** (O directamente le datos a control-U) . Al cabo de unos segundos tendremos el led0 encendido, y el resto apagados:
+Ahora lo vamos a **cargar en la icezum Alhambra**. Para ello conectamos la placa al USB y le damos a la opción H**erramientas / Cargar** (O directamente le datos a control-U) . Al cabo de unos segundos tendremos el led 0 encendido, y el resto apagados:
 
 FOTO
 
