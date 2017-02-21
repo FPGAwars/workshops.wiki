@@ -67,5 +67,12 @@ Cambiamos el desplegable del circuito inferior para cambiar **LED0** por **LED7*
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/wiki/02_1_Led7-led0-cables-separados.png)
 
+Cargamos el programa en la placa y vemos cómo ahora **los dos leds están encendidos**:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/wiki/02_1_Led7-led0-cables-separados.png)
+
+Si mirásemos la **FPGA** por dentro, veríamos que ahora ha aparecido **un nuevo circuito** (Se dice técnicamente que la **FPGA se ha reconfigurado**):
+
+
 
 
