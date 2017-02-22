@@ -101,7 +101,15 @@ Cuando lo tengamos creado, lo **cargamos** en la icezum Alhambra. Veremos cómo 
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/wiki/Picture-04-led-parpadeante.gif)
 
-### 3.1 Ejercicio 1
+### 3.1 Ejercicio 3.1
 
 Hacer un circuito que haga parpadear todos los leds impares de la icezum Alhambra a la vez  
+
+## 4. **Led parpadeante**. Más rápido  
+
+Para que el led parpadee con mayor rapidez, cambiaremos el corazón del ejemplo anterior por uno que lata con más pulsaciones. En vez de 1 por segundo, pondremos uno que tiene 4 por segundo (x4)
+
+### 4.1 Ejercicio 4.1: 
+
+Parpadeo de bits rápido y lento. 4 lentos y 4 rápidos  
 
