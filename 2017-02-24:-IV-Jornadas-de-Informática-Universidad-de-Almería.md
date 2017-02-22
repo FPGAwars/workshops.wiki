@@ -150,7 +150,7 @@ La icezum Alhambra tiene **2 micro-pulsadores** de pruebas, **SW1** y **SW2** en
 
 El circuito es muy sencillo: **un cable** que une el **pin de entrada**, donde está el pulsador SW1, con el **pin de salida**, donde está el Led 0. El pin de entrada lo colocamos desde la opción **Básico/entrada**
 
-![]()
+![](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/wiki/05_1_Pulsador-Hola-mundo.png)
 
 
 ### 5.1 Ejercicio: Que se enciendan 4 leds al apretar el pulsador 1 y otros 4 con el pulsador 2
