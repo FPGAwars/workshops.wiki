@@ -33,7 +33,7 @@
 
 8. **Puerta AND**
 
-9. Pulsador de cambio
+9. **Pulsador de cambio**
 
 10. Tablas de verdad de las puertas lógicas
 
@@ -208,5 +208,7 @@ La puerta **AND** tiene también **dos entradas**. Su salida sólo se pone a 1 c
 
 ### 8.1 Ejercicio 8.1
 
-Hacer un circuito que haga parpadear un led pero sólo cuando se apriete SW1 (SW1 se denomina señal de habilitación). Si el pulsador no está accionado, el led 0 permanecerá apagado.
+Hacer un circuito que haga parpadear un led pero sólo cuando se apriete SW1 (SW1 se denomina señal de habilitación). Si el pulsador no está accionado, el led 0 permanecerá apagado
+
+## 9. Pulsador de cambio
 
