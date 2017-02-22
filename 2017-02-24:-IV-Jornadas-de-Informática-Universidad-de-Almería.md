@@ -172,9 +172,9 @@ La usaremos para crear un circuito que **encienda alternativamente** los **Leds 
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/wiki/06_1_Not-leds-alternativos.png)
 
-El pulsador está conectado directamente al LED 0. Este pulsador también está conectado al LED 7 a través de la puerta inversora. Esto garantiza que los leds 0 y 7 siempre estárán en estados diferentes. Al cargarlo en la placa podemos ver su efecto:
+El pulsador está conectado directamente al LED 0. Este pulsador también está conectado al LED 7 a través de la **puerta inversora**. Esto garantiza que **los leds 0 y 7 siempre estárán en estados diferentes**. Al cargarlo en la placa podemos ver su efecto:
 
-![]()
+![](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/wiki/led-alternativos.gif)
  
 ### 6.1 Ejercicio 1
  Hacer que los leds 0 y 7 se alternen automáticamente, con ritmo de 1 segundo  
