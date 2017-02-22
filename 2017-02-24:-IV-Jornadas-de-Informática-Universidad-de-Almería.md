@@ -180,5 +180,5 @@ El pulsador está conectado directamente al LED 0. Este pulsador también está 
  Hacer que los leds 0 y 7 se alternen automáticamente, con ritmo de 1 segundo  
 
 ### 6.2 Ejercicio 2
- Generar una secuencia en los leds de forma que los pares se alternen con los impares, con a un ritmo de 4 veces por segundo 
+ Generar una secuencia en los leds de forma que los pares se alternen con los impares, a un ritmo de 4 veces por segundo 
 
