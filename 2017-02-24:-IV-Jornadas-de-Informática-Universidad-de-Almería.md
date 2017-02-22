@@ -212,3 +212,13 @@ Hacer un circuito que haga parpadear un led pero sólo cuando se apriete SW1 (SW
 
 ## 9. Pulsador de cambio
 
+Voy a usar nuestro primer elemento de memoria: el pulsador de cambio. Es un componente que **almacena un bit**. Inicialmente está a **0**. Con cada **click** del pulsador de su entrada **cambia de estado** (Un click es cuando se aprieta el pulsador y se suleta). En este circuito de ejemplo, su salida está conectada a un led, de manera que con cada click cambia. Con el primer click el led se enciende. Con el siguiente se apaga. Y así sucesivamente
+
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/wiki/09_1_Pulsador-cambio.png)
+
+### 9.1. Ejercicio 1
+
+Utilizar dos pulsadores de cambio, asociados a los dos pulsadores sw1 y sw2 y sacar sus salidas a 2 bits. Esto nos permite visualizar números binarios de 2 bits
+
+ 
