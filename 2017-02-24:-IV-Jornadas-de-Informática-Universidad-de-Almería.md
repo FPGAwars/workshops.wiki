@@ -202,4 +202,11 @@ pulsador SW1 o el SW2. Cuando no estén apretados, deberá parpadear
 
 ## 8. **Puerta AND**
 
+La puerta **AND** tiene también **dos entradas**. Su salida sólo se pone a 1 cuando ambas entradas están a 1. En caso contrario permanece a 0. En este circuito de ejemplo, los dos pulsadores se introducen por una puerta AND y la salida se conecta al LED 0. De esta forma, **sólo cuando ambos pulsadores estén apretados, se encenderá el led**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/wiki/08_1_pulsadores-AND.png)
+
+### 8.1 Ejercicio 8.1
+
+Hacer un circuito que haga parpadear un led pero sólo cuando se apriete SW1 (SW1 se denomina señal de habilitación). Si el pulsador no está accionado, el led 0 permanecerá apagado.
 
