@@ -23,13 +23,9 @@
 5.  **Pulsador**. Hola Mundo  
 5.1 Ejercicio: Que se enciendan 4 leds al apretar el pulsador 1 y otros 4 con el pulsador 2
 
-6.  **Puerta NOT**. Leds alternativos 
- 
-6.1 Ejercicio 1
- Hacer que los leds 0 y 7 se alternen automáticamente, con ritmo de 1 segundo  
-
-6.2 Ejercicio 2
- Generar una secuencia en los leds de forma que los pares se alternen con los impares, con a un ritmo de 4 veces por segundo  
+6.  **Puerta NOT**. Leds alternativos  
+6.1 Ejercicio 1: Hacer que los leds 0 y 7 se alternen automáticamente, con ritmo de 1 segundo  
+6.2 Ejercicio 2: Generar una secuencia en los leds de forma que los pares se alternen con los impares, con a un ritmo de 4 veces por segundo  
 
 7. Puerta OR
 
