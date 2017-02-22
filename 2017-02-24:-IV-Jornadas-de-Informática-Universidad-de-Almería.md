@@ -119,5 +119,5 @@ Una vez cargado en la Icezum Alhambra, veremos cómo el led **parpadea mucho má
 
 ### 4.1 Ejercicio 4.1: 
 
-Parpadeo de bits rápido y lento. 4 lentos y 4 rápidos  
+Diseñar un circuito en el que los **4 bits de menor peso** (Led0, Led1, Led2 y Led3) **parpadeen rápidamente** y los **4 leds de mayor peso** (Led4, Led5, led6, led7) lo hagan **lentamente** 
 
