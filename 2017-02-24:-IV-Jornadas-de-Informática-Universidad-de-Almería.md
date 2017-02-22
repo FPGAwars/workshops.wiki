@@ -93,7 +93,7 @@ Encender los **leds impares** de la icezum Alhambra, con 4 cables **unidos**
 
 ## 3. **Led parpadeante**. Bombeo de bits
 
-Los bits que hemos usado hasta ahora eran **estáticos**: siempre estaban a 1. Para hacer que un led parpadee tenemos que enviarle bits variables, que cambien de 1 a 0 y de 0 a 1. Es decir, tenemos que "bombear" bits. Para ello utilizaremos la bomba de bits, accesible desde **Varios / Bombeo_bits / Bomba_x1**. Nos aparecerá un bloque con el símbolo del coración y el signo de x1. Lo conectamos mediante un cable a un pin de salida asignado al LED0
+Los bits que hemos usado hasta ahora eran **estáticos**: siempre estaban a 1. Para hacer que un led **parpadee** tenemos que enviarle **bits variables**, que cambien de 1 a 0 y de 0 a 1. Es decir, tenemos que "**bombear**" bits. Para ello utilizaremos la **bomba de bits**, accesible desde **Varios / Bombeo_bits / Bomba_x1**. Nos aparecerá un bloque con el símbolo del coración y el signo de x1. Lo conectamos mediante un cable a un pin de salida asignado al LED0
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/wiki/03_1_Led-parpadeante.png)
 
