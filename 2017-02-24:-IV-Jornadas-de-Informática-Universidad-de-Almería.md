@@ -20,7 +20,7 @@
 4. **Led parpadeante**. Más rápido  
 4.1 Ejercicio: Parpadeo de bits rápido y lento. 4 lentos y 4 rápidos  
 
-5.  **Pulsador**. Hola Mundo
+5.  **Pulsador**. Hola Mundo  
 5.1 Ejercicio: Que se enciendan 4 leds al apretar el pulsador 1 y otros 4 con el pulsador 2
 
 6.  **Puerta NOT**. Leds alternativos
