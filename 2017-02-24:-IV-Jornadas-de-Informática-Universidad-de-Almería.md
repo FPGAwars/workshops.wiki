@@ -165,6 +165,16 @@ Lo **cargamos en la placa** y lo probamos. Al apretar el pulsador SW1 se encende
 Se propone como ejercicio que se enciendan 4 leds al apretar el pulsador 1 y otros 4 con el pulsador 2. De forma que si están apretados los dos, todos los leds están encendidos
 
 ## 6.  **Puerta NOT**. Leds alternativos 
+
+En este ejemplo usaremos nuestra primera **puerta lógica**: una **puerta NOT**. Es un componente que **invierte los bits**. Si recibe un 0, devuelve un 1, y si recibe un 1, devuelve un 0.
+
+La usaremos para crear un circuito que **encienda alternativamente** los **Leds 0** y **7**, al accionar el pulsador
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/wiki/06_1_Not-leds-alternativos.png)
+
+El pulsador está conectado directamente al LED 0. Este pulsador también está conectado al LED 7 a través de la puerta inversora. Esto garantiza que los leds 0 y 7 siempre estárán en estados diferentes. Al cargarlo en la placa podemos ver su efecto:
+
+![]()
  
 ### 6.1 Ejercicio 1
  Hacer que los leds 0 y 7 se alternen automáticamente, con ritmo de 1 segundo  
