@@ -156,4 +156,7 @@ Lo **cargamos en la placa** y lo probamos. Al apretar el pulsador SW1 se encende
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/wiki/src/led-pulsador.gif)
 
-### 5.1 Ejercicio: Que se enciendan 4 leds al apretar el pulsador 1 y otros 4 con el pulsador 2
+### 5.1 Ejercicio 5.1
+
+Se propone como ejercicio que se enciendan 4 leds al apretar el pulsador 1 y otros 4 con el pulsador 2. De forma que si están apretados los dos, todos los leds están encendidos
+
