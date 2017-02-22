@@ -31,7 +31,21 @@
 
 8. Puerta AND
 
-9. Pulsador de cambio  
+9. Pulsador de cambio
+
+10. Tablas de verdad de las puertas lógicas
+
+11. Disminuyendo velocidad
+
+12. Multiplexando señales
+
+13. Contador binario
+
+14. Memoria ROM
+
+15. Periféricos: pulsadores, leds, servos, zumbadores
+
+
 ...  
 
 TODO
