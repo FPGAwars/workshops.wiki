@@ -27,7 +27,7 @@
 6.1 Ejercicio 1: Hacer que los leds 0 y 7 se alternen automáticamente, con ritmo de 1 segundo  
 6.2 Ejercicio 2: Generar una secuencia en los leds de forma que los pares se alternen con los impares, con a un ritmo de 4 veces por segundo  
 
-7. Puerta OR
+7. **Puerta OR**
 
 8. Puerta AND
 
@@ -178,3 +178,15 @@ El pulsador está conectado directamente al LED 0. Este pulsador también está 
 ### 6.2 Ejercicio 2
  Generar una secuencia en los leds de forma que los pares se alternen con los impares, a un ritmo de 4 veces por segundo 
 
+## 7. **Puerta OR**
+
+La **puerta OR** tiene dos entradas. Por su salida se obtiene un **bit a 1 cuando alguna de sus entradas** (o las dos) **están a 1**. O dicho de otra manera, **sólo saldrá 0 por la salida si sus dos entradas están a 0**
+
+Como ejemplo, vamos a hacer que un led parpadee a un ritmo de 1 segundo. Al al apretar el **pulsador SW1**, su valor quedará **fijado a 1**, dejando de parpadear. Al soltar el pulsador, continuará parpadeando:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/wiki/07_1_led-pulsador-bombeo-OR.png)
+
+Cuando el botón no está apretado, al llegar un 1 del corazón, saldrá por su salida, encendiendo el led. Al llegar un 0, **las dos entradas de la OR están a 0** y por tanto, **saldrá un 0**, por lo que el led se apagará. Sin embargo, en cuanto se aprieta el botón, **por la salida de la OR siempre saldrá un 1**, independientemente del estado de los bits recibidos del corazón
+
+### 7.1 Ejercicio 1
+### 7.2 Ejercicio 2
