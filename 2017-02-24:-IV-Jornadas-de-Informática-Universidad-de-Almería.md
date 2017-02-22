@@ -15,7 +15,7 @@
 2.4 Ejercicio: Encender los leds impares de la icezum Alhambra, con 4 cables unidos
  
 3. **Led parpadeante**. Bombeo de bits  
-3.3 Ejercicio: Parpadeo de todos los leds impares a la vez  
+3.1 Ejercicio: Parpadeo de todos los leds impares a la vez  
 
 4. **Led parpadeante**. Más rápido  
 4.1 Ejercicio: Parpadeo de bits rápido y lento. 4 lentos y 4 rápidos  
@@ -101,7 +101,7 @@ Cuando lo tengamos creado, lo **cargamos** en la icezum Alhambra. Veremos cómo 
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/wiki/Picture-04-led-parpadeante.gif)
 
+### 3.1 Ejercicio 1
 
-
-
+Hacer un circuito que haga parpadear todos los leds impares de la icezum Alhambra a la vez  
 
