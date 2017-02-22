@@ -27,9 +27,11 @@
 6.1 Ejercicio 1: Hacer que los leds 0 y 7 se alternen automáticamente, con ritmo de 1 segundo  
 6.2 Ejercicio 2: Generar una secuencia en los leds de forma que los pares se alternen con los impares, con a un ritmo de 4 veces por segundo  
 
-7. **Puerta OR**
+7. **Puerta OR**  
+7.1 Ejercicio 1  
+7.2 Ejercicio 2  
 
-8. Puerta AND
+8. **Puerta AND**
 
 9. Pulsador de cambio
 
@@ -189,4 +191,15 @@ Como ejemplo, vamos a hacer que un led parpadee a un ritmo de 1 segundo. Al al a
 Cuando el botón no está apretado, al llegar un 1 del corazón, saldrá por su salida, encendiendo el led. Al llegar un 0, **las dos entradas de la OR están a 0** y por tanto, **saldrá un 0**, por lo que el led se apagará. Sin embargo, en cuanto se aprieta el botón, **por la salida de la OR siempre saldrá un 1**, independientemente del estado de los bits recibidos del corazón
 
 ### 7.1 Ejercicio 1
+
+Hacer un circuito en el que el led 0 parpadee a un ritmo de 1 segundo, mientras el pulsador SW1 esté
+sin apretar. Al apretarlo, el led debe quedarse encendido
+
 ### 7.2 Ejercicio 2
+
+Modificar el circuito del ejercicio anterior para que el led 0 quede encendido si se pulsa tanto el
+pulsador SW1 o el SW2. Cuando no estén apretados, deberá parpadear
+
+## 8. **Puerta AND**
+
+
