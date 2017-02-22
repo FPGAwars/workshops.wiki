@@ -144,3 +144,13 @@ Una vez cargado en la Icezum Alhambra, veremos cómo el led **parpadea mucho má
 
 Diseñar un circuito en el que los **4 bits de menor peso** (Led0, Led1, Led2 y Led3) **parpadeen rápidamente** y los **4 leds de mayor peso** (Led4, Led5, led6, led7) lo hagan **lentamente** 
 
+## 5.  **Pulsador**. Hola Mundo  
+
+La icezum Alhambra tiene **2 micro-pulsadores** de pruebas, **SW1** y **SW2** en la parte superior que nos sirven para **introducir bits desde el exterior** a nuestros circuitos. Haremos un circuito que saca la información recibida por el pulsador en el LED0, de manera que se encienda al apretar SW1.
+
+El circuito es muy sencillo: **un cable** que une el **pin de entrada**, donde está el pulsador SW1, con el **pin de salida**, donde está el Led 0. El pin de entrada lo colocamos desde la opción **Básico/entrada**
+
+![]()
+
+
+### 5.1 Ejercicio: Que se enciendan 4 leds al apretar el pulsador 1 y otros 4 con el pulsador 2
