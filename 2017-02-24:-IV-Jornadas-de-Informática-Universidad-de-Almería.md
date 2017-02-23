@@ -43,7 +43,10 @@
 11. **Contador de 4 bits**
 11.1 Ejercicio 1  
 
-12. Multiplexando señales
+12. Multiplexando señales  
+12.1 Ejercicio 1  
+12.2 Ejercicio 2  
+12.3 Ejercicio 3  
 
 13. Memoria ROM
 
