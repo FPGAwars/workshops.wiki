@@ -225,5 +225,23 @@ Utilizar dos pulsadores de cambio, asociados a los dos pulsadores sw1 y sw2 y sa
 
 ## 10. Tablas de verdad de las puertas lógicas
 
+Usaremos dos **pulsadores de cambio** para establecer los valores de las dos entradas de una **puerta OR** y observar su salida. Si anotamos sus valores en una tabla, obtenemos lo que se denomina **tabla de verdad**. Como tiene 2 entradas, en total tendremos **4 casos posibles**
+
+| Pulsador SW1  | Pulsador SW2  |  OR    |
+|---------------|---------------|--------|
+|   0           |      0        |   0    |
+|   0           |      1        |   1    |
+|   1           |      0        |   1    |
+|   1           |      1        |   1    |
+
+El circuito que nos permite **observar** esta tabla de verdad es:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/wiki/10_1_Tabla_verdad_OR.png)
+
+### 10.1 Ejercicio 10.1
+
+Modificar el ejemplo anterior para hacer la tabla de verdad de la puerta AND
+
+
 
  
