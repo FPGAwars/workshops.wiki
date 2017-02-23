@@ -252,4 +252,15 @@ Un **contador** es un componente que **almacena** un número. Cada vez que recib
  
 Modificar el segundero binario del ejemplo anterior para que al llegar a su cuenta máxima (15, que en binario es 1111), se encienda el LED 7 para notificarnos que ha llegado al final, y que en el próximo segundo volverá a 0
 
+## 12. Multiplexando señales
+
+Los **multiplexores** son unos componentes que nos permiten **seleccionar entre varias entradas**. En este ejemplo usaremos un **multiplexor de 2 entradas** y una **entrada de control**, que nos permitirá **seleccionar la velocidad a la que queremos que parpadee un led**. Por la entrada 0 del multiplexor se introduce la señal de un segundo y por la entrada 1 la señal de 4 pulsaciones por segundo (rápida). Mediante el **pulsador SW1** seleccionamos cuál de las dos señales queremos que llegue al led 7 para que parpadee:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/wiki/12_1_Multiplexando_se%C3%B1ales.png)
+
+### 12.1. Ejercicio 1
+
+Modificar el ejemplo para que además de controlar la velocidad de parpadeo con SW1, se pueda activar o desactivar el parpadeo con el pulsador SW2. Se puede hacer de varias formas, pero en este ejercicio se pide utilizar un multiplexor adicional
+
+### 12.2. Ejercicio 2
 
