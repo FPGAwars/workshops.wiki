@@ -43,7 +43,7 @@
 11. **Contador de 4 bits**
 11.1 Ejercicio 1  
 
-12. Multiplexando señales  
+12. ***Multiplexando señales**  
 12.1 Ejercicio 1  
 12.2 Ejercicio 2  
 12.3 Ejercicio 3  
@@ -272,3 +272,7 @@ Hacer un contador binario de 4 bits que cuente a dos velocidades, lenta o rápid
 ### 12.3. Ejercicio 3
 
 Modificar el diseño del ejercicio anterior para hacer que con el pulsador SW2 la cuenta se detenga y se vuelva a reanudar al hacer otro click
+
+## 13. Memoria ROM
+
+
