@@ -292,7 +292,7 @@ Se enseñan los mismos periféricos mostrados en la charla sobre diseño Hardwar
 # Autores
 * Jesús Arroyo
 * Eladio Delgado
-* Juan González
+* Juan González (Obijuan)
 
 # Licencia
-
+![](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/wiki/attribution-share-alike-creative-commons-license.png)
