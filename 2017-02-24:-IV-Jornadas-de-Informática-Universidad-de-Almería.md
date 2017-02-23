@@ -57,7 +57,13 @@
 
 ## Instalando la colección
 
-Todos los bloques, ejemplos y soluciones a los ejercicios están en esta colección: [Taller-UAL-coleccion-icestudio.zip](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/Taller-UAL-coleccion-icestudio.zip)
+Todos los bloques, ejemplos y soluciones a los ejercicios están en esta **colección**: [Taller-UAL-coleccion-icestudio.zip](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/Taller-UAL-coleccion-icestudio.zip)
+
+Lo primero es intalarla en **Icestudio**. Descargar el fichero .zip (no descomprimir). Abrir icestudio. Ir a la opción **Herramientas / Colecciones / Añadir** y seleccionar el fichero descargado.
+
+Una vez añadida, la dejamos seleccionada en la opción **Seleccionar / Coleccion / Taller-UAL**
+
+¡Ya estamos listos para frikear con Electrónica digital! :-)
 
 ## 1. **Hola mundo**: Encendiendo un led  
 
