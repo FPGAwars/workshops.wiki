@@ -43,7 +43,7 @@
 11. **Contador de 4 bits**
 11.1 Ejercicio 1  
 
-12. ***Multiplexando señales**  
+12. **Multiplexando señales**  
 12.1 Ejercicio 1  
 12.2 Ejercicio 2  
 12.3 Ejercicio 3  
@@ -273,6 +273,13 @@ Hacer un contador binario de 4 bits que cuente a dos velocidades, lenta o rápid
 
 Modificar el diseño del ejercicio anterior para hacer que con el pulsador SW2 la cuenta se detenga y se vuelva a reanudar al hacer otro click
 
-## 13. Memoria ROM
+## 13. **Memoria ROM**
 
+Una memoria rom es un componente que almacena valores fijos en su interior. En este ejemplo usaremos una memoria rom de 16 posiciones y en cada posición se almacena 5 bits. El contenido de la rom lo volcaremos en los leds, visualizándose una posición cada vez. Usamos un contador de 4 bits para acceder secuencialmente a cada una de las 16 posiciones: desde la 0 hasta la 15, mostrando su valor en los leds
+
+![](https://github.com/FPGAwars/workshops/raw/aa6bf744b0c11e553b996dab2f14806b3521a599/2017-02-24-IV-jornadas-informatica-UAL/wiki/13_1_Memoria_ROM_test1.png)
+
+### 13.1. Ejercicio 1
+
+Modificar el ejemplo para que la memoria se pueda recorrer de dos formas: automática y manualmente. El modo automático es el mismo que el ejemplo anterior: el contador se incrementa de forma automática. Con cada click del pulsador SW1 cambiamos de un modo a otro. En el modo manual, en los leds se muestra el dato de la dirección actual, indefinidamente. Al hacer click en SW2 se incrementa el contador y se accede a la siguiente dirección
 
