@@ -37,17 +37,16 @@
 9. **Pulsador de cambio**  
 9.1 Ejercicio 1  
 
-10. Tablas de verdad de las puertas lógicas
+10. Tablas de verdad de las puertas lógicas  
+10.1 Ejercicio 1
 
-11. Disminuyendo velocidad
+11. Contador de 4 bits
 
 12. Multiplexando señales
 
-13. Contador binario
+13. Memoria ROM
 
-14. Memoria ROM
-
-15. Periféricos: pulsadores, leds, servos, zumbadores
+14. Periféricos: pulsadores, leds, servos, zumbadores
 
 
 ...  
