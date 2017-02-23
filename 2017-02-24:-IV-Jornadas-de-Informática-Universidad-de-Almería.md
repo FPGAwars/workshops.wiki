@@ -289,3 +289,10 @@ Modificar el ejemplo para que la memoria se pueda recorrer de dos formas: autom�
 
 Se enseñan los mismos periféricos mostrados en la charla sobre diseño Hardware y FPGAs libres: servos, leds externos, pulsadores externos, zumbadores y sensores de infrarrojos
 
+# Autores
+* Jesús Arroyo
+* Eladio Delgado
+* Juan González
+
+# Licencia
+
