@@ -57,7 +57,7 @@
 
 ## Instalando la colección
 
-TODO
+Todos los bloques, ejemplos y soluciones a los ejercicios están en esta colección: [Taller-UAL-coleccion-icestudio.zip](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/Taller-UAL-coleccion-icestudio.zip)
 
 ## 1. **Hola mundo**: Encendiendo un led  
 
