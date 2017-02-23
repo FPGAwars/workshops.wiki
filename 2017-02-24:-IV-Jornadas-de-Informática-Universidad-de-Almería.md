@@ -48,14 +48,10 @@
 12.2 Ejercicio 2  
 12.3 Ejercicio 3  
 
-13. Memoria ROM
+13. **Memoria ROM**  
+13.1 Ejercicio 1
 
-14. Periféricos: pulsadores, leds, servos, zumbadores
-
-
-...  
-
-TODO
+14. **Periféricos: pulsadores, leds, servos, zumbadores**  
 
 # Guión
 
@@ -282,4 +278,8 @@ Una memoria rom es un componente que almacena valores fijos en su interior. En e
 ### 13.1. Ejercicio 1
 
 Modificar el ejemplo para que la memoria se pueda recorrer de dos formas: automática y manualmente. El modo automático es el mismo que el ejemplo anterior: el contador se incrementa de forma automática. Con cada click del pulsador SW1 cambiamos de un modo a otro. En el modo manual, en los leds se muestra el dato de la dirección actual, indefinidamente. Al hacer click en SW2 se incrementa el contador y se accede a la siguiente dirección
+
+## 14. Ejemplos de Periféricos
+
+Se enseñan los mismos periféricos mostrados en la charla sobre diseño Hardware y FPGAs libres: servos, leds externos, pulsadores externos, zumbadores y sensores de infrarrojos
 
