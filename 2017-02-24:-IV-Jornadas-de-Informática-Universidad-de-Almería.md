@@ -31,9 +31,11 @@
 7.1 Ejercicio 1  
 7.2 Ejercicio 2  
 
-8. **Puerta AND**
+8. **Puerta AND**  
+8.1 Ejercicio 1  
 
-9. **Pulsador de cambio**
+9. **Pulsador de cambio**  
+9.1 Ejercicio 1  
 
 10. Tablas de verdad de las puertas lógicas
 
@@ -220,5 +222,8 @@ Voy a usar nuestro primer elemento de memoria: el pulsador de cambio. Es un comp
 ### 9.1. Ejercicio 1
 
 Utilizar dos pulsadores de cambio, asociados a los dos pulsadores sw1 y sw2 y sacar sus salidas a 2 bits. Esto nos permite visualizar números binarios de 2 bits
+
+## 10. Tablas de verdad de las puertas lógicas
+
 
  
