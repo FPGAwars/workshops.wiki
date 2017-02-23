@@ -37,10 +37,11 @@
 9. **Pulsador de cambio**  
 9.1 Ejercicio 1  
 
-10. Tablas de verdad de las puertas lógicas  
+10. **Tablas de verdad de las puertas lógicas**  
 10.1 Ejercicio 1
 
-11. Contador de 4 bits
+11. **Contador de 4 bits**
+11.1 Ejercicio 1  
 
 12. Multiplexando señales
 
@@ -241,6 +242,14 @@ El circuito que nos permite **observar** esta tabla de verdad es:
 
 Modificar el ejemplo anterior para hacer la tabla de verdad de la puerta AND
 
+## 11. Contador de 4 bits
 
+Un **contador** es un componente que **almacena** un número. Cada vez que recibe un **latido** por su entrada, **incrementa** este valor. En este ejemplo mostramos un **contador de 4 bits**, que comienza en 0. Con cada latido de 1 segundo incrementa su número, de forma que cuenta **0, 1, 2 ... hasta 15**, pero en **binario**. Su salida se muestra por los leds del 0 al 3.  En realidad lo que tenemos es un **segundero en binario**
 
+![](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/wiki/11_1_Contador-4-bits.png)
+
+### 11.1. Ejercicio 11.1
  
+Modificar el segundero binario del ejemplo anterior para que al llegar a su cuenta máxima (15, que en binario es 1111), se encienda el LED 7 para notificarnos que ha llegado al final, y que en el próximo segundo volverá a 0
+
+
