@@ -264,3 +264,8 @@ Modificar el ejemplo para que además de controlar la velocidad de parpadeo con 
 
 ### 12.2. Ejercicio 2
 
+Hacer un contador binario de 4 bits que cuente a dos velocidades, lenta o rápida. Con el pulsador SW1 se cambia la velocidad
+
+### 12.3. Ejercicio 3
+
+Modificar el diseño del ejercicio anterior para hacer que con el pulsador SW2 la cuenta se detenga y se vuelva a reanudar al hacer otro click
