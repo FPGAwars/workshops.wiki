@@ -3,8 +3,7 @@
 ## Ficha
 * **Título**: Taller de diseño hardware con FPGAs libres
 * **Repositorio**: [2017-02-24-IV-jornadas-informatica-UAL](https://github.com/FPGAwars/workshops/tree/master/2017-02-24-IV-jornadas-informatica-UAL)
-* **Evento**: [Ourense MakersLab](http://www.lamolinera.net/agenda/ouml2016/)
-* **Lugar**:  IV Jornadas de Informática de la Universidad de Almería
+* **Evento**: IV Jornadas de Informática de la Universidad de Almería 
 * **Lugar**: Escuela Superior de Ingeniería, [Universidad de Almería](http://www.ual.es/)
 * **Organización**: [Departamento de Informática](http://cms.ual.es/UAL/universidad/departamentos/informatica/index.htm) y [HackLab Almería](http://hacklabalmeria.net/actividades/2016/02/15/semana-informatica-UAL.html)
 * **Instructores**: [Eladio Delgado](https://twitter.com/eladiodm) y [Juan González Gómez](https://github.com/Obijuan)
