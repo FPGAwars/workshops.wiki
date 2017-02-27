@@ -1,5 +1,7 @@
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/wiki/13_1_Memoria_ROM_test1.png)
 
+# Taller de diseño hardware con FPGAs libres
+
 ## Ficha
 * **Título**: Taller de diseño hardware con FPGAs libres
 * **Repositorio**: [2017-02-24-IV-jornadas-informatica-UAL](https://github.com/FPGAwars/workshops/tree/master/2017-02-24-IV-jornadas-informatica-UAL)
