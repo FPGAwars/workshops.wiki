@@ -80,7 +80,7 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
 13. **Memoria ROM**  
 13.1 Ejercicio 1
 
-14. **Periféricos: pulsadores, leds, servos, zumbadores**  
+14. **Modificando un bloque de Icestudio**  
 
 # Guión
 
