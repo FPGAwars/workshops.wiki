@@ -22,7 +22,7 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
 
 ## Fotos
 
-|  [[https://raw.githubusercontent.com/Obijuan/myslides/master/2017-02-24-Dise%C3%B1o-hardware-con-FPGAs-libres-UAL/wiki/IV-jornadas-informatica-UAL-04.jpg|width=300px]] |   |
+|  [[https://raw.githubusercontent.com/Obijuan/myslides/master/2017-02-24-Dise%C3%B1o-hardware-con-FPGAs-libres-UAL/wiki/IV-jornadas-informatica-UAL-04.jpg|width=400px]] |   |
 |----------------------|--------------------------------|
 |  |    |
 
