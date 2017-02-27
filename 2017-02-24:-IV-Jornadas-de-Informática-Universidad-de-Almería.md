@@ -1,3 +1,5 @@
+![](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/wiki/13_1_Memoria_ROM_test1.png)
+
 # Herramientas y material
 
 * [Icestudio 0.3-Beta3](https://github.com/FPGAwars/icestudio/releases/tag/0.3.0-beta3)
@@ -285,9 +287,9 @@ Una memoria rom es un componente que almacena valores fijos en su interior. En e
 
 Modificar el ejemplo para que la memoria se pueda recorrer de dos formas: automática y manualmente. El modo automático es el mismo que el ejemplo anterior: el contador se incrementa de forma automática. Con cada click del pulsador SW1 cambiamos de un modo a otro. En el modo manual, en los leds se muestra el dato de la dirección actual, indefinidamente. Al hacer click en SW2 se incrementa el contador y se accede a la siguiente dirección
 
-## 14. Ejemplos de Periféricos
+## 14. Modificando un bloque de Icestudio
 
-Se enseñan los mismos periféricos mostrados en la charla sobre diseño Hardware y FPGAs libres: servos, leds externos, pulsadores externos, zumbadores y sensores de infrarrojos
+Ejemplo de modificar la memoria ROM y crear un nuevo bloque ROM con nuevos valores
 
 # Autores
 * Jesús Arroyo
