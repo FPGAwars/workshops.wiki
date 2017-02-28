@@ -1,4 +1,4 @@
-![](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/wiki/13_1_Memoria_ROM_test1.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-03-04-Fablab-Valencia/wiki/Fablab-valencia-taller-portada.png)
 
 # Frikeando con Icestudio y FPGAs libres (Nivel: iniciación)
 
