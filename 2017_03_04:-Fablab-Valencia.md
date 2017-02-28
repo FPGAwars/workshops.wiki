@@ -4,13 +4,12 @@
 
 ## Ficha
 * **Título**: Frikeando con Icestudio y FPGAs libres (Nivel: iniciación)
-* **Repositorio**: [2017-02-24-IV-jornadas-informatica-UAL](https://github.com/FPGAwars/workshops/tree/master/2017-02-24-IV-jornadas-informatica-UAL)
-* **Evento**: IV Jornadas de Informática de la Universidad de Almería 
-* **Lugar**: Escuela Superior de Ingeniería, [Universidad de Almería](http://www.ual.es/)
-* **Organización**: [Departamento de Informática](http://cms.ual.es/UAL/universidad/departamentos/informatica/index.htm) y [HackLab Almería](http://hacklabalmeria.net/actividades/2016/02/15/semana-informatica-UAL.html)
-* **Instructores**: [Eladio Delgado](https://twitter.com/eladiodm) y [Juan González Gómez](https://github.com/Obijuan)
+* **Repositorio**: [2017-03-04-Fablab-Valencia](https://github.com/FPGAwars/workshops/tree/master/2017-03-04-Fablab-Valencia)
+* **Lugar**: [FabLab Valencia](http://fablabvalencia.es/), UPV
+* **Organización**: [HackerSpace Valencia](https://www.meetup.com/es-ES/Hackerspace-Valencia/events/237723168/?eventId=237723168)
+* **Instructor**: [Juan González Gómez](https://github.com/Obijuan)
 * **Duración**: 2h
-* **Fecha**:  24 de Febrero de 2017
+* **Fecha**:  4 de Marzo de 2017
 
 ## Resumen
 
@@ -20,11 +19,11 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
 
 | Fichero          |   Descripción  
 |------------------|----------------  
-| [Taller-UAL-coleccion-icestudio.zip](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/Taller-UAL-coleccion-icestudio.zip)             |  Colección con los bloques, ejemplos y ejercicios usados en el taller
+| [](h)             |  Colección con los bloques, ejemplos y ejercicios usados en el taller
 
 ## Fotos
 
-|  [[https://raw.githubusercontent.com/Obijuan/myslides/master/2017-02-24-Dise%C3%B1o-hardware-con-FPGAs-libres-UAL/wiki/IV-jornadas-informatica-UAL-04.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-02-24-Dise%C3%B1o-hardware-con-FPGAs-libres-UAL/wiki/IV-jornadas-informatica-UAL-03.jpg|width=400px]]  |
+|  [[|width=400px]] | [[|width=400px]]  |
 |----------------------|--------------------------------|
 |  |    |
 
@@ -88,11 +87,11 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
 
 ## Instalando la colección
 
-Todos los bloques, ejemplos y soluciones a los ejercicios están en esta **colección**: [Taller-UAL-coleccion-icestudio.zip](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/Taller-UAL-coleccion-icestudio.zip)
+Todos los bloques, ejemplos y soluciones a los ejercicios están en esta **colección**: []()
 
 Lo primero es intalarla en **Icestudio**. Descargar el fichero .zip (no descomprimir). Abrir icestudio. Ir a la opción **Herramientas / Colecciones / Añadir** y seleccionar el fichero descargado.
 
-Una vez añadida, la dejamos seleccionada en la opción **Seleccionar / Coleccion / Taller-UAL**
+Una vez añadida, la dejamos seleccionada en la opción **Seleccionar / Coleccion / Taller-Fablab-Valencia**
 
 ¡Ya estamos listos para frikear con Electrónica digital! :-)
 
@@ -364,12 +363,3 @@ Ejemplo de modificar la memoria ROM y crear un nuevo bloque ROM con nuevos valor
 * Logo de FPGAwars, por Juanillo Pino
 
 ## Agradecimientos
-* Al **Departamento de Informática de la Universidad de Almería** por la organización de las jornadas e invitarnos a participar en ellas. ¡Muchas gracias!
-* A **Manuel Torres Gil**, Director del departamento de Informática, por su invitación a participar en ellas. ¡Muchas gracias!
-* A **Ester Martín**, Profesora del Deptartamento de Informática, por toda su ayuda en la organización del taller. ¡Muchas gracias!
-* A **Ismael Olea**, del [HackLab Almería](http://hacklabalmeria.net/), por toda su ayuda en el taller, en la gestión de las jornadas y sacarnos por Almería a tomar tapas :-)  ¡Muchas gracias!
-* A **Jesús Marín**, Presidente de Unia, por toda su ayuda y su propuesta para que diésemos la charla y el taller de FPGAs libres. ¡Muchas gracias!
-
-
-
-
