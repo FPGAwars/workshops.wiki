@@ -347,7 +347,11 @@ Los 5 bits menos significativos de cada palabra son los que se graban en la memo
 
 **Es importante que el fichero rom0.list se encuentre en la misma carpeta donde esté guardado el proyecto de icestudio**
 
-![]()
+![](https://github.com/FPGAwars/workshops/raw/master/2017-03-04-Fablab-Valencia/wiki/14_1_Memoria_ROM_fichero.png)
+
+### 14.1. Ejercicio 1
+Modificar los valores de la memoria rom para generar una secuencia diferente en los leds
+
 
 # Autores
 * Jesús Arroyo
