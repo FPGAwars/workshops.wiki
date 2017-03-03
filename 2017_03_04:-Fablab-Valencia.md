@@ -325,22 +325,22 @@ Los valores de la memoria ROM podemos hacer que se **carguen desde un fichero de
 Es un fichero ASCII, con los datos en hexadecimal, cada palabra en una línea. Un ejemplo de este fichero sería:
 
 '''
-01
-03
-07
-0F
-1F
-1F
-0F
-07
-03
-01
-00
-00
-00
-00
-00
-00
+01  
+03  
+07  
+0F  
+1F  
+1F  
+0F  
+07  
+03  
+01  
+00  
+00  
+00  
+00  
+00  
+00  
 '''
 
 Los 5 bits menos significativos de cada palabra son los que se graban en la memoria ROM
