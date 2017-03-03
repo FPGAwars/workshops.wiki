@@ -13,7 +13,7 @@
 
 ## Resumen
 
-Introducción al diseño de circuitos digitales usando **Icestudio** y la placa **Icezum Alhambra**, con un enfoque puramente práctico. Se comienza por lo más sencillo: encender un led y se van introduciendo más elementos gradualmente
+Introducción al diseño de circuitos digitales usando **Icestudio** y la placa **Icezum Alhambra**, con un enfoque puramente práctico. Se comienza por lo más sencillo: encender un led y se van introduciendo otros elementos gradualmente
 
 ## Descargas
 
