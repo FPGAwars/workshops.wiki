@@ -90,7 +90,7 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
 
 ## Instalando la colección
 
-Todos los bloques, ejemplos y soluciones a los ejercicios están en esta **colección**: []()
+Todos los bloques, ejemplos y soluciones a los ejercicios están en esta **colección**: [Taller-Fablab-Valencia.zip](https://github.com/FPGAwars/workshops/raw/master/2017-03-04-Fablab-Valencia/Taller-Fablab-Valencia.zip)
 
 Lo primero es intalarla en **Icestudio**. Descargar el fichero .zip (no descomprimir). Abrir icestudio. Ir a la opción **Herramientas / Colecciones / Añadir** y seleccionar el fichero descargado.
 
