@@ -322,7 +322,7 @@ Modificar el ejemplo para que la memoria se pueda recorrer de dos formas: autom�
 
 Los valores de la memoria ROM podemos hacer que se **carguen desde un fichero de datos**. Eso lo logramos usando el componente **ROM16X5_file**, que al sintetizar se carga con los valores contenidos en el fichero **roms0.list**
 
-Es un fichero ASCII, con los datos en hexadecimal, cada palabra en una línea. Un ejemplo de este fichero sería:
+Es un fichero **ASCII**, con los datos en **hexadecimal**, cada palabra en una línea. Un ejemplo de este fichero sería:
 
 ```
 01  
