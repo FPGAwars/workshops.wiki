@@ -21,6 +21,7 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
 |------------------|----------------  
 | [Taller-Fablab-Valencia.zip](https://github.com/FPGAwars/workshops/raw/master/2017-03-04-Fablab-Valencia/Taller-Fablab-Valencia.zip)             |  Colección con los bloques, ejemplos y ejercicios usados en el taller
 | [fichas.pdf](https://github.com/FPGAwars/workshops/raw/master/2017-03-04-Fablab-Valencia/fichas-taller/fichas.pdf)   | Fichas con los circuitos (PDF)   |
+| [Fichas](https://github.com/FPGAwars/workshops/tree/master/2017-03-04-Fablab-Valencia/fichas-taller/svg)  |  Directorio con las fuentes de las fichas, en SVG   |
 
 
 ## Fotos
