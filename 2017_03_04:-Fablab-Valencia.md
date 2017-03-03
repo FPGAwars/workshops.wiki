@@ -308,7 +308,7 @@ Hacer un contador binario de 4 bits que cuente a dos velocidades, lenta o rápid
 
 Modificar el diseño del ejercicio anterior para hacer que con el pulsador SW2 la cuenta se detenga y se vuelva a reanudar al hacer otro click
 
-## 13. **Memoria ROM**
+## 13. **Memoria ROM de 16x5**
 
 Una memoria rom es un componente que almacena valores fijos en su interior. En este ejemplo usaremos una memoria rom de 16 posiciones y en cada posición se almacena 5 bits. El contenido de la rom lo volcaremos en los leds, visualizándose una posición cada vez. Usamos un contador de 4 bits para acceder secuencialmente a cada una de las 16 posiciones: desde la 0 hasta la 15, mostrando su valor en los leds
 
@@ -318,9 +318,36 @@ Una memoria rom es un componente que almacena valores fijos en su interior. En e
 
 Modificar el ejemplo para que la memoria se pueda recorrer de dos formas: automática y manualmente. El modo automático es el mismo que el ejemplo anterior: el contador se incrementa de forma automática. Con cada click del pulsador SW1 cambiamos de un modo a otro. En el modo manual, en los leds se muestra el dato de la dirección actual, indefinidamente. Al hacer click en SW2 se incrementa el contador y se accede a la siguiente dirección
 
-## 14. Modificando un bloque de Icestudio
+## 14. Memoria ROM de 16x5 inicializada desde Fichero
 
-Ejemplo de modificar la memoria ROM y crear un nuevo bloque ROM con nuevos valores
+Los valores de la memoria ROM podemos hacer que se **carguen desde un fichero de datos**. Eso lo logramos usando el componente **ROM16X5_file**, que al sintetizar se carga con los valores contenidos en el fichero **roms0.list**
+
+Es un fichero ASCII, con los datos en hexadecimal, cada palabra en una línea. Un ejemplo de este fichero sería:
+
+'''
+01
+03
+07
+0F
+1F
+1F
+0F
+07
+03
+01
+00
+00
+00
+00
+00
+00
+'''
+
+Los 5 bits menos significativos de cada palabra son los que se graban en la memoria ROM
+
+**Es importante que el fichero rom0.list se encuentre en la misma carpeta donde esté guardado el proyecto de icestudio**
+
+![]()
 
 # Autores
 * Jesús Arroyo
