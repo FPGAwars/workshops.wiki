@@ -28,9 +28,9 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
 
 * [Album de fotos completo en Google](https://photos.google.com/share/AF1QipOTzTsQ_-TfDsWZ2FdvPm_DCFiQT9c_JyHYfAy_M8nfFN8G5kcDi7S5NlfIMGwYhw?key=VmlNTk9pRl92M1E1aXE4UGhLM2hKNU03VktYakp3)
 
-|  [[|width=400px]] | [[|width=400px]]  |
+|  [[https://github.com/FPGAwars/workshops/raw/master/2017-03-04-Fablab-Valencia/wiki/foto-01.jpg|width=400px]] | [[https://github.com/FPGAwars/workshops/raw/master/2017-03-04-Fablab-Valencia/wiki/foto-02.jpg|width=400px]]  |
 |----------------------|--------------------------------|
-|  |    |
+| [[https://github.com/FPGAwars/workshops/raw/master/2017-03-04-Fablab-Valencia/wiki/foto-03.jpg|width=400px]] | [[https://github.com/FPGAwars/workshops/raw/master/2017-03-04-Fablab-Valencia/wiki/foto-04.jpg|width=400px]]   |
 
 
 # Herramientas y material
