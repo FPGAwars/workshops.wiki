@@ -399,3 +399,8 @@ Modificar los valores de la memoria rom para generar una secuencia diferente en 
 * Logo de FPGAwars, por Juanillo Pino
 
 ## Agradecimientos
+* Al [HackerSpace Valencia](http://makers.com.es/) por la organización de la charla y el taller. ¡Muchas gracias!
+* A [Matthew Venn](https://www.mattvenn.net/) por invitarme a dar la charla y alojarme en su casa. ¡Muchas gracias! :-)
+* A **Arturo Sapiña** por toda su ayuda en la organización y por esas cervezas ;-) ¡Muchas gracias!
+* A **David H.** por su ayuda en la organización. ¡Muchas gracias!
+
