@@ -26,6 +26,8 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
 
 ## Fotos
 
+* [Album de fotos completo en Google](https://photos.google.com/share/AF1QipOTzTsQ_-TfDsWZ2FdvPm_DCFiQT9c_JyHYfAy_M8nfFN8G5kcDi7S5NlfIMGwYhw?key=VmlNTk9pRl92M1E1aXE4UGhLM2hKNU03VktYakp3)
+
 |  [[|width=400px]] | [[|width=400px]]  |
 |----------------------|--------------------------------|
 |  |    |
