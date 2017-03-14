@@ -2,6 +2,8 @@
 
 # FPGAwars Workshops
 
+* **2017/Mar/14**: Taller de electrónica digital con FPGAs Libres. Hackab UPM. ETS Ingeniería y Diseño Industrial ([Más información](https://github.com/FPGAwars/workshops/wiki/2017_03_14:-Hacklab-UPM.-ETSIDI))
+
 * **2017/Mar/04**: Frikeando con Icestudio y FPGAs libres (Nivel: iniciación). Fablab Valencia. Universidad Politécnica de Valencia (UPV) ([Más información](https://github.com/FPGAwars/workshops/wiki/2017_03_04:-Fablab-Valencia))
 
 * **2017/Feb/24**: Taller de Diseño Hardware con FPGAs libres. IV Jornadas de Informática. Universidad de Almaería ([Más información](https://github.com/FPGAwars/workshops/wiki/2017-02-24:-IV-Jornadas-de-Inform%C3%A1tica-Universidad-de-Almer%C3%ADa))
