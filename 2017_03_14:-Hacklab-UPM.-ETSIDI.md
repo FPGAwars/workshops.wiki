@@ -39,3 +39,49 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
 * [Placa Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
 
 
+# Autores
+* Jesús Arroyo
+* Eladio Delgado
+* Juan González (Obijuan)
+
+# Licencia
+![](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/wiki/attribution-share-alike-creative-commons-license.png)
+
+## Más información
+* [App Circuit Scramble](https://play.google.com/store/apps/details?id=com.Suborbital.CircuitScramble&hl=es_419)
+* [Tarjeta Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
+* [Icestudio](https://github.com/FPGAwars/icestudio)
+* [Biblioteca de piezas de FreeCAD](https://github.com/FreeCAD/FreeCAD-library)
+* [Soporte Imprimible para Icezum Alhambra](https://github.com/FPGAwars/Icezum-Alhambra-3D-support/wiki)
+* [Alhambra LED](https://github.com/FPGAwars/alhambra-led/wiki). Periférico con led para la Icezum Alhambra
+* [Soporte para Servo Futaba 3003](https://github.com/Obijuan/3D-parts/wiki/Soporte-para-servo-Futaba-3003)
+* [Puntero para Servo Futaba 3003](https://github.com/Obijuan/3D-parts/wiki/Puntero-para-Servo-Futaba-3003)
+* [Alhambra Button](https://github.com/PCBPrints/Alhambra-button/wiki). Periférico con pulsador para la Icezum Alhambra
+* [APIO-ide](https://github.com/FPGAwars/apio-ide)
+* [APIO](https://github.com/FPGAwars/apio)
+* [FPGAs ICE40 de Lattice](http://www.latticesemi.com/Products/FPGAandCPLD/iCE40.aspx)
+* [Proyecto Icestorm](http://www.clifford.at/icestorm/)
+* [Repo github del icestorm](https://github.com/cliffordwolf/icestorm)
+* [Lattice_iCE40 para Platformio](http://platformio.org/platforms/lattice_ice40)
+* [Tarjeta entrenadora Icestick](http://www.latticesemi.com/icestick)
+* [Tarjeta entrenadora Go-board](https://www.nandland.com/blog/go-board-introduction.html)
+* [Tarjeta Entrenadora iCE40-HX8K Beakout Board](http://www.latticesemi.com/en/Products/DevelopmentBoardsAndKits/iCE40HX8KBreakoutBoard.aspx)
+* [Tarjeta Entrenadora Icoboard](http://icoboard.org/icoboard-1-0.html)
+* [Tarjeta Entrenadora Mystorm](https://folknologylabs.wordpress.com/2016/08/17/the-lull-before-the-storm/)
+* [Tarjeta entrenadora iCE40HX1K-EVB (Olimex)](http://iCE40HX1K-EVB/)
+* [Kicad: Herramienta libre de diseño de PCBs](http://kicad-pcb.org/)
+* [FPGAwars](http://fpgawars.github.io/)
+* [Tutorial: Diseño digital para FPGAs, con herramientas libres](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki)
+* [ACC: Apollo CPU Core](https://github.com/Obijuan/ACC/wiki)
+* [Procesador educativo: Simplez-F](https://github.com/Obijuan/simplez-fpga/wiki/Procesador-SIMPLEZ-F)
+
+## Créditos
+* Proyecto Icestorm, por [Clifford Wolf](https://github.com/cliffordwolf)
+* Apio, por [Jesús Arroyo](https://github.com/Jesus89)
+* Icestudio, por [Jesús Arroyo](https://github.com/Jesus89)
+* Tarjeta Icezum Alhambra v1.1, por [Eladio Delgado](https://twitter.com/EladioDM)
+* Logo de FPGAwars, por Juanillo Pino
+
+## Agradecimientos
+
+
