@@ -4,9 +4,9 @@
 ## Ficha
 * **Título**: Taller de electrónica digital con FPGAs Libres
 * **Repositorio**: [2017-03-14-ETSIDI-hacklab-upm](https://github.com/FPGAwars/workshops/tree/master/2017-03-14-ETSIDI-hacklab-upm)
-* **Lugar**: []()
-* **Organización**: []()
-* **Instructores**: [Jesús Arroyo]() y [Juan González Gómez](https://github.com/Obijuan)
+* **Lugar**: [Hacklab UPM](http://hacklabupm.bq.com/doku.php)
+* **Organización**: Miguel Hernando
+* **Instructores**: [Jesús Arroyo](https://github.com/Jesus89) y [Juan González Gómez](https://github.com/Obijuan)
 * **Duración**: 1h30min
 * **Fecha**:  14 de Marzo de 2017
 
@@ -18,9 +18,9 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
 
 | Fichero          |   Descripción  
 |------------------|----------------  
-| []()             |  Colección con los bloques, ejemplos y ejercicios usados en el taller
-| []()             | Dispositivas, para **LibreOffice**
-| []()             | Diapositivas, en **PDF**
+| [ETSIDI-Hacklab-upm.zip](https://github.com/FPGAwars/workshops/raw/master/2017-03-14-ETSIDI-hacklab-upm/ETSIDI-Hacklab-upm.zip)             |  Colección con los bloques, ejemplos y ejercicios usados en el taller
+| [2017-03-14-Hacklab-ETSIDI-upm-Taller-FPGAs-Libres.pdf](https://github.com/FPGAwars/workshops/raw/master/2017-03-14-ETSIDI-hacklab-upm/2017-03-14-Hacklab-ETSIDI-upm-Taller-FPGAs-Libres.pdf)             | Dispositivas, para **LibreOffice**
+| [2017-03-14-Hacklab-ETSIDI-upm-Taller-FPGAs-Libres.odp](https://github.com/FPGAwars/workshops/raw/master/2017-03-14-ETSIDI-hacklab-upm/2017-03-14-Hacklab-ETSIDI-upm-Taller-FPGAs-Libres.odp)             | Diapositivas, en **PDF**
 | [fichas.pdf](https://github.com/FPGAwars/workshops/raw/master/2017-03-04-Fablab-Valencia/fichas-taller/fichas.pdf)   | Fichas con los circuitos (PDF)   |
 | [Fichas](https://github.com/FPGAwars/workshops/tree/master/2017-03-04-Fablab-Valencia/fichas-taller/svg)  |  Directorio con las fuentes de las fichas, en SVG   |
 
