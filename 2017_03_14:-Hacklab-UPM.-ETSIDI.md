@@ -84,4 +84,5 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
 
 ## Agradecimientos
 
-
+* A *Miguel Hernando*, por invitarnos a dar el taller ¡Muchas gracias!
+* Al *Hacklab UPM*, por la organización del taller. ¡Muchas gracias! 
