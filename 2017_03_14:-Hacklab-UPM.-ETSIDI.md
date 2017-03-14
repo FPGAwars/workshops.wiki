@@ -1,9 +1,9 @@
-![](https://github.com/FPGAwars/workshops/raw/master/2017-03-04-Fablab-Valencia/wiki/Fablab-valencia-taller-portada.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-03-14-ETSIDI-hacklab-upm/wiki/portada.png)
 
 # Taller de electónica digital con FPGAs Libres
 ## Ficha
 * **Título**: Taller de electrónica digital con FPGAs Libres
-* **Repositorio**: []()
+* **Repositorio**: [2017-03-14-ETSIDI-hacklab-upm](https://github.com/FPGAwars/workshops/tree/master/2017-03-14-ETSIDI-hacklab-upm)
 * **Lugar**: []()
 * **Organización**: []()
 * **Instructores**: [Jesús Arroyo]() y [Juan González Gómez](https://github.com/Obijuan)
