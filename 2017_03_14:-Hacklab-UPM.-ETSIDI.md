@@ -10,6 +10,7 @@
 * **Duración**: 1h30min
 * **Fecha**:  14 de Marzo de 2017
 * **Hora**: 19:30h
+* [Más información en la wiki del Taller del Hackerspace Valencia](https://github.com/FPGAwars/workshops/wiki/2017_03_04:-Fablab-Valencia)
 
 ## Resumen
 
