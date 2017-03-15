@@ -9,6 +9,7 @@
 * **Instructores**: [Jesús Arroyo](https://github.com/Jesus89) y [Juan González Gómez](https://github.com/Obijuan)
 * **Duración**: 1h30min
 * **Fecha**:  14 de Marzo de 2017
+* **Hora**: 19:30h
 
 ## Resumen
 
@@ -27,6 +28,7 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
 
 ## Fotos
 
+* [Album de fotos en Google+](https://goo.gl/photos/WikroSMx9Pp5iKiZ7)
 
 |  [[|width=400px]] | [[|width=400px]]  |
 |----------------------|--------------------------------|
