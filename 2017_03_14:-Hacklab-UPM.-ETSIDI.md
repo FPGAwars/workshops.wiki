@@ -31,9 +31,10 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
 
 * [Album de fotos en Google+](https://goo.gl/photos/WikroSMx9Pp5iKiZ7)
 
-|  [[|width=400px]] | [[|width=400px]]  |
+|  [[https://github.com/FPGAwars/workshops/raw/master/2017-03-14-ETSIDI-hacklab-upm/wiki/foto-01.jpg|width=400px]] | [[https://github.com/FPGAwars/workshops/raw/master/2017-03-14-ETSIDI-hacklab-upm/wiki/foto-02.jpg|width=400px]]  |
 |----------------------|--------------------------------|
-| [[|width=400px]] | [[|width=400px]]   |
+| [[https://github.com/FPGAwars/workshops/raw/master/2017-03-14-ETSIDI-hacklab-upm/wiki/foto-03.jpg|width=400px]] | [[https://github.com/FPGAwars/workshops/raw/master/2017-03-14-ETSIDI-hacklab-upm/wiki/foto-04.jpg|width=400px]]   |
+| [[https://github.com/FPGAwars/workshops/raw/master/2017-03-14-ETSIDI-hacklab-upm/wiki/foto-05.jpg|width=400px]]         |              |
 
 
 # Herramientas y material
