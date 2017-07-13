@@ -85,7 +85,13 @@ y pulsamos en **OK** para terminar
 
 Este paso se puede realizar más adelante, sin embargo esto le servirá a la gente que quiera hacer pruebas de síntesis pero que **NO tenga** una placa con FPGA libre
 
+Cargamos un programa hola mundo ejemplo, desde **Archivo/Ejemplos/1.Básico/01.UN LED**
 
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/Instalacion/Instalacion-05.jpg)
+
+Nos aparecerá el circuito en la ventana, junto con una notificación verde indicando que se ha cargado correctamente (que desaparecerá a los pocos segundos):
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/Instalacion/Instalacion-06.jpg)
 
 
 # Parte II: Frikeando con FPGAs
