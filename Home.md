@@ -2,6 +2,8 @@
 
 # FPGAwars Workshops
 
+* **2017/Jul/08: Taller de electrónica digital para Makers, con FPGAs libres. Makespace Madrid ([Más información]())
+
 * **2017/Mar/30**: Taller de electrónica digital con FPGAs Libres. Reset. ETS Ingeniería Industrial, UPM ([Más información](https://github.com/FPGAwars/workshops/wiki/2017_03_30:-Reset.-ETSII,-UPM))
 
 * **2017/Mar/14**: Taller de electrónica digital con FPGAs Libres. Hackab UPM. ETS Ingeniería y Diseño Industrial ([Más información](https://github.com/FPGAwars/workshops/wiki/2017_03_14:-Hacklab-UPM.-ETSIDI))
