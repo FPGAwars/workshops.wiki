@@ -109,9 +109,49 @@ Empezará la síntesis del circuito. Al cabo de pocos segundos aparecerá un men
 
 ### Paso 6: Habilitar el driver de la tarjeta con FPGA libre
 
-Para que el ordenador reconozca la tarjeta con la FPGA libre y poder cargar en ella los circuitos sintetizados, es necesario **habilitar el driver**
+Para que el ordenador reconozca la tarjeta con la FPGA libre y poder cargar en ella los circuitos sintetizados, es necesario **habilitar el driver**. Primero **conectamos la placa a un puerto USB**. Luego nos vamos a la opción **Herramientas/drivers/habilitar**:
 
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/Instalacion/Instalacion-09.jpg)
 
+(Da igual si tenemos el ejemplo anterior abierto. Funciona igual si tenemos un ejemplo cargado o la ventana está en blanco)
+
+La opción de habilitar el driver es **diferente según el sistema operativo**
+
+#### Sistemas GNU/Linux y Mac
+
+La operación de habilitar el driver requiere **permisos de administración**. Por ello nos aparecerá una ventana solicitando la clave del usuario
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/Instalacion/Instalacion-10.png)
+
+La introducimos, y a los pocos segundos nos aparecerá la **notificación** de que el **driver ya está habilitado**:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/Instalacion/Instalacion-11.png)
+
+Tendremos que **desconectar** la placa y **volverla a conectar**. Ya lo tenemos todo listo
+
+#### Windows
+
+En las máquinas con Windows la parte de los drivers siempre es problemática. Al habilitar el driver nos aparecerá una ventana con las instrucciones a seguir
+
+(PENDIENTE: Poner captura con las instrucciones)
+
+(TODO: Hacer instrucciones para windows)
+
+### Paso 7: Cargando nuestro primer circuito en la FPGA
+
+Ya lo tenemos todo listo para hacer la primera prueba de **carga** en la placa de la **FPGA** (¡El momento de la verdad!)
+
+Abrimos el ejemplo "hola mundo" si no lo teníamos abierto ya, desde **Archivo/Ejemplos/1.Básico/01.UN LED**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/Instalacion/Instalacion-05.jpg)
+
+Nos aparecerá el circuito en la ventana, junto con una notificación verde indicando que se ha cargado correctamente (que desaparecerá a los pocos segundos):
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/Instalacion/Instalacion-06.jpg)
+
+Nos aseguramos que la placa de la FPGA está conectada en el USB y le damos a la opción de **Herramientas/cargar**:
+
+TODO
 
 # Parte II: Frikeando con FPGAs
 
