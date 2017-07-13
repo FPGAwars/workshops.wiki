@@ -26,12 +26,20 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
 
 ## Fotos
 
+TODO
 
 # Herramientas y material
 
 * [Icestudio 0.3](https://github.com/FPGAwars/icestudio/releases/tag/0.3.0)
 * [Placa Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
 
+# Parte I: Instalación de las herramientas software
+
+Para realizar el taller, necesitamos tener instalada la herramienta [Icestudio](https://github.com/FPGAwars/icestudio) y la **colección** con los bloques y ejemplos que usaremos. Opcionalmente, se instalará el terminal de comunicaciones [ScriptCommunicator](https://github.com/szieke/ScriptCommunicator_serial-terminal/tree/master/ScriptCommunicator) y el programa de dibujo 2D [Inkscape](https://inkscape.org/es/)
+
+## Instalando Icestudio
+
+# Parte II: Frikeando con FPGAs
 
 # Autores
 * Jesús Arroyo
