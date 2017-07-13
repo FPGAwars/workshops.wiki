@@ -41,6 +41,8 @@ Para realizar el taller, necesitamos tener instalada la herramienta [Icestudio](
 
 ## Instalando Icestudio
 
+Dejaremos instalado y configurado el programa Icestudio. Estos pasos **sólo hay que hacerlos la primera vez**. Luego, una vez listo, simplemente se arranca icestudio, se conecta la placa y a trabajar
+
 ### **Paso 1**: Descargar el fichero de instalación, según el **sistema operativo**. 
 
 Elegir la opción de 64 ó 32 bits, según el ordenador que se tenga:
@@ -107,7 +109,9 @@ Empezará la síntesis del circuito. Al cabo de pocos segundos aparecerá un men
 
 ### Paso 6: Habilitar el driver de la tarjeta con FPGA libre
 
-TODO
+Para que el ordenador reconozca la tarjeta con la FPGA libre y poder cargar en ella los circuitos sintetizados, es necesario **habilitar el driver**
+
+
 
 # Parte II: Frikeando con FPGAs
 
