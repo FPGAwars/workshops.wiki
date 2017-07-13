@@ -3,8 +3,8 @@
 # Taller de electrónica digital para Makers, con FPGAs Libres
 ## Ficha
 * **Título**: Taller de electrónica digital para Makers, con FPGAs Libres
-* **Repositorio**: []()
-* **Lugar**: []()
+* **Repositorio**: [2017-07-08-makespace-madrid](https://github.com/FPGAwars/workshops/tree/master/2017-07-08-makespace-madrid)
+* **Lugar**: [Makespace Madrid](http://makespacemadrid.org/)
 * **Instructores**: [Jesús Arroyo](https://github.com/Jesus89) y [Juan González Gómez](https://github.com/Obijuan)
 * **Duración**: 2h
 * **Fecha**:  08 de Julio de 2017, en primera convocatoria, y 13/Julio/2017 en la segunda :-)
