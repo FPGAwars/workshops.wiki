@@ -152,7 +152,21 @@ A los pocos segundos debe aparecer otra **notificación verde** indicado que ya 
 
 ### Solucionando problemas
 
+* Placa Icezum Alhambra NO Detectada
 
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/Instalacion/Instalacion-14.png)
+
+Si no podido realizar la carga del circuito y aparece un mensaje de error con el fondo rojo diciendo que la placa no se ha detectado, nos aseguramos de los siguientes puntos:
+
+* Que la placa estaba **correctamente conectada al USB**. Desenchufarla y volverla a enchufar. Repetir la operación de carga
+
+* (Usuarios de windows): Asegurarse de que la placa está conectada en **el mismo USB donde se habilitó el driver**. Esto es muy importante. En windows los drivers se asocian a cada conector USB. Si se conecta a uno diferente, donde no se ha instalado el driver previamente, no reconocerá la placa
+
+* (Usuarios de windows): Si sigue sin detectar la placa, probar a **habilitar el driver en un USB diferente**, repitiendo las instrucciones del **paso 6**, pero con otro USB. Puede ocurrir que en el USB elegido, ya haya un driver de otro dispositivo previamente instalado, que haga conflicto
+
+* (Usuarios de windows): Si los problemas persisten, otra opción es **conectar un hub usb** (que nos asegura que no hay drivers instalados), conectar la placa a uno de esos USB del hub y volver a **habilitar el driver**, siguiente las instrucciones del **paso 6**
+
+* Si no se consiguen resolver los problemas, **escribir un correo en la [lista de FPGAwars](https://groups.google.com/forum/#!forum/fpga-wars-explorando-el-lado-libre)**, aportando toda la información posible: sistema operativo, placa conectada, errores que aparecen, pruebas hechas, etc, para poder solucionarlo entre todos
 
 # Parte II: Frikeando con FPGAs
 
