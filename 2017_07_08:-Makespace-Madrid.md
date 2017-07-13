@@ -15,19 +15,6 @@
 
 Introducción al diseño de circuitos digitales usando **Icestudio** y la placa **Icezum Alhambra**, con un enfoque puramente práctico. Se comienza por lo más sencillo: encender un led y se van introduciendo otros elementos gradualmente. Se utilizan servos y sensores de IR para hacer pequeños automatismos
 
-## Descargas
-
-| Fichero          |   Descripción  
-|------------------|----------------  
-| []()             |   
-| []()             |       
-| []()             |  Colección usada en el taller
-
-
-## Fotos
-
-TODO
-
 # Herramientas y material
 
 * [Icestudio 0.3](https://github.com/FPGAwars/icestudio/releases/tag/0.3.0)
@@ -168,6 +155,20 @@ A los pocos segundos debe aparecer otra **notificación verde** indicado que ya 
 
 
 # Parte II: Frikeando con FPGAs
+
+
+## Descargas
+
+| Fichero          |   Descripción  
+|------------------|----------------  
+| []()             |   
+| []()             |       
+| []()             |  Colección usada en el taller
+
+
+## Fotos
+
+TODO
 
 # Autores
 * Jesús Arroyo
