@@ -192,8 +192,9 @@ Opcionalmente instalar el terminal de comunicaciones [ScriptCommunicator](https:
 
 # Parte II: Frikeando con FPGAs
 
+TODO
 
-## Descargas
+# Descargas
 
 | Fichero          |   Descripción  
 |------------------|----------------  
@@ -202,7 +203,7 @@ Opcionalmente instalar el terminal de comunicaciones [ScriptCommunicator](https:
 | [makespace-17.zip](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/makespace-17.zip)             |  Colección usada en el taller
 
 
-## Fotos
+# Fotos
 
 TODO
 
@@ -213,7 +214,7 @@ TODO
 # Licencia
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-02-24-IV-jornadas-informatica-UAL/wiki/attribution-share-alike-creative-commons-license.png)
 
-## Más información
+# Más información
 * [Tarjeta Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
 * [Icestudio](https://github.com/FPGAwars/icestudio)
 * [Soporte Imprimible para Icezum Alhambra](https://github.com/FPGAwars/Icezum-Alhambra-3D-support/wiki)
@@ -222,14 +223,14 @@ TODO
 * [Puntero para Servo Futaba 3003](https://github.com/Obijuan/3D-parts/wiki/Puntero-para-Servo-Futaba-3003)
 * [Alhambra Button](https://github.com/PCBPrints/Alhambra-button/wiki). Periférico con pulsador para la Icezum Alhambra
 
-## Créditos
+# Créditos
 * Proyecto Icestorm, por [Clifford Wolf](https://github.com/cliffordwolf)
 * Apio, por [Jesús Arroyo](https://github.com/Jesus89)
 * Icestudio, por [Jesús Arroyo](https://github.com/Jesus89)
 * Tarjeta Icezum Alhambra v1.1, por [Eladio Delgado](https://twitter.com/EladioDM)
 * Logo de FPGAwars, por Juanillo Pino
 
-## Agradecimientos
+# Agradecimientos
 
 
 
