@@ -1,4 +1,4 @@
-![]()
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/Portada-taller-makespace-madrid-fpgas-libres.jpg)
 
 # Taller de electrónica digital para Makers, con FPGAs Libres
 ## Ficha
