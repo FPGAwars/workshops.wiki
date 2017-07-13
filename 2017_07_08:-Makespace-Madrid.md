@@ -32,6 +32,8 @@ TODO
 
 * [Icestudio 0.3](https://github.com/FPGAwars/icestudio/releases/tag/0.3.0)
 * [Placa Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
+* Un servo tipo Futaba 3003 o compatible
+* Un sensor de Infrarrojos de 5v, con 3 pines: vcc, gnd y señal
 
 # Parte I: Instalación de las herramientas software
 
