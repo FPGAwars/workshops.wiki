@@ -39,9 +39,13 @@ Para realizar el taller, necesitamos tener instalada la herramienta [Icestudio](
 
 ## Instalando Icestudio
 
-Descargar el fichero de instalación, según el sistema operativo:
+* **Paso 1**: Descargar el fichero de instalación, según el **sistema operativo**. Elegir la opción de 64 ó 32 bits, según el ordenador que se tenga:
 
 * **GNU/Linux**: ([AppImage-64bits](https://github.com/FPGAwars/icestudio/releases/download/0.3.0/icestudio-0.3.0-linux64.AppImage)) o  ([AppImage-32bits](https://github.com/FPGAwars/icestudio/releases/download/0.3.0/icestudio-0.3.0-linux32.AppImage))
+
+* **Mac**: ([dmg-64bits](https://github.com/FPGAwars/icestudio/releases/download/0.3.0/icestudio-0.3.0-osx64.dmg))
+
+* **Windows**: ([Instalador-64bits](https://github.com/FPGAwars/icestudio/releases/download/0.3.0/icestudio-0.3.0-win64.exe)) ([Instalador-32bits](https://github.com/FPGAwars/icestudio/releases/download/0.3.0/icestudio-0.3.0-win32.exe))
 
 # Parte II: Frikeando con FPGAs
 
