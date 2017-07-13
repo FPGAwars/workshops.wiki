@@ -73,15 +73,15 @@ Se nos abrirá una ventana donde pondrá el **progreso de la instalación**. Dep
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/Instalacion/Instalacion-03.jpg)
 
-Una vez finalizada la instalación, aparecerá esta ventana:
+Una vez **finalizada la instalación**, aparecerá esta ventana:
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/Instalacion/Instalacion-04.jpg)
 
-y pulsamos en OK para finalizar
+y pulsamos en **OK** para terminar
 
 ### Paso 5: Comprobar la toolchain (Opcional)
 
-Este paso se puede realizar más adelante, sin embargo esto le servirá a la gente que quiera hacer pruebas de síntesis pero que no tenga una placa con FPGA libre
+Este paso se puede realizar más adelante, sin embargo esto le servirá a la gente que quiera hacer pruebas de síntesis pero que **NO tenga** una placa con FPGA libre
 
 
 
