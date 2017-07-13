@@ -192,7 +192,39 @@ Opcionalmente instalar el terminal de comunicaciones [ScriptCommunicator](https:
 
 # Parte II: Frikeando con FPGAs
 
-TODO
+* Circuito "Hola Mundo" para encender el LED0. Hecho desde cero
+* Cambiar el led por el 7
+* Encender 2 leds en paralelo, con dos cables (practicar el copy & paste)
+* Encender 2 leds, con cables unidos (para practicar cableado)
+* Encender todos los leds impares, usando bloques "1" alternativos (antorcha, switch)
+* Vamos a definir nuestro propio bloque constante: Circuito con 1 salida. Hacer un "Selfie" y poner nuestra imagen en el bloque
+* Hacer un ejemplo "hola mundo" con el nuevo bloque
+* Meter el bloque nuevo en la colección makespace-17
+* Bombeo de bits: Ejemplo de led parpadeante
+* Dos leds que parpadean a diferentes velocidades
+* Dos leds palpitando a la vez
+* Puerta NOT: Dos leds palpitando alternativamente
+
+* Botón "Hola mundo": conectar el sw1 a un led
+* Dos botones sin memoria, conectados a leds
+* Modificar un botón para que sea "con memoria": Pulsador de cambio
+* Meterse dentro del pulsador de cambio ¿Qué hay? Es un ejemplo de bloque definido mediante verilo (avanzado)
+* TEMPORIZADOR: ejemplo de un led encendido durante 5 segundos, y que luego se apaga
+* Entrar dentro del temporizador: Ejemplo de bloque hecho a partir de otros bloques
+* Ejemplo de Servo: Servobit90: conectar el servo Futaba 3003 al botón (OJO! Está calibrado para un Futaba 3003!!). 
+* Ejemplo del MONÓCULO!!!
+* Ajustando los valores de las posiciones del servo: ServoBit: Concepto de Parámetro. Conectar otros servos que no sean futaba 3003... o usar un Futaba 3003 pero cambiando las posiciones
+* CREAR un componente nuevo (MiServobit) con los nuevos valores
+* Ejercicio: Barrera de entrada manual. Al dar a un pulsador se abre la puerta. Al volver a dar se cierra
+* Ejercicio: Puerta temporizada: Al darle al pulsador se abre la barrera/puerta. Al cabo de 3 segundos se cierra sola
+* Mismo ejercicio: pero la detección se hace automáticamente, mediante un sensor de IR
+* Ejercicio: Barrera de enrada con detección de entrada / salida con IR (Necesarios 2 IRs)
+* Ejemplo: Perrito Contento: Conectar un corazón al servo, para que oscile de un lado a otro
+* Ejemplo: Posicionamiento de un servo en cualquier posición: Con ServoTime
+* Ejemplo: Secuencia de movimiento desde una rom (8 posiciones)
+* Puerto Serie: Uso de la señal DTR para mover el ServoBit
+* Posicionamiento del ServoTime en la posición especificada desde el ordenador (ScriptCommunicator)
+
 
 # Descargas
 
