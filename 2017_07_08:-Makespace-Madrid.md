@@ -39,13 +39,33 @@ Para realizar el taller, necesitamos tener instalada la herramienta [Icestudio](
 
 ## Instalando Icestudio
 
-* **Paso 1**: Descargar el fichero de instalación, según el **sistema operativo**. Elegir la opción de 64 ó 32 bits, según el ordenador que se tenga:
+### **Paso 1**: Descargar el fichero de instalación, según el **sistema operativo**. Elegir la opción de 64 ó 32 bits, según el ordenador que se tenga:
 
 * **GNU/Linux**: ([AppImage-64bits](https://github.com/FPGAwars/icestudio/releases/download/0.3.0/icestudio-0.3.0-linux64.AppImage)) o  ([AppImage-32bits](https://github.com/FPGAwars/icestudio/releases/download/0.3.0/icestudio-0.3.0-linux32.AppImage))
 
 * **Mac**: ([dmg-64bits](https://github.com/FPGAwars/icestudio/releases/download/0.3.0/icestudio-0.3.0-osx64.dmg))
 
 * **Windows**: ([Instalador-64bits](https://github.com/FPGAwars/icestudio/releases/download/0.3.0/icestudio-0.3.0-win64.exe)) ([Instalador-32bits](https://github.com/FPGAwars/icestudio/releases/download/0.3.0/icestudio-0.3.0-win32.exe))
+
+### Paso 2: Ejecutar el instalador
+
+* **GNU/Linux**: Paso no necesario. Pasar al siguiente paso
+* **Mac**: ??
+* **Windows**: Arrancar el instalador, y en las opciones que aparecen apretar siempre en la tecla siguiente
+
+### Paso 3: Arrancar Icestudio
+
+* **GNU/LInux**: Dar permisos de escritura al fichero descargado en el paso 1 y ejecutarlo
+* **Mac**: ???
+* **Windows**: Buscar por la aplicación Icestuddio recién instalada, y ejecutarla
+
+Al arrancar Icestudio aparecerá una ventana como esta:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/Instalacion/Instalacion-01.png)
+
+### Paso 4: Instalar la toolchain
+
+TODO
 
 # Parte II: Frikeando con FPGAs
 
