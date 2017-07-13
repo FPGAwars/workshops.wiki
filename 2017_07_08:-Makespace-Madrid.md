@@ -95,6 +95,19 @@ Nos aparecerá el circuito en la ventana, junto con una notificación verde indi
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/Instalacion/Instalacion-06.jpg)
 
+Ahora probamos a sintetizar el circuito, pulsando en la opción Herramientas/Sintetizar:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/Instalacion/Instalacion-07.jpg)
+
+Empezará la síntesis del circuito. Al cabo de pocos segundos aparecerá un mensaje verde de confirmación de que la síntesis se ha hecho bien, junto a los recursos consumidos:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/Instalacion/Instalacion-08.png)
+
+¡Ya estamos listos para continuar con la instalación!
+
+### Paso 6: Habilitar el driver de la tarjeta con FPGA libre
+
+TODO
 
 # Parte II: Frikeando con FPGAs
 
