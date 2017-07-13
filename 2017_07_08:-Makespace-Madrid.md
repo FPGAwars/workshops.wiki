@@ -151,7 +151,21 @@ Nos aparecerá el circuito en la ventana, junto con una notificación verde indi
 
 Nos aseguramos que la placa de la FPGA está conectada en el USB y le damos a la opción de **Herramientas/cargar**:
 
-TODO
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/Instalacion/Instalacion-12-bis.jpg)
+
+y comenzará la descarga. Nos aparecerá una notificación indicando que **ha comenzaddo la carga**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/Instalacion/Instalacion-12.png)
+
+A los pocos segundos debe aparecer otra **notificación verde** indicado que ya está **todo ok**:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/Instalacion/Instalacion-13.png)
+
+**¡¡Ya estamos listos para hacer el taller!!**  :-)
+
+### Solucionando problemas
+
+
 
 # Parte II: Frikeando con FPGAs
 
