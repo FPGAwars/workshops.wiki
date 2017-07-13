@@ -170,9 +170,25 @@ Si no podido realizar la carga del circuito y aparece un mensaje de error con el
 
 ## Instalación 2: Colección makespace-17
 
+Los bloques y ejemplos de icestudio se agrupan en **colecciones**. Lo siguiente será instalar la colección del **taller del Makespace**, que trae los bloques y ejemplos que usaremos. Para ello hay que hacer lo siguiente:
+
+* Descargar este fichero: [makespace-17.zip](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/makespace-17.zip) (No descomprimir el archivo)
+
+* Abrir Icestudio
+
+* **Añadir la colección a Icestudio**: Ir a la opción **Herramientas/Colecciones/Añadir**. Seleccionar el archivo descargado previamente (makespace-17.zip)
+
+* **Seleccionar la colección makespace-17**: Ir a la opción Select/Collection/makespace-17
+
+En menú superior veremos las **nuevas opciones** que aparecen para mostrar los bloques. También tendremos **ejemplos nuevos** en Archivo/ejemplos
+
 ## Instalación 3: Programa Inkscape (opcional)
 
+Opcionalmente instalar el programa [Inkscape](https://inkscape.org/es/). Lo usaremos para las figuras de **nuestros propios bloques personalizados**
+
 ## Instalación 4: Programa Scriptcommunicator (opcional)
+
+Opcionalmente instalar el terminal de comunicaciones [ScriptCommunicator](https://github.com/szieke/ScriptCommunicator_serial-terminal#downloads-release-0502). Lo usaremos para conectar nuestros circuitos con el ordenador
 
 # Parte II: Frikeando con FPGAs
 
@@ -183,7 +199,7 @@ Si no podido realizar la carga del circuito y aparece un mensaje de error con el
 |------------------|----------------  
 | []()             |   
 | []()             |       
-| []()             |  Colección usada en el taller
+| [makespace-17.zip](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/makespace-17.zip)             |  Colección usada en el taller
 
 
 ## Fotos
