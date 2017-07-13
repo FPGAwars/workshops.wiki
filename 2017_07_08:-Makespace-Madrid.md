@@ -26,7 +26,7 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
 
 Para realizar el taller, necesitamos tener instalada la herramienta [Icestudio](https://github.com/FPGAwars/icestudio) y la **colección** con los bloques y ejemplos que usaremos. Opcionalmente, se instalará el terminal de comunicaciones [ScriptCommunicator](https://github.com/szieke/ScriptCommunicator_serial-terminal/tree/master/ScriptCommunicator) y el programa de dibujo 2D [Inkscape](https://inkscape.org/es/)
 
-## Instalando Icestudio
+## Instalación 1: Icestudio
 
 Dejaremos instalado y configurado el programa Icestudio. Estos pasos **sólo hay que hacerlos la primera vez**. Luego, una vez listo, simplemente se arranca icestudio, se conecta la placa y a trabajar
 
@@ -167,6 +167,12 @@ Si no podido realizar la carga del circuito y aparece un mensaje de error con el
 * (Usuarios de windows): Si los problemas persisten, otra opción es **conectar un hub usb** (que nos asegura que no hay drivers instalados), conectar la placa a uno de esos USB del hub y volver a **habilitar el driver**, siguiente las instrucciones del **paso 6**
 
 * Si no se consiguen resolver los problemas, **escribir un correo en la [lista de FPGAwars](https://groups.google.com/forum/#!forum/fpga-wars-explorando-el-lado-libre)**, aportando toda la información posible: sistema operativo, placa conectada, errores que aparecen, pruebas hechas, etc, para poder solucionarlo entre todos
+
+## Instalación 2: Colección makespace-17
+
+## Instalación 3: Programa Inkscape (opcional)
+
+## Instalación 4: Programa Scriptcommunicator (opcional)
 
 # Parte II: Frikeando con FPGAs
 
