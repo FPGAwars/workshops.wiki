@@ -211,11 +211,36 @@ Opcionalmente instalar el terminal de comunicaciones [ScriptCommunicator](https:
 
 # Parte II: Frikeando con FPGAs
 
-* Circuito "Hola Mundo" para encender el LED0. Hecho desde cero
-* Cambiar el led por el 7
-* Encender 2 leds en paralelo, con dos cables (practicar el copy & paste)
-* Encender 2 leds, con cables unidos (para practicar cableado)
-* Encender todos los leds impares, usando bloques "1" alternativos (antorcha, switch)
+Comenzamos la creación de circuitos digitales, sintetizándolos en la placa Icezum Alhambra
+
+## Ejemplos básicos I
+
+Haremos **circuitos digitales muy básicos** para aprender a manejar **icestudio** y aprender a sintetizar los circuitos en la placa **Icezum Alhambra**
+
+Comenzamos con el circuito "hola mundo" que simplemente **enciende un led**:
+
+![](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/01-ledon.png)
+
+Con este ejemplo aprendemos a crear pines de salida y a tirar cables. Para sintetizarlo y cargarlo en la placa le damos a la opción **Herramientas/cargar**. Veremos cómo el LED0 se enciende, y el resto permanecen apagados
+
+Ahora usaremos una de las características más importantes del hardware: el **paralelismo**. Para encender 2 leds, hacemos un "copy & paste" del circuito original, y cambiamos el **LED0** por **LED7**:
+
+![](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/02-two-ledson.png)
+
+Otro circuito equivalente es conectar **dos cables** desde un único bit a 1. Aunque en el dibujo aparecen como 2 cables conectados, en realidad se trata de 2 cables independientes y hay que tirarlos como tales: desde la parte derecha del bloque 1 hasta la parte izquierda de cada bloque amarillo de salida
+
+![](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/03-two-ledson-one-bit-block.png)
+
+* **Ejercicio**: Hacer un circuito que encienda todos los leds impares
+
+**Solución**:
+
+![](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/04-leds-impares.png)
+
+## Personalizando bloques
+
+TODO
+
 * Vamos a definir nuestro propio bloque constante: Circuito con 1 salida. Hacer un "Selfie" y poner nuestra imagen en el bloque
 * Hacer un ejemplo "hola mundo" con el nuevo bloque
 * Meter el bloque nuevo en la colección makespace-17
