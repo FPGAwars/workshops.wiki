@@ -9,7 +9,8 @@
 * **Duración**: 2h
 * **Fecha**:  08 de Julio de 2017, en primera convocatoria, y 13/Julio/2017 en la segunda :-)
 * **Hora**: 18:00h
-* **Destacado**: El taller estaba planificado para el 8 de Julio, sin embargo... en vez del taller había preparada una celebración sorpresa para Obijuan con motivo del O'Reilly Open Source Awards :-) Así que el taller se aplazó al 13 de Julio
+* **Asistentes**: 10
+* **Destacado**: El taller estaba planificado para el 8 de Julio, sin embargo... en vez del taller había preparada [una fiesta sorpresa para Obijuan](https://github.com/Obijuan/myslides/wiki/2017_05_11:-Entrega-del-O'Reilly-Open-Source-Award-2017#fiesta-sorpresa-en-el-makespace) con motivo del O'Reilly Open Source Awards :-) Así que el taller se aplazó al 13 de Julio
 
 ## Resumen
 
