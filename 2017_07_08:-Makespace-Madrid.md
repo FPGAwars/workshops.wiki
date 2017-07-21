@@ -24,7 +24,8 @@ TODO
 
 |     |      |
 |-----|------|
-| [[https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/contenido/icestudio-logo.jpg|width=250px]] | [Icestudio 0.3](https://github.com/FPGAwars/icestudio/releases/tag/0.3.0)
+| [[https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/contenido/icestudio-logo.jpg|width=250px]] | [Icestudio 0.3](https://github.com/FPGAwars/icestudio/releases/tag/0.3.0). Entorno gráfico, libre y multiplataforma, para trabajar con placas con FPGAs libres
+| [[https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/contenido/inkscape_logo.png|width=250px]] | []() Programa libre y multiplataforma para dibujo vectorial
 | [[https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/contenido/icezum-alhambra.jpg|width=250px]] | [Placa Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki) |
 | [[https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/contenido/Servo-futaba-3003-2.jpg|width=250px]] | Un servo tipo Futaba 3003 o compatible
 | [[https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/contenido/sensor-ir.jpg|width=250px]] |Un sensor de Infrarrojos de 5v, con 3 pines: vcc, gnd y señal
