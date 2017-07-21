@@ -237,7 +237,7 @@ Opcionalmente instalar el terminal de comunicaciones [ScriptCommunicator](https:
 
 # Fotos
 
-TODO
+[Album de fotos completo en Google](https://photos.app.goo.gl/6lZlKfNDdGw200Mz1)
 
 # Autores
 * Jesús Arroyo
