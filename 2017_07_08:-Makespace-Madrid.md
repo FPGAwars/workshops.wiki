@@ -22,13 +22,13 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
 
 # Contenido
 
-* Parte I: Instalación de las herramientas software  
+* [Parte I: Instalación de las herramientas software](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#parte-i-instalaci%C3%B3n-de-las-herramientas-software) 
   * Instalación 1: Icestudio  
   * Instalación 2: Colección Makespace-17  
   * Instalación 3: Programa Inkscape (Opcional)   
   * Instalación 4: Programa ScriptCommunicator (Opcional)  
 
-* Parte II: Frikeando con FPGAs
+* [Parte II: Frikeando con FPGAs](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#parte-ii-frikeando-con-fpgas)
    
 
 # Herramientas y material
