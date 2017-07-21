@@ -22,7 +22,14 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
 
 # Contenido
 
-TODO
+* Parte I: Instalación de las herramientas software  
+  * Instalación 1: Icestudio  
+  * Instalación 2: Colección Makespace-17  
+  * Instalación 3: Programa Inkscape (Opcional)   
+  * Instalación 4: Programa ScriptCommunicator (Opcional)  
+
+* Parte II: Frikeando con FPGAs
+   
 
 # Herramientas y material
 
