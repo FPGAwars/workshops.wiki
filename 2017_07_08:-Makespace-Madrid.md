@@ -12,6 +12,8 @@
 * **Asistentes**: 10
 * **Destacado**: El taller estaba planificado para el 8 de Julio, sin embargo... en vez del taller había preparada [una fiesta sorpresa para Obijuan](https://github.com/Obijuan/myslides/wiki/2017_05_11:-Entrega-del-O'Reilly-Open-Source-Award-2017#fiesta-sorpresa-en-el-makespace) con motivo del O'Reilly Open Source Awards :-) Así que el taller se aplazó al 13 de Julio
 
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/images/makespacemadrid_w2-logo.png)
+
 ## Resumen
 
 Introducción al diseño de circuitos digitales usando **Icestudio** y la placa **Icezum Alhambra**, con un enfoque puramente práctico. Se comienza por lo más sencillo: encender un led y se van introduciendo otros elementos gradualmente. Se utilizan servos y sensores de IR para **hacer pequeños automatismos**
