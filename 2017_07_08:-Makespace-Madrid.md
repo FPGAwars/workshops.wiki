@@ -231,6 +231,7 @@ Este ejemplo está accesible desde el menú **Archivo/Ejemplos/01-Basicos/01-led
 
 En Icestudio estamos "dentro" de la FPGA. Para encender un led, tenemos que sacar un bit 1 hacia fuera de la FPGA, donde están conectados los leds de la Icezum Alhambra. Lo primero es **colocar el pin para salir al exterior**. Lo hacemos desde la opción de menú: **Básico/Salida**.
 
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/ledon-example-02.png)
 
 
 Le podemos dar el nombre que queramos. Ponemos por ejemplo LED. Una vez colocado, le damos al desplegable que tiene y seleccionamos el led al que lo queremos conectar: por ejemplo el **LEDO**
