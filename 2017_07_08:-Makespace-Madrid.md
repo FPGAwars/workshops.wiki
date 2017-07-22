@@ -306,7 +306,10 @@ Veremos cómo **el LED0 se enciende**, y el resto permanecen apagados
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/Picture-01-hola-mundo.jpg)
 
-(GIF animado con la creación del hola mundo, y la carga desde icestudio)
+En esta **animación** se muestra el proceso completo de **creación del circuito hola mundo desde cero**, y su **carga** en la Icezum Alhambra
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/Ledon-icestudio-anim-1.gif)
+
 (GIF animado con el vídeo de la alhambra durante el proceso de carga)
 
 #### Ejercicio:
