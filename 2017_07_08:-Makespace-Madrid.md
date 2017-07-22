@@ -320,7 +320,12 @@ El resultado en la placa es este:
 
 #### Experimento: El circuito es no volátil
 
-TODO
+Cuando cargamos el circuito en la placa, en realidad se queda grabado en una **memoria flash**, de manera que al alimentar la placa, se carga automáticamente el circuito. Esto permite que nuestros circuitos **sean no volátiles**: Si desconectamos la placa de ordenador, y la volvermos a conectar, se configurará la FPGA y se encenderá el led (que es el último circuito que hemos cargado)
+
+Tambien podemos alimentar la placa través del **jack de alimentación**, y así nuestro circuito será autónomo (no necesitamos estar conectados al PC). En esta foto vemos la placa cargada con el circuito "hola mundo", conectado a una **pila de 9v**
+
+(FOTO)
+
 
 ### Ejemplo 2: Encendiendo 2 leds
 
