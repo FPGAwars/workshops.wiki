@@ -309,9 +309,9 @@ Veremos cómo **el LED0 se enciende**, y el resto permanecen apagados
 (GIF animado con la creación del hola mundo, y la carga desde icestudio)
 (GIF animado con el vídeo de la alhambra durante el proceso de carga)
 
-#### Ejercicios:
+#### Ejercicio:
 
-TODO
+* Cambiar el led del puerto de salida para que sea otro diferente, por ejemplo el LED7. Cambiarlo y volver a cargar el circuito. Probar con otros leds: LED1, LED2, etc
 
 ### Ejemplo 2: Encendiendo 2 leds
 
