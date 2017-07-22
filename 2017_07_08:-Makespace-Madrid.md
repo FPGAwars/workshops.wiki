@@ -281,16 +281,38 @@ Nos situamos en la **parte izquierda del pin de salida**. El cursor cambia de cr
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/ledon-example-14.png)
 
-Con este ejemplo hemos aprendido a crear **pines de salida** y a **tirar cables**. Para sintetizarlo y cargarlo en la placa le damos a la opción **Herramientas/cargar**. 
+Con este ejemplo hemos aprendido a crear **pines de salida** y a **tirar cables**. Ahora lo sintetizaremos y cargaremos en la placa Icezum Alhambra. Nos aseguramos que está **conectada al USB del ordenador**. En la parte inferior hay un **led azul** (PWR) encendido que indica que está alimentada
 
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/led-on-example-placa-01.jpg)
 
+Para **sintetizarlo** y **cargarlo** en la placa le damos a la opción **Herramientas/cargar**
 
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/ledon-example-15.png) 
 
+Nos aparecerá una **notificación** en la parte inferior derecha de la pantalla, indicando que **comienza la carga**
 
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/ledon-example-16.png)
+
+En la Icezum se encederá un **led naranja** en la parte superior, etiquetado como **CFG** para indicar que ha comenzado la **configuración** de la FPGA
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/led-on-example-placa-02.jpg)
+
+Al cabo de unos segundos aparecen en la pantalla las **notificaciones** que nos indica que la **carga ha finalizado**, así como los recursos utilizados
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/ledon-example-17.png)
 
 Veremos cómo el LED0 se enciende, y el resto permanecen apagados
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/Picture-01-hola-mundo.jpg)
+
+(GIF animado con la creación del hola mundo, y la carga desde icestudio)
+(GIF animado con el vídeo de la alhambra durante el proceso de carga)
+
+### Ejercicios:
+
+TODO
+
+### Ejemplo 2: Encendiendo 2 leds
 
 Ahora usaremos una de las características más importantes del hardware: el **paralelismo**. Para encender 2 leds, hacemos un "copy & paste" del circuito original, y cambiamos el **LED0** por **LED7**:
 
