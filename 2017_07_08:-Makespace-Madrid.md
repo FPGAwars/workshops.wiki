@@ -310,11 +310,17 @@ En esta **animación** se muestra el proceso completo de **creación del circuit
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/Ledon-icestudio-anim-1.gif)
 
-(GIF animado con el vídeo de la alhambra durante el proceso de carga)
+El resultado en la placa es este:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/Video-ledon-2-anim.gif)
 
 #### Ejercicio:
 
 * Cambiar el led del puerto de salida para que sea otro diferente, por ejemplo el LED7. Cambiarlo y volver a cargar el circuito. Probar con otros leds: LED1, LED2, etc
+
+#### Experimento: El circuito es no volátil
+
+TODO
 
 ### Ejemplo 2: Encendiendo 2 leds
 
