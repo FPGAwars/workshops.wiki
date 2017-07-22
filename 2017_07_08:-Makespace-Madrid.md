@@ -326,6 +326,7 @@ Tambien podemos alimentar la placa través del **jack de alimentación**, y así
 
 (FOTO)
 
+Para conectar la alimentación el **interruptor rojo** de la parte inferior tiene que estar **desplazado hacia la izquierda**. Si lo llevamos a la derecha se desconecta la alimentación y el led se apaga
 
 ### Ejemplo 2: Encendiendo 2 leds
 
