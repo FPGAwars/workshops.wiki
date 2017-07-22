@@ -227,6 +227,8 @@ A continuación **colocamos el bit 1**, pinchando en **Const/Bits/1**. Vemos que
 
 Con este ejemplo hemos aprendido a crear **pines de salida** y a **tirar cables**. Para sintetizarlo y cargarlo en la placa le damos a la opción **Herramientas/cargar**. Veremos cómo el LED0 se enciende, y el resto permanecen apagados
 
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/Picture-01-hola-mundo.jpg)
+
 Ahora usaremos una de las características más importantes del hardware: el **paralelismo**. Para encender 2 leds, hacemos un "copy & paste" del circuito original, y cambiamos el **LED0** por **LED7**:
 
 ![](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/02-two-ledson.png)
