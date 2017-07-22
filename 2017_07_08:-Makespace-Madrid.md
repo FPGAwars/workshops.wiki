@@ -347,6 +347,7 @@ Y tiramos un **cable** para unirlo con el pin de salida
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/02-led-off.png)
 
+Lo cargamos en la placa. Vermos como ahora el **LED0** ya **NO** está encendido
 
 ### Ejemplo 3: Encendiendo 2 leds
 
