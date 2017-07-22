@@ -301,7 +301,7 @@ Al cabo de unos segundos aparecen en la pantalla las **notificaciones** que nos 
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/ledon-example-17.png)
 
-Veremos cómo el LED0 se enciende, y el resto permanecen apagados
+Veremos cómo **el LED0 se enciende**, y el resto permanecen apagados
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/Picture-01-hola-mundo.jpg)
 
