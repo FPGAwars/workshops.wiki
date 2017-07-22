@@ -330,7 +330,21 @@ Para conectar la alimentación el **interruptor rojo** de la parte inferior tien
 
 ### Ejemplo 2: Apagando el led
 
-TODO
+Para hacer un circuito que **apague el led** que acabamos de encender, simplemente ponemos una constante de **bit 0** en vez de 1. Partiendo del circuito anterior, nos situamos sobre el bloque **Bit 1** y hacemos click con el botón izquierdo del ratón para que se **seleccione**. Aparecerá un borde azulado alrededor
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/ledoff-example-01.png)
+
+Pulsamos la tecla **delete** para eliminarlo. También se podría hacer desde el menú: Editar/Cortar
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/ledoff-example-02.png)
+
+Ahora colocamos la nueva **constante Bit 0**, que la encontramos en el menú superior en **Const/Bits/0**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/ledoff-example-03.png)
+
+Y tiramos un **cable** para unirlo con el pin de salida
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/02-led-off.png)
 
 
 ### Ejemplo 3: Encendiendo 2 leds
