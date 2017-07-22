@@ -257,9 +257,38 @@ Seleccionamos **LED0** y hacemos click. Ahora ya tenemos seleccionado **el pin d
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/ledon-example-08.png)
 
-A continuación **colocamos el bit 1**, pinchando en **Const/Bits/1**. Vemos que nos aparece un "1" con patitas :-) Yo me imagino siempre a los bits como unos bichitos que tienen patas y que van correteando por los cables. Y finalmente tiramos un cable desde el Bit 1 hasta el pin de salida 
+A continuación **colocamos el bit 1**, pinchando en **Const/Bits/1**
 
-Con este ejemplo hemos aprendido a crear **pines de salida** y a **tirar cables**. Para sintetizarlo y cargarlo en la placa le damos a la opción **Herramientas/cargar**. Veremos cómo el LED0 se enciende, y el resto permanecen apagados
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/ledon-example-09.png)
+
+Nos aparece el **bloque 1** en la posición de ratón. Lo colocamos como se muestra en la figura y hacemos **click** con el botón izquierdo del ratón
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/ledon-example-10.png)
+
+Vemos que nos aparece un "1" con patitas :-) Yo me imagino siempre a los bits como unos bichitos que tienen patas y que van correteando por los cables. Ahora **tiramos un cable** para unir el Bit 1 hasta el pin de salida. Nos situamos en la parte derecha del bloque 1 hasta que el cursos se convierta en **una cruz**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/ledon-example-11.png)
+
+Dejamos el **botón izquierdo pulsado** y movemos el ratón para que aparezca **el cable**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/ledon-example-12.png)
+
+Nos situamos en la **parte izquierda del pin de salida**. El cursor cambia de cruz a **mano cerrada**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/ledon-example-13.png)
+
+**Soltamos** el botón izquierdo. ¡Ya tenemos **nuestro primer circuito digital** creado! :-)
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/ledon-example-14.png)
+
+Con este ejemplo hemos aprendido a crear **pines de salida** y a **tirar cables**. Para sintetizarlo y cargarlo en la placa le damos a la opción **Herramientas/cargar**. 
+
+
+
+
+
+
+Veremos cómo el LED0 se enciende, y el resto permanecen apagados
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/Picture-01-hola-mundo.jpg)
 
