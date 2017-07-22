@@ -233,8 +233,19 @@ En Icestudio estamos "dentro" de la FPGA. Para encender un led, tenemos que saca
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/ledon-example-02.png)
 
+Nos aparece una ventana para introducir el **nombre del pin de salida**
 
-Le podemos dar el nombre que queramos. Ponemos por ejemplo LED. Una vez colocado, le damos al desplegable que tiene y seleccionamos el led al que lo queremos conectar: por ejemplo el **LEDO**
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/ledon-example-03.png)
+
+Podemos darle cualquier nombre, por ejemplo **LED**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/ledon-example-04.png)
+
+Pinchamos en **OK**. Nos aparece un bloque amarillo en la posición del ratón, con la etiqueta LED en la parte superior. Movemos el ratón para colocar el bloque donde queramos y hacemos **click con el botón izquierdo**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/ledon-example-05.png)
+
+Una vez colocado, le damos al desplegable que tiene y seleccionamos el led al que lo queremos conectar: por ejemplo el **LEDO**
 
 A continuación **colocamos el bit 1**, pinchando en **Const/Bits/1**. Vemos que nos aparece un "1" con patitas :-) Yo me imagino siempre a los bits como unos bichitos que tienen patas y que van correteando por los cables. Y finalmente tiramos un cable desde el Bit 1 hasta el pin de salida 
 
