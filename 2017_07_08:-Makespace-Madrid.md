@@ -29,7 +29,7 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
   * [Instalación 4: Programa ScriptCommunicator](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#instalaci%C3%B3n-4-programa-scriptcommunicator-opcional) (Opcional)  
 
 * [Parte II: Frikeando con FPGAs](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#parte-ii-frikeando-con-fpgas)
-   
+  * [Ejemplos Básicos I](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#ejemplos-b%C3%A1sicos-i)
 
 # Herramientas y material
 
