@@ -309,7 +309,7 @@ Veremos cómo **el LED0 se enciende**, y el resto permanecen apagados
 (GIF animado con la creación del hola mundo, y la carga desde icestudio)
 (GIF animado con el vídeo de la alhambra durante el proceso de carga)
 
-### Ejercicios:
+#### Ejercicios:
 
 TODO
 
