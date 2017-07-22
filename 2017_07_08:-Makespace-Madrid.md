@@ -324,7 +324,7 @@ Cuando cargamos el circuito en la placa, en realidad se queda grabado en una **m
 
 Tambien podemos alimentar la placa través del **jack de alimentación**, y así nuestro circuito será autónomo (no necesitamos estar conectados al PC). En esta foto vemos la placa cargada con el circuito "hola mundo", conectado a una **pila de 9v**
 
-(FOTO)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/ledon-example-18.jpg)
 
 Para conectar la alimentación el **interruptor rojo** de la parte inferior tiene que estar **desplazado hacia la izquierda**. Si lo llevamos a la derecha se desconecta la alimentación y el led se apaga
 
