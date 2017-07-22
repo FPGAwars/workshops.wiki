@@ -328,7 +328,12 @@ Tambien podemos alimentar la placa través del **jack de alimentación**, y así
 
 Para conectar la alimentación el **interruptor rojo** de la parte inferior tiene que estar **desplazado hacia la izquierda**. Si lo llevamos a la derecha se desconecta la alimentación y el led se apaga
 
-### Ejemplo 2: Encendiendo 2 leds
+### Ejemplo 2: Apagando el led
+
+TODO
+
+
+### Ejemplo 3: Encendiendo 2 leds
 
 Ahora usaremos una de las características más importantes del hardware: el **paralelismo**. Para encender 2 leds, hacemos un "copy & paste" del circuito original, y cambiamos el **LED0** por **LED7**:
 
