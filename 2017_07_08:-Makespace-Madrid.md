@@ -245,7 +245,17 @@ Pinchamos en **OK**. Nos aparece un bloque amarillo en la posición del ratón, 
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/ledon-example-05.png)
 
-Una vez colocado, le damos al desplegable que tiene y seleccionamos el led al que lo queremos conectar: por ejemplo el **LEDO**
+Hemos colocado un **pin de salida genérico**. Todavía no está asociado a ninguna pata físicia de la FPGA. En este ejemplo, queremos que se corresponda con la pata que está conectada al LED0 de la Icezum Alhambra. Esto lo establecemos desde el **menú desplegable que está dentro del bloque**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/ledon-example-06.png)
+
+Al hacer click con el botón izquierdo en él, nos aparecen los nombres de las patas físicas
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/ledon-example-06.png)
+
+Seleccionamos **LED0** y hacemos click. Ahora ya tenemos seleccionado **el pin de salida que se corresponde con el LED 0**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/ledon-example-07.png)
 
 A continuación **colocamos el bit 1**, pinchando en **Const/Bits/1**. Vemos que nos aparece un "1" con patitas :-) Yo me imagino siempre a los bits como unos bichitos que tienen patas y que van correteando por los cables. Y finalmente tiramos un cable desde el Bit 1 hasta el pin de salida 
 
