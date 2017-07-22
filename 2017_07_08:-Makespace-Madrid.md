@@ -211,17 +211,21 @@ Opcionalmente instalar el terminal de comunicaciones [ScriptCommunicator](https:
 
 # Parte II: Frikeando con FPGAs
 
-Comenzamos la creación de circuitos digitales, sintetizándolos en la placa Icezum Alhambra
+Comenzamos la creación de **circuitos digitales**, sintetizándolos en la placa **Icezum Alhambra**
 
 ## Ejemplos básicos I
 
-Haremos **circuitos digitales muy básicos** para aprender a manejar **icestudio** y aprender a sintetizar los circuitos en la placa **Icezum Alhambra**
-
 Comenzamos con el circuito "hola mundo" que simplemente **enciende un led**:
 
-![](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/01-ledon.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/01-ledon.png)
 
-Con este ejemplo aprendemos a crear pines de salida y a tirar cables. Para sintetizarlo y cargarlo en la placa le damos a la opción **Herramientas/cargar**. Veremos cómo el LED0 se enciende, y el resto permanecen apagados
+Este ejemplo está accesible desde el menú **Archivo/Ejemplos/01-Basicos/01-ledon**. Sin embargo, lo crearemos desde cero para aprender el manejo de icestudio
+
+En Icestudio estamos "dentro" de la FPGA. Para encender un led, tenemos que sacar un bit 1 hacia fuera de la FPGA, donde están conectados los leds de la Icezum Alhambra. Lo primero es **colocar el pin para salir al exterior**. Lo hacemos desde la opción de menú: **Básico/Salida**. Le podemos dar el nombre que queramos. Ponemos por ejemplo LED. Una vez colocado, le damos al desplegable que tiene y seleccionamos el led al que lo queremos conectar: por ejemplo el **LEDO**
+
+A continuación **colocamos el bit 1**, pinchando en **Const/Bits/1**. Vemos que nos aparece un "1" con patitas :-) Yo me imagino siempre a los bits como unos bichitos que tienen patas y que van correteando por los cables. Y finalmente tiramos un cable desde el Bit 1 hasta el pin de salida 
+
+Con este ejemplo hemos aprendido a crear **pines de salida** y a **tirar cables**. Para sintetizarlo y cargarlo en la placa le damos a la opción **Herramientas/cargar**. Veremos cómo el LED0 se enciende, y el resto permanecen apagados
 
 Ahora usaremos una de las características más importantes del hardware: el **paralelismo**. Para encender 2 leds, hacemos un "copy & paste" del circuito original, y cambiamos el **LED0** por **LED7**:
 
