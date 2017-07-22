@@ -215,13 +215,25 @@ Comenzamos la creación de **circuitos digitales**, sintetizándolos en la placa
 
 ## Ejemplos básicos I
 
-Comenzamos con el circuito "hola mundo" que simplemente **enciende un led**:
+Empezaremos con **circuitos sencillos que encienden los leds**. El primer de todos, el "hola mundo", lo haremos desde cero muy detalladamente, para mostrar la mecánica de funcionamiento. Para el resto de ejemplos se indicarán las opciones del menú que el usuario debe usar y se mostrará el circuito final que se tiene que crear, pero se dejan los pasos intermedios para que el usuario practique
+
+### Ejemplo "Hola mundo": Encender un led
+
+El circuito digital más sencillo que se puede hacer es el que enciende un led. Sólo hay que colocar un pin de salida, un bit a 1 y unirlos mediante un cable. El resultado final debe ser esto:
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/01-ledon.png)
 
-Este ejemplo está accesible desde el menú **Archivo/Ejemplos/01-Basicos/01-ledon**. Sin embargo, lo crearemos desde cero para aprender el manejo de icestudio
+Este ejemplo está accesible desde el menú **Archivo/Ejemplos/01-Basicos/01-ledon**. Sin embargo, **lo crearemos desde cero** para aprender el manejo de icestudio
 
-En Icestudio estamos "dentro" de la FPGA. Para encender un led, tenemos que sacar un bit 1 hacia fuera de la FPGA, donde están conectados los leds de la Icezum Alhambra. Lo primero es **colocar el pin para salir al exterior**. Lo hacemos desde la opción de menú: **Básico/Salida**. Le podemos dar el nombre que queramos. Ponemos por ejemplo LED. Una vez colocado, le damos al desplegable que tiene y seleccionamos el led al que lo queremos conectar: por ejemplo el **LEDO**
+**Abrimos Icestudio**. Nos aparecerá una pantalla en blanco como esta:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/ledon-example-01.png)
+
+En Icestudio estamos "dentro" de la FPGA. Para encender un led, tenemos que sacar un bit 1 hacia fuera de la FPGA, donde están conectados los leds de la Icezum Alhambra. Lo primero es **colocar el pin para salir al exterior**. Lo hacemos desde la opción de menú: **Básico/Salida**.
+
+
+
+Le podemos dar el nombre que queramos. Ponemos por ejemplo LED. Una vez colocado, le damos al desplegable que tiene y seleccionamos el led al que lo queremos conectar: por ejemplo el **LEDO**
 
 A continuación **colocamos el bit 1**, pinchando en **Const/Bits/1**. Vemos que nos aparece un "1" con patitas :-) Yo me imagino siempre a los bits como unos bichitos que tienen patas y que van correteando por los cables. Y finalmente tiramos un cable desde el Bit 1 hasta el pin de salida 
 
