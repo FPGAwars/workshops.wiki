@@ -449,6 +449,8 @@ TODO
 * Hacer un ejemplo "hola mundo" con el nuevo bloque
 * Meter el bloque nuevo en la colección makespace-17
 
+(Interior de los bloques)
+(Tooltips)
 
 ## Ejemplos básicos II
 
