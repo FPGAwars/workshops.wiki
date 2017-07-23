@@ -359,7 +359,26 @@ Lo cargamos en la placa. Vermos como ahora el **LED0** ya **NO** está encendido
 
 ### Ejemplo 3: Encendiendo 2 leds
 
-Ahora usaremos una de las características más importantes del hardware: el **paralelismo**. Para encender 2 leds, hacemos un "copy & paste" del circuito original, y cambiamos el **LED0** por **LED7**:
+Ahora usaremos una de las características más importantes del hardware: el **paralelismo**. Partimos del ejemplo original de encender un LED. Bien lo creamos desde cero o bien cargamos directamente el ejemplo desde el menú **Archivos/Ejemplos/01-Basicos/01-led-on**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/two-leds-example-01.png)
+
+Para encender 2 leds, hacemos un "copy & paste" del circuito original. Primero **seleccionamos el circuito**  manteniendo pulsado el botón izquierdo y moviendo el ratón hasta que la **ventana de selección** cubre todo el circuito
+
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/two-leds-example-02.png)
+
+Soltamos el botón. Los dos bloques del circuitos estarán **seleccionados**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/two-leds-example-03.png)
+
+Ahora hacemos el **copy & paste**. Se puede hacer através de la opción del menú: **Editar/Copiar** y luego **Editar/Pegar**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/two-leds-example-04.png)
+
+o también utilizando los **atajos de teclado** (lo más habitual y más rápido): primero pulsamos **ctrl-C** y luego **ctrl-V**
+
+, y cambiamos el **LED0** por **LED7**:
 
 ![](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/02-two-ledson.png)
 
