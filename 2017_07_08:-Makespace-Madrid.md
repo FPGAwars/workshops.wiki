@@ -378,6 +378,12 @@ Ahora hacemos el **copy & paste**. Se puede hacer através de la opción del men
 
 o también utilizando los **atajos de teclado** (lo más habitual y más rápido): primero pulsamos **ctrl-C** y luego **ctrl-V**
 
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/two-leds-example-05.png)
+
+Nos aparece una **copia del circuito** en la posición del ratón, que está seleccionado. Pulsando con el botón izquierdo del ratón sobre alguno de sus bloques **movemos el circuito** entero. Lo ponemos debajo del original
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/two-leds-example-06.png)
+
 , y cambiamos el **LED0** por **LED7**:
 
 ![](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/02-two-ledson.png)
