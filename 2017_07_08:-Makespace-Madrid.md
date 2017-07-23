@@ -441,7 +441,7 @@ Se propone como ejercicio hacer un circuito en el que se **enciendan los 4 leds 
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/leds-impares-on.png)
 
-## Personalizando bloques
+## Personalizando y documentando bloques
 
 ### Ejemplo 1: Bloques de bits constantes diferentes
 
