@@ -443,15 +443,29 @@ Se propone como ejercicio hacer un circuito en el que se **enciendan los 4 leds 
 
 ## Personalizando bloques
 
-TODO
+### Ejemplo 1: Bloques de bits constantes diferentes
+
+(Tooltips)  
+
+
+#### Ejercicio: Encender 2 leds con la antorcha :-)
+
+
+### Ejemplo 2: Comentarios
+(Comentarios: read/write, solo read)
+
+
+### Ejemplo 3: Bloque de bit constante personalizado
 
 * Vamos a definir nuestro propio bloque constante: Circuito con 1 salida. Hacer un "Selfie" y poner nuestra imagen en el bloque
 * Hacer un ejemplo "hola mundo" con el nuevo bloque
-* Meter el bloque nuevo en la colección makespace-17
+
+### Ejemplo 4: Metiendo nuestro bloque en la colección makespace-17
+
+### TODO
 
 (Interior de los bloques)  
-(Tooltips)  
-(Comentarios)
+
 
 ## Ejemplos básicos II
 
