@@ -398,19 +398,32 @@ En esta **animación** se puede ver el proceso completo de creación del circuit
 
 #### Circuito equivalente
 
-Otro circuito equivalente es conectar **dos cables** desde un único bit a 1. Borramos el bit 1 inferior
+Otro circuito equivalente es conectar **dos cables** desde un único bit a 1
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/two-ledson-example-one-bit-block.png)
+
+Para hacerlo, partimos del circuito anterior y borramos el bit 1 inferior
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/two-leds-example-09.png)
+
+Nos situamos en la parte derecha del bloque del bit 1, igual que hicimos para tirar un cable, hasta que el cursos se transforma en una cruz
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/two-leds-example-10.png)
+
+Apretamos el botón izquierdo y vemos cómo **aparece un cable nuevo**, que está unido al original. Esta unión se va desplazando según movemos el cable
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/two-leds-example-11.png)
+
+Finalmente nos situamos en la parte izquierda del bloque de salida del LED7 y **soltamos el botón** para completar el cable
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/two-leds-example-12.png)
+
+
+TODO
 
 #### Ejercicio: Encender todos los leds impares
 
 ### TODO
-
- Aunque en el dibujo aparecen como 2 cables conectados, en realidad se trata de 2 cables independientes y hay que tirarlos como tales: desde la parte derecha del bloque 1 hasta la parte izquierda de cada bloque amarillo de salida
-
-![](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/03-two-ledson-one-bit-block.png)
-
-* **Ejercicio**: Hacer un circuito que encienda todos los leds impares
 
 **Solución**:
 
