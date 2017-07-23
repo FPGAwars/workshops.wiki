@@ -35,6 +35,7 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
       * [Experimento: El circuito es NO volátil](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#experimento-el-circuito-es-no-vol%C3%A1til)
     * [Ejemplo 2: Apagando el led](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#ejemplo-2-apagando-el-led)
     * [Ejemplo 3: Encendiendo dos leds](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#ejemplo-3-encendiendo-2-leds)
+      * [Ejercicio: Encender todos los leds impares](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#ejercicio-encender-todos-los-leds-impares)
 
 
 # Herramientas y material
@@ -447,6 +448,10 @@ TODO
 * Vamos a definir nuestro propio bloque constante: Circuito con 1 salida. Hacer un "Selfie" y poner nuestra imagen en el bloque
 * Hacer un ejemplo "hola mundo" con el nuevo bloque
 * Meter el bloque nuevo en la colección makespace-17
+
+
+## Ejemplos básicos II
+
 * Bombeo de bits: Ejemplo de led parpadeante
 * Dos leds que parpadean a diferentes velocidades
 * Dos leds palpitando a la vez
