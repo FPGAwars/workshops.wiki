@@ -418,16 +418,25 @@ Finalmente nos situamos en la parte izquierda del bloque de salida del LED7 y **
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/two-leds-example-12.png)
 
+Vamos a **mover** el nuevo cable. Al situarnos encima se selecciona y aparece una **X roja**. Si pinchamos en esta X el cable se elimina (no es lo que queremos ahora)
 
-TODO
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/two-leds-example-13.png)
+
+Para **desplazarlo** pulsamos el botón izquierdo (aparece un círculo verde) y movemos el cable hacia la izquierda
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/two-leds-example-14.png)
+
+Soltamos el botón y ya hemos **finalizado** el circuito
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/two-leds-example-15.png)
 
 #### Ejercicio: Encender todos los leds impares
 
-### TODO
+Se propone como ejercicio hacer un circuito en el que se **enciendan los 4 leds impares**: LED1, LED3, LED5 Y LED7, **usando ún unico bloque bit 1**
 
 **Solución**:
 
-![](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/04-leds-impares.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/leds-impares-on.png)
 
 ## Personalizando bloques
 
