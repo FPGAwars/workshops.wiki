@@ -315,6 +315,12 @@ El resultado en la placa es este:
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/Video-ledon-2-anim.gif)
 
+Cuando hacemos un circuito en icestudio y lo cargamos, se **transfiere** a la FPGA. Si pudiésemos ver qué hay en el interior de la FPGA, veríamos nuestro circuito:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/01_1_Hola_Mundo-2.jpg) 
+
+Nuestro circuito de icestudio se ha **mapeado** en los recursos de la FPGA, y se ha **materializado físicamente**. Es decir, que nuestro circuito existe y **ocupa un espacio**. No es una simulación ni una emulación
+
 #### Ejercicio:
 
 * Cambiar el led del puerto de salida para que sea otro diferente, por ejemplo el LED7. Cambiarlo y volver a cargar el circuito. Probar con otros leds: LED1, LED2, etc
