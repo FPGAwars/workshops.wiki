@@ -443,16 +443,19 @@ Se propone como ejercicio hacer un circuito en el que se **enciendan los 4 leds 
 
 ## Personalizando y documentando bloques
 
-### Ejemplo 1: Bloques de bits constantes diferentes
+Los bloques los podemos **personalizar**, creando nuestros propios bloques con las imágenes o dibujos que queramos. También se puede añadir **documentación**
+
+### Ejemplo 1: Bloques de información
+
+(Comentarios: read/write, solo read)
+
+
+### Ejemplo 2: Bloques de bits constantes diferentes
 
 (Tooltips)  
 
 
 #### Ejercicio: Encender 2 leds con la antorcha :-)
-
-
-### Ejemplo 2: Comentarios
-(Comentarios: read/write, solo read)
 
 
 ### Ejemplo 3: Bloque de bit constante personalizado
