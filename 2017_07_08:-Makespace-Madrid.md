@@ -392,7 +392,9 @@ Ya tenemos el **circuito que enciende dos leds**, que en realidad son dos circui
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/two-leds-example-08.jpg)
 
-(Animacion)
+En esta **animación** se puede ver el proceso completo de creación del circuito
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-1/two-leds-icestudio-anim.gif)
 
 ### TODO
 
