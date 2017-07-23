@@ -31,6 +31,7 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
 * [Parte II: Frikeando con FPGAs](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#parte-ii-frikeando-con-fpgas)
   * [Ejemplos Básicos I](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#ejemplos-b%C3%A1sicos-i)
     * [Ejemplo "Hola mundo": Encendiendo un led](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#ejemplo-hola-mundo-encender-un-led)
+      * [Ejercicio](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#ejercicio)
     * [Ejemplo 2: Apagando el led](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#ejemplo-2-apagando-el-led)
     * [Ejemplo 3: Encendiendo dos leds](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#ejemplo-3-encendiendo-2-leds)
 
