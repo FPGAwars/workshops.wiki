@@ -556,7 +556,8 @@ Para practicar, se propone hacer un circuito que encienda los LEDs 6 y 1, utiliz
 ### TODO
 
 (Interior de los bloques)  
-(bloque 1 "inception")
+(bloque 1 "inception")  
+(Bloque troll-face!)  
 
 
 ## Ejemplos básicos II
