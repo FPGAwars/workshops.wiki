@@ -467,6 +467,9 @@ El bloque de texto de la parte inferior **no tiene marco**, pero se puede mover 
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-comentarios-05.png)
 
+El bloque superior es de **lectura/escritura**. Esto significa que lo podemos editar y cambiar el tamaño de la ventana de texto. Nos situamos encima del bloque y hacemos click para entrar en **modo edición**. Ahora podemos editar el texto. Añadimos una cadena al final
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-comentarios-06.png)
 
 (Comentarios: read/write, solo read)
 
