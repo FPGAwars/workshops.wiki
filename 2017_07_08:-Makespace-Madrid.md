@@ -534,11 +534,11 @@ Todos estos bloques hacen lo mismo: **encender el led**. Son en realidad bloques
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-bits-04.png)
 
-Los leds pares se han conectado a las constantes 0. En realidad no hace falta, porque por defecto estarán apagados. Pero se han añadido en el ejemplo para mostrar ambos estados. Así, tenemos los bits clásicos: 0,1. La misma versión con "patitas", que es la que hemos usado en los ejemplos anteriores. Y la versión con antorchar e interruptores. En nuestros diseños podremos usar cualquiera de esos bloques indistintamente o crear los nuestros propios
+Los leds **pares** se han conectado a las **constantes 0**. En realidad no hace falta, porque por defecto estarán apagados. Pero se han añadido en el ejemplo para mostrar ambos estados. Así, tenemos los **bits clásicos**: 0,1. La misma versión con **"patitas"**, que es la que hemos usado en los ejemplos anteriores. Y la versión con **antorchar** e **interruptores**. En nuestros diseños podremos usar cualquiera de esos bloques indistintamente o crear los nuestros propios
 
 #### Ejercicio:
 
-Para practicar, se propone hacer un circuito que encienda los LEDs 6 y 1, utilizando la antorcha. Esta se encuentra en el menú **Const/Bits/1-torch**
+Para practicar, se propone hacer un circuito que encienda los LEDs 6 y 1, utilizando la **antorcha**. Esta se encuentra en el menú **Const/Bits/1-torch**
 
 * **Solución**:
 
