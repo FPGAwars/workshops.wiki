@@ -447,6 +447,17 @@ Los bloques los podemos **personalizar**, creando nuestros propios bloques con l
 
 ### Ejemplo 1: Bloques de información
 
+Añadir **información de texto** a nuestros circuitos es muy importante, para tenerlos bien documentados. Esto lo hacemos añadiendo **bloques de información**. Vamos a abrir el ejemplo que hay en **Archivo/Ejemplos/02-Bloques-Personalizados/01-Comentarios**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-comentarios-01.png)
+
+Se nos carga el circuito "hola mundo" que ya conocemos, pero con **comentarios**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-comentarios-02.png)
+
+TODO
+
+
 (Comentarios: read/write, solo read)
 
 
