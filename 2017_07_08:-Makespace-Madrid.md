@@ -548,6 +548,28 @@ Para practicar, se propone hacer un circuito que encienda los LEDs 6 y 1, utiliz
 
 ### Ejemplo 3: Bloque de bit constante personalizado
 
+Con **Icestudio** podemos crear **nuestros propios bloques personalizados**. Haremos nuestra propia versión del bloque de **bit 1 constante**, con **nuestra foto**
+
+Abrimos un **proyecto nuevo**, pinchando en **Archivo/Nuevo** para que nos aparezca una ventana nueva y vacía. Nuestro bloque constante es un circuito que sólo tiene **una salida**, que estará siempre a 1, y ninguna entrada. Lo crearemos basándono en los bloques que ya conocemos
+
+Partimos del **circuito "hola mundo"** que enciende un led, que ya sabemos hacer. Podemos usar cualquiera de los bloques constantes que ya conocemos (antorcha, switch, 1, ó 1 con patitas). Yo usaré la antorcha:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-bits-personalizado-01.png)
+
+El **bloque amarillo** etiquetado como LED se corresponde con un **pin físico de la FPGA**. Par definir nuestro bloque, queremos que ese pin sea una salida de mi bloque, pero que **NO ESTÉ ASOCIADO FÍSICAMENTE a ningún pin++. Para ello hacemos doble click en el bloque para acceder a sus **propiedades**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-bits-personalizado-02.png)
+
+El pin tiene 2 propiedades: el nombre y si se trata de un pin físico de la FPGA. **Borramos el nombre** actual (LED) y no ponemos ninguno. También **desactivamos** la casilla que pone **FPGA pin**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-bits-personalizado-03.png)
+
+Le damos al **OK**
+
+
+
+
+
 * Vamos a definir nuestro propio bloque constante: Circuito con 1 salida. Hacer un "Selfie" y poner nuestra imagen en el bloque
 * Hacer un ejemplo "hola mundo" con el nuevo bloque
 
