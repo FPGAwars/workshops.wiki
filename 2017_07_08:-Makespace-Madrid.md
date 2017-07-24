@@ -578,7 +578,7 @@ Se nos abre una ventana con las **propiedades de nuestro proyecto/bloque** en bl
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-bits-personalizado-06.png)
 
-Las rellenamos con nuestra información
+Las **rellenamos** con nuestra información
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-bits-personalizado-07.png)
 
