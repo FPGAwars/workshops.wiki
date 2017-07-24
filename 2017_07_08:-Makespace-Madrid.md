@@ -592,9 +592,37 @@ Voy a **eliminar el fondo**, para que se vea mejor
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/obijuan-bit-1-2.jpg)
 
-Es la típica foto en formato .jpg. Necesitamos que la imagen esté en SVG, para importarla en Icestudio. Abrimos el programa **Inkscape**. Importamos la imagen desde *File/import*
+Es la típica foto en formato .jpg. Necesitamos que la imagen esté en **formato SVG**, para importarla en Icestudio. Abrimos el programa **Inkscape**. Importamos la imagen desde **File/import**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-bits-personalizado-08.png)
+
+Abrimos las **propiedades** del documento en **File/Document Properties**:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-bits-personalizado-09.png)
+
+Desplegamos la opción que pone **Resize page to content...**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-bits-personalizado-10.png)
+
+y pulsamos el botón que dice **Resize page to drawing or Selection**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-bits-personalizado-11.png)
+
+El tamaño de página se ajustará exactamente a la imagen que tenemos:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-bits-personalizado-12.png)
+
+Podemos añadir dibujos u otras imágenes si queremos (dentro de la hoja). Una vez terminado, hay que guardar el fichero dándole a la opción **File/Save** y seleccionando el formato **Inkscape SVG** (que es el que está seleccionado por defecto)
+
+Volvemos al icestudio, abrimos la ventana de información del proyecto en **Editar/Preferencias/Información del proyecto**. Pinchamos en el botón Abrir SVG y seleccionamos el fichero SVG que acabamos de guardar con el Inkscape. Nos aparecerá una miniatura en la información del proyecto:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-bits-personalizado-13.png)
+
+Le damos al **OK** y guardamos el proyecto dando en **Archivo/Guardar Como**. Le damos el nombre que queramos, por ejemplo **mi-bit1.ice**. Ya tenemos nuestro **bloque listo** para ser usado desde otros **proyectos de icestudio**
 
 
+
+TODO
 
 * Vamos a definir nuestro propio bloque constante: Circuito con 1 salida. Hacer un "Selfie" y poner nuestra imagen en el bloque
 * Hacer un ejemplo "hola mundo" con el nuevo bloque
