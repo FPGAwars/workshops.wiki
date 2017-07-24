@@ -487,7 +487,11 @@ Y pinchamos en **OK**. Ahora el bloque ya **no tendrá marco** y no lo podremos 
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-comentarios-10.png)
 
-(Comentarios: read/write, solo read)
+También se puede realizar a la inversa. Vamos a convertir el bloque inferior en un **bloque de lectura/escritura**. Al hacer doble click nos aparece su ventana de propiedades, donde la casica "Sólo lectura" está marcada. La **desmarcamos** y damos al ok. Ahora el texto aparecerá en un **bloque editable**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-comentarios-11.png)
+
+(Como añadir un bloque texto nuevo)
 
 
 ### Ejemplo 2: Bloques de bits constantes diferentes
