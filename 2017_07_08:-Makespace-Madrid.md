@@ -532,19 +532,19 @@ Todos estos bloques hacen lo mismo: **encender el led**. Son en realidad bloques
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-bits-03.png)
 
+Al ponernos sobre el **1 con patas** obtenemos el mismo mensaje:
+
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-bits-04.png)
 
 Los leds **pares** se han conectado a las **constantes 0**. En realidad no hace falta, porque por defecto estarán apagados. Pero se han añadido en el ejemplo para mostrar ambos estados. Así, tenemos los **bits clásicos**: 0,1. La misma versión con **"patitas"**, que es la que hemos usado en los ejemplos anteriores. Y la versión con **antorchar** e **interruptores**. En nuestros diseños podremos usar cualquiera de esos bloques indistintamente o crear los nuestros propios
 
-#### Ejercicio:
+#### Ejercicio: Encender 2 leds con la antorcha :-)
 
 Para practicar, se propone hacer un circuito que encienda los LEDs 6 y 1, utilizando la **antorcha**. Esta se encuentra en el menú **Const/Bits/1-torch**
 
 * **Solución**:
 
-
-#### Ejercicio: Encender 2 leds con la antorcha :-)
-
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-bits-05.png)
 
 ### Ejemplo 3: Bloque de bit constante personalizado
 
