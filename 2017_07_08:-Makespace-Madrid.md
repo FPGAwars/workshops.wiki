@@ -512,7 +512,7 @@ Hacer el circuito para **encender los 4 leds impares**, colocando un bloque con 
 
 * **Solución**:
 
-TODO
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-comentarios-15.png)
 
 ### Ejemplo 2: Bloques de bits constantes diferentes
 
