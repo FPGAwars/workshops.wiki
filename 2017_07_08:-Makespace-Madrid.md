@@ -463,7 +463,7 @@ Ahora **mantenemos pulsado el botón izquierdo** y movemos el ratón para **arra
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-comentarios-04.png)
 
-El bloque de texto de la parte inferior no tiene marco, pero se puede mover igual. Colocamos el cursor encima y lo arrastramos hasta la parte inferior del circuito
+El bloque de texto de la parte inferior **no tiene marco**, pero se puede mover igual. Colocamos el cursor encima y lo arrastramos hasta la parte inferior del circuito
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-comentarios-05.png)
 
