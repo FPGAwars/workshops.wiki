@@ -584,6 +584,8 @@ Las **rellenamos** con nuestra información
 
 El último campo es el que nos permite meter una imagen en SVG. Lo haremos después. Le damos al **OK** para terminar
 
+Con esto ya tenemos creado nuestro propio bloque, llamado **mi-bit1**, y que podemos usar como veremos más adelante. Para que quede más chulo, vamos a añadirle **nuestra image**. Nos hacemos un **selfie** haciendo algún gesto que indique aprobación, que significará que es un 1 :-)
+
 TODO
 
 * Vamos a definir nuestro propio bloque constante: Circuito con 1 salida. Hacer un "Selfie" y poner nuestra imagen en el bloque
