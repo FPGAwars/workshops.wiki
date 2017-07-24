@@ -572,6 +572,18 @@ El pin de salida se ha **transformado en un bloque verde**. Nos indica que es un
 
 Con esto ya tenemos **definida la funcionalidad** de nuestro nuevo bloque: Sacar un 1 hacia fuera. El siguiente paso es cambiar sus propiedades. Pinchamos en **Editar/Preferencias/Información del proyecto**
 
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-bits-personalizado-05.png)
+
+Se nos abre una ventana con las **propiedades de nuestro proyecto/bloque** en blanco
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-bits-personalizado-06.png)
+
+Las rellenamos con nuestra información
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-bits-personalizado-07.png)
+
+El último campo es el que nos permite meter una imagen en SVG. Lo haremos después. Le damos al **OK** para terminar
+
 TODO
 
 * Vamos a definir nuestro propio bloque constante: Circuito con 1 salida. Hacer un "Selfie" y poner nuestra imagen en el bloque
