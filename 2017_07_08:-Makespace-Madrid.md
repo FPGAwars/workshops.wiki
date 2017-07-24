@@ -620,14 +620,13 @@ Volvemos al icestudio, abrimos la ventana de información del proyecto en **Edit
 
 Le damos al **OK** y guardamos el proyecto dando en **Archivo/Guardar Como**. Le damos el nombre que queramos, por ejemplo **mi-bit1.ice**. Ya tenemos nuestro **bloque listo** para ser usado desde otros **proyectos de icestudio**
 
-
+### Ejemplo 4: Usando nuestro bloque personalizado
 
 TODO
 
-* Vamos a definir nuestro propio bloque constante: Circuito con 1 salida. Hacer un "Selfie" y poner nuestra imagen en el bloque
 * Hacer un ejemplo "hola mundo" con el nuevo bloque
 
-### Ejemplo 4: Metiendo nuestro bloque en la colección makespace-17
+### Ejemplo 5: Metiendo nuestro bloque en la colección makespace-17
 
 ### TODO
 
