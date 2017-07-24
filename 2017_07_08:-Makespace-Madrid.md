@@ -459,6 +459,9 @@ Hay tres bloques de información que podemos **mover** como si fueran elementos 
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-comentarios-03.png)
 
+Ahora **mantenemos pulsado el botón izquierdo** y movemos el ratón para **arrastrar el bloque**. Lo colocamos en la parte superior del circuito
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-comentarios-04.png)
 
 (Comentarios: read/write, solo read)
 
