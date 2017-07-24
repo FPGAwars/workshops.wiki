@@ -592,7 +592,9 @@ Voy a **eliminar el fondo**, para que se vea mejor
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/obijuan-bit-1-2.jpg)
 
-TODO
+Es la típica foto en formato .jpg. Necesitamos que la imagen esté en SVG, para importarla en Icestudio. Abrimos el programa **Inkscape**. Importamos la imagen desde *File/import*
+
+
 
 * Vamos a definir nuestro propio bloque constante: Circuito con 1 salida. Hacer un "Selfie" y poner nuestra imagen en el bloque
 * Hacer un ejemplo "hola mundo" con el nuevo bloque
