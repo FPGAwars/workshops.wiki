@@ -453,7 +453,7 @@ Añadir **información de texto** a nuestros circuitos es muy importante, para t
 
 Se nos carga el circuito "hola mundo" que ya conocemos, pero con **comentarios**
 
-![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-comentarios-02.png)
+![](https://github.com/FPGAwars/workshops/raw/5f15e594b0587097b5a7c4aa8c01b2788ff80340/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-comentarios-02.png)
 
 TODO
 
