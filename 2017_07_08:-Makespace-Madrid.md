@@ -566,9 +566,13 @@ El pin tiene 2 propiedades: el nombre y si se trata de un pin físico de la FPGA
 
 Le damos al **OK**
 
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-bits-personalizado-04.png)
 
+El pin de salida se ha **transformado en un bloque verde**. Nos indica que es una salida, pero del bloque, no de la FPGA. Y por tanto **no está asociada** a ningún pin físico del exterior. Vamos, que no sale al exterior del chip
 
+Con esto ya tenemos **definida la funcionalidad** de nuestro nuevo bloque: Sacar un 1 hacia fuera. El siguiente paso es cambiar sus propiedades. Pinchamos en **Editar/Preferencias/Información del proyecto**
 
+TODO
 
 * Vamos a definir nuestro propio bloque constante: Circuito con 1 salida. Hacer un "Selfie" y poner nuestra imagen en el bloque
 * Hacer un ejemplo "hola mundo" con el nuevo bloque
