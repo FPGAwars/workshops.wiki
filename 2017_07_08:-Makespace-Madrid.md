@@ -455,7 +455,9 @@ Nos aparece el circuito "hola mundo" que ya conocemos, pero con **comentarios**
 
 ![](https://github.com/FPGAwars/workshops/raw/5f15e594b0587097b5a7c4aa8c01b2788ff80340/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-comentarios-02.png)
 
-TODO
+Hay tres bloques de información que podemos **mover** como si fueran elementos de nuestro circuito. Vamos a mover el primer bloque, que tiene un marco, y lo pondremos encima del circuito. Colocamos el ratón en el **marco** hasta que el cursor tenga la forma de una **mano cerrada**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-comentarios-03.png)
 
 
 (Comentarios: read/write, solo read)
