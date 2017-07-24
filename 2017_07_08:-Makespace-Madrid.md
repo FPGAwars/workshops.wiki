@@ -516,6 +516,13 @@ Hacer el circuito para **encender los 4 leds impares**, colocando un bloque con 
 
 ### Ejemplo 2: Bloques de bits constantes diferentes
 
+Para encender los leds, hemos usado los **bloques constantes de bit**. Lo normal es usar el **1 para encender** y el **0 para apagar**, pero en icestudio se pueden crear bloques con diferentes dibujos. Por ejemplo, se puede usar una antorcha encendido como 1, y una apagada como 0. O cualquier otra metáfora que se nos ocurra
+
+En la colección del **taller de Makespace** se han creado bloques de bits constantes con **diferentes imágenes**. Para verlos todos abrimos el ejemplo que está en **Archivo/Ejemplos/02-Bloques-personlizados/03-Constantes-Bit-Personalizadas**
+
+FOTO
+
+
 (Tooltips)  
 
 
