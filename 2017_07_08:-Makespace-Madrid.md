@@ -491,6 +491,8 @@ También se puede realizar a la inversa. Vamos a convertir el bloque inferior en
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-comentarios-11.png)
 
+Los bloques con comentarios se **crean** en la opción del menú: **Básico/Información**
+
 (Como añadir un bloque texto nuevo)
 
 
