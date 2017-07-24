@@ -526,7 +526,21 @@ Y nos aparece este **circuito tan extraño**:
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-bits-02.png)
 
-(Tooltips)  
+En realidad se trata del clásico: "Encener los 4 leds impares" que ya conocemos, pero se están utilizando otras constantes para representar los bits a 1 y 0. Si nos fijamos en los **LEDs impares**, vemos que el **LED7** está conectado a la constante 1. El **LED5** a la constante 1 "con patitas". El **LED3** a la antorcha encendida y el **LED1** a un conmutador en on
+
+Todos estos bloques hacen lo mismo: **encender el led**. Son en realidad bloques que representa un bit a 1 constante, pero usando **diferentes imágenes**. Si ponemos el ratón **encima** de alguno de estos bloques, y lo dejamos sin mover unos segundos, aparecerá una **descripción del bloque**. Vemos cómo en todos ellos pone el comentario: **"Un bit constante a 1"**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-bits-03.png)
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-bits-04.png)
+
+Los leds pares se han conectado a las constantes 0. En realidad no hace falta, porque por defecto estarán apagados. Pero se han añadido en el ejemplo para mostrar ambos estados. Así, tenemos los bits clásicos: 0,1. La misma versión con "patitas", que es la que hemos usado en los ejemplos anteriores. Y la versión con antorchar e interruptores. En nuestros diseños podremos usar cualquiera de esos bloques indistintamente o crear los nuestros propios
+
+#### Ejercicio:
+
+Para practicar, se propone hacer un circuito que encienda los LEDs 6 y 1, utilizando la antorcha. Esta se encuentra en el menú **Const/Bits/1-torch**
+
+* **Solución**:
 
 
 #### Ejercicio: Encender 2 leds con la antorcha :-)
