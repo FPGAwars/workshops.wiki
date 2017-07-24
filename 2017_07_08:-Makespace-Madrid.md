@@ -37,6 +37,9 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
     * [Ejemplo 3: Encendiendo dos leds](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#ejemplo-3-encendiendo-2-leds)
       * [Ejercicio: Encender todos los leds impares](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#ejercicio-encender-todos-los-leds-impares)
   * [Personalizando y documentando bloques](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#personalizando-y-documentando-bloques)
+    * [Ejemplo 1: Bloques de información](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#ejemplo-1-bloques-de-informaci%C3%B3n)
+
+
 
 # Herramientas y material
 
