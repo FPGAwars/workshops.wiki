@@ -493,8 +493,21 @@ También se puede realizar a la inversa. Vamos a convertir el bloque inferior en
 
 Los bloques con comentarios se **crean** en la opción del menú: **Básico/Información**
 
-(Como añadir un bloque texto nuevo)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-comentarios-12.png)
 
+Nos aparecerá un **bloque nuevo**, situado sobre el cursor del ratón. Lo colocamos en la posición deseada y hacemos **click** con el botón izquierdo
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-comentarios-13.png)
+
+Ahora ya podemos **introducir** nuestro **comentario**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-comentarios-14.png)
+
+#### Ejercicio
+
+TODO
+
+* Solución:
 
 ### Ejemplo 2: Bloques de bits constantes diferentes
 
