@@ -471,6 +471,10 @@ El bloque superior es de **lectura/escritura**. Esto significa que lo podemos ed
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-comentarios-06.png)
 
+También podemos **cambiar el tamaño de la ventana**, arrastrando la esquina inferior derecha
+
+![](https://github.com/FPGAwars/workshops/raw/be907ee288cdc510c9fad5221f8f3ddcb5f8006e/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-comentarios-07.png)
+
 (Comentarios: read/write, solo read)
 
 
