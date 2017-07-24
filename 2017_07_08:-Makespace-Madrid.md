@@ -520,8 +520,11 @@ Para encender los leds, hemos usado los **bloques constantes de bit**. Lo normal
 
 En la colección del **taller de Makespace** se han creado bloques de bits constantes con **diferentes imágenes**. Para verlos todos abrimos el ejemplo que está en **Archivo/Ejemplos/02-Bloques-personlizados/03-Constantes-Bit-Personalizadas**
 
-FOTO
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-bits-01.png)
 
+Y nos aparece este **circuito tan extraño**:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-bits-02.png)
 
 (Tooltips)  
 
