@@ -508,9 +508,11 @@ Ahora ya podemos **introducir** nuestro **comentario**
 
 #### Ejercicio
 
-TODO
+Hacer el circuito para **encender los 4 leds impares**, colocando un bloque con la **información del circuito**: Qué hace, autor, fecha, etc.
 
-* Solución:
+* **Solución**:
+
+TODO
 
 ### Ejemplo 2: Bloques de bits constantes diferentes
 
