@@ -475,6 +475,18 @@ También podemos **cambiar el tamaño de la ventana**, arrastrando la esquina in
 
 ![](https://github.com/FPGAwars/workshops/raw/be907ee288cdc510c9fad5221f8f3ddcb5f8006e/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-comentarios-07.png)
 
+Vamos a converir el bloque superior en un texto de sólo lectura. Hacemos **doble click** sobre el marco para acceder a sus **propiedades**. Se nos abre una ventana nueva
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-comentarios-08.png)
+
+Marcamos la propiedad de **Sólo lectura**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-comentarios-09.png)
+
+Y pinchamos en **OK**. Ahora el bloque ya **no tendrá marco** y no lo podremos editar, pero sí mover
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-comentarios-10.png)
+
 (Comentarios: read/write, solo read)
 
 
