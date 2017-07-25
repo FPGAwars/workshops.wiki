@@ -674,7 +674,7 @@ Ahora nos situamos en la carpeta original y **comprimimos la carpeta makespace-1
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/mi-hola-mundo-04.png)
 
-** **Paso 5**: Instalar la nueva colección
+* **Paso 5**: Instalar la nueva colección
 
 Ahora **instalamos** la nueva colección, como ya sabemos: **Herramientas/Colecciones/Añadir** y seleccionamos el archivo .zip que acabamos de crear. Nos aparecerá una ventana con la opción de cambiar el nombre a la colección
 
@@ -685,6 +685,8 @@ Simplemente le damos al **OK**. Nos aparece otra ventana preguntando si queremos
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/mi-hola-mundo-06.png)
 
 Le damos al OK. ¡Listo!
+
+* **Paso 6**: Usar el nuevo bloque
 
 Ahora ya tenemos nuestro nuevo componente listo en la opción de menú **Const/Bits/mi-bit1**
 
