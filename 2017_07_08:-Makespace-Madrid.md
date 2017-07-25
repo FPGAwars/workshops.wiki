@@ -626,9 +626,18 @@ Le damos al **OK** y guardamos el proyecto dando en **Archivo/Guardar Como**. Le
 
 Haremos el circuito "hola mundo" usando **nuestro bloque personalizado**, en vez de la antorcha o el bit 1. Creamos un proyecto nuevo (Archivo/Nuevo o Ctrl-N). **Incluimos** el nuevo bloque desde la opción **Archivo/Añadir como bloque...**
 
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-mi-bit1-01.png)
 
+Y seleccionamos el proyecto que hemos guardado antes: en mi caso: mi-bit1.ice. **¡Aparece nuestro bloque personalizado!** :-)
 
-* Hacer un ejemplo "hola mundo" con el nuevo bloque
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-mi-bit1-02.png)
+
+Ahora ya podemos crear el "Hola mundo" y **encender un led** con nuestro bloque **"Yo-soy-un-bit-1"** :-D
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-mi-bit1-03.png)
+
+Si colocamos el ratón encima del bloque, nos aparecerá el mensaje que hayamos puesto en el **campo Descripción** de la información del proyecto
+
 
 ### Ejemplo 5: Metiendo nuestro bloque en la colección makespace-17
 
