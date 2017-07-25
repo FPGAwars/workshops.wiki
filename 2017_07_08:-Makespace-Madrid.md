@@ -644,7 +644,7 @@ Si colocamos el ratón encima del bloque, nos aparecerá el mensaje que hayamos 
 
 Los **bloques personalizados** los podemos incluir en nuestros diseños con la opción que hemos visto antes: **Archivo/Añadir como bloque**. Pero también los podemos **incluir en nuestra colección**, para que nos aparezcan en el **menú**
 
-Incluiremos el bloque en la **colección del taller de makespace**: makespace-17, que es hemos instalado. Para ello seguimos los siguientes pasos:
+Incluiremos el bloque en la **colección del taller de makespace**: makespace-17, que es la que hemos instalado. Para ello seguimos los siguientes pasos:
 
 * **Paso 1**: Descargar la colección 
 
