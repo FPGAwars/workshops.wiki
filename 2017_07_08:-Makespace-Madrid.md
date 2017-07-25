@@ -658,7 +658,7 @@ En el directorio que queramos, descomprimimos el fichero .zip. Se nos crea la ca
 
 En su interior tenemos otras dos carpetas: **blocks** y **examples**, junto con algunos archivos con información
 
-![https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/mi-hola-mundo-02.png]
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/mi-hola-mundo-02.png)
 
 El proyecto con nuestro bloque personalizo (fichero mi-bit1.ice) lo copiamos en la carpeta **makespace-17/blocks/Const/Bits**. **Opcionalmente** también podemos copiar ahí el **fichero SVG** que hemos usado como imagen del bloque, por si en el futuro lo queremos editar, pero no es necesario que esté almacenado ahí
 
