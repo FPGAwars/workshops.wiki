@@ -608,7 +608,7 @@ y pulsamos el botón que dice **Resize page to drawing or Selection**
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-bits-personalizado-11.png)
 
-El tamaño de página se ajustará exactamente a la imagen que tenemos:
+El tamaño de página se **ajustará** exactamente a la imagen que tenemos:
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-bits-personalizado-12.png)
 
