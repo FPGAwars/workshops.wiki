@@ -624,7 +624,9 @@ Le damos al **OK** y guardamos el proyecto dando en **Archivo/Guardar Como**. Le
 
 ### Ejemplo 4: Usando nuestro bloque personalizado
 
-TODO
+Haremos el circuito "hola mundo" usando **nuestro bloque personalizado**, en vez de la antorcha o el bit 1. Creamos un proyecto nuevo (Archivo/Nuevo o Ctrl-N). **Incluimos** el nuevo bloque desde la opción **Archivo/Añadir como bloque...**
+
+
 
 * Hacer un ejemplo "hola mundo" con el nuevo bloque
 
