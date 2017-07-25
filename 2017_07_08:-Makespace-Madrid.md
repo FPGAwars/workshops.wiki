@@ -692,6 +692,9 @@ Ahora ya tenemos nuestro nuevo componente listo en la opción de menú **Const/B
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/mi-hola-mundo-07.png)
 
+y nuestro bloque aparece :-)
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/mi-hola-mundo-08.png)
 
 ### TODO
 
