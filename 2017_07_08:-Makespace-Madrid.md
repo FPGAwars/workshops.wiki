@@ -660,23 +660,35 @@ En su interior tenemos otras dos carpetas: **blocks** y **examples**, junto con 
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/mi-hola-mundo-02.png)
 
+* **Paso 3**: Copiar el fichero **mi-bit1.ice** en makespace-17/blocks/Const/Bits
+
 El proyecto con nuestro bloque personalizo (fichero mi-bit1.ice) lo copiamos en la carpeta **makespace-17/blocks/Const/Bits**. **Opcionalmente** también podemos copiar ahí el **fichero SVG** que hemos usado como imagen del bloque, por si en el futuro lo queremos editar, pero no es necesario que esté almacenado ahí
 
-FOTO
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/mi-hola-mundo-03.png)
 
 Todas las carpetas que se encuentra en makespace-17/Blocks se corresponden con las opciones que aparecen en la parte superior derecha del **menú**: Const, PUertas, Varios. Cualquier directorio o sub-directorio que creemos, aparecerá como un menú o sub-menú
 
+* **Paso 4**: Comprimir la carperta makespace-17 en **ZIP**
+
 Ahora nos situamos en la carpeta original y **comprimimos la carpeta makespace-17 a fichero ZIP**. En Ubuntu GNU/Linux lo hacemos dando al botón de derecho y seleccionando la opción **compress...**
 
-FOTO
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/mi-hola-mundo-04.png)
 
-Ahora instalamos la nueva colección, como ya sabemos: **Herramientas/Colecciones/Añadir** y seleccionamos el archivo .zip que acabamos de crear. Nos aparecerá una ventana con la opción de cambiar el nombre a la colección
+** **Paso 5**: Instalar la nueva colección
 
-FOTO
+Ahora **instalamos** la nueva colección, como ya sabemos: **Herramientas/Colecciones/Añadir** y seleccionamos el archivo .zip que acabamos de crear. Nos aparecerá una ventana con la opción de cambiar el nombre a la colección
 
-Simplemente le damos al OK.
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/mi-hola-mundo-05.png)
 
+Simplemente le damos al **OK**. Nos aparece otra ventana preguntando si queremos reemplazarla
 
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/mi-hola-mundo-06.png)
+
+Le damos al OK. ¡Listo!
+
+Ahora ya tenemos nuestro nuevo componente listo en la opción de menú **Const/Bits/mi-bit1**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/mi-hola-mundo-07.png)
 
 
 ### TODO
