@@ -638,6 +638,7 @@ Ahora ya podemos crear el "Hola mundo" y **encender un led** con nuestro bloque 
 
 Si colocamos el ratón encima del bloque, nos aparecerá el mensaje que hayamos puesto en el **campo Descripción** de la información del proyecto
 
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Ejemplo-mi-bit1-04.png)
 
 ### Ejemplo 5: Metiendo nuestro bloque en la colección makespace-17
 
