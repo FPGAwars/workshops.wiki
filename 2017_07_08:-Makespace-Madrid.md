@@ -642,6 +642,43 @@ Si colocamos el ratón encima del bloque, nos aparecerá el mensaje que hayamos 
 
 ### Ejemplo 5: Metiendo nuestro bloque en la colección makespace-17
 
+Los **bloques personalizados** los podemos incluir en nuestros diseños con la opción que hemos visto antes: **Archivo/Añadir como bloque**. Pero también los podemos **incluir en nuestra colección**, para que nos aparezcan en el menú
+
+Incluiremos el bloque en la **colección del taller de makespace**: makespace-17, que es hemos instalado. Para ello seguimos los siguientes pasos:
+
+* **Paso 1**: Descargar la colección 
+
+Nos bajamos el **archivo .zip** con la colección actual. Esto ya lo hicimos para instalar la colección. Podemos descargar el fichero desde este enlace: [makespace-17.zip](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/makespace-17.zip)
+
+* **Paso 2**: Descomprimir el zip
+
+En el directorio que queramos, descomprimimos el fichero .zip. Se nos crea la carpeta **makespace-17**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/mi-hola-mundo-01.png)
+
+En su interior tenemos otras dos carpetas: **blocks** y **examples**, junto con algunos archivos con información
+
+![https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/mi-hola-mundo-02.png]
+
+El proyecto con nuestro bloque personalizo (fichero mi-bit1.ice) lo copiamos en la carpeta **makespace-17/blocks/Const/Bits**. **Opcionalmente** también podemos copiar ahí el **fichero SVG** que hemos usado como imagen del bloque, por si en el futuro lo queremos editar, pero no es necesario que esté almacenado ahí
+
+FOTO
+
+Todas las carpetas que se encuentra en makespace-17/Blocks se corresponden con las opciones que aparecen en la parte superior derecha del **menú**: Const, PUertas, Varios. Cualquier directorio o sub-directorio que creemos, aparecerá como un menú o sub-menú
+
+Ahora nos situamos en la carpeta original y **comprimimos la carpeta makespace-17 a fichero ZIP**. En Ubuntu GNU/Linux lo hacemos dando al botón de derecho y seleccionando la opción **compress...**
+
+FOTO
+
+Ahora instalamos la nueva colección, como ya sabemos: **Herramientas/Colecciones/Añadir** y seleccionamos el archivo .zip que acabamos de crear. Nos aparecerá una ventana con la opción de cambiar el nombre a la colección
+
+FOTO
+
+Simplemente le damos al OK.
+
+
+
+
 ### TODO
 
 (Interior de los bloques)  
