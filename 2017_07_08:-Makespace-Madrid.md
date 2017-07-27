@@ -713,7 +713,7 @@ Ya hemos llegado a lo más **profundo** del diseño. El bloque antorcha está cr
 assign q = 1'b1;
 ```
 
-Afortunadamente no hace falta llegar a esta nivel para crear circuitos: podemos crearlos a partir de otros bloques básicos. Pero en última instancia, **los bloques básicos están hechos en Verilog**. Es este código el que se envía a las herramientas libres del proyecto icestorm para la generación del bitstream que se carga en la FPGA
+Afortunadamente no hace falta llegar a esta nivel para crear circuitos: podemos crearlos a partir de otros bloques básicos. Pero en última instancia, **los bloques básicos están hechos en Verilog**. Es este código el que se envía a las herramientas libres del [proyecto icestorm](http://www.clifford.at/icestorm/) para la generación del bitstream que se carga en la FPGA
 
 También podemos reutilizar **proyectos hechos en Verilog** y encapsularlos en nuestros propios bloques de Icestudio, aunque eso es una opción para usuarios avanzados y está fuera de este taller
 
