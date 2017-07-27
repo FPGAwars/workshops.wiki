@@ -699,11 +699,11 @@ y nuestro bloque aparece :-)
 
 ### Viaje al interior de los bloques
 
-Si hacemos **doble click** sobre nuestro bloque personalizado, podremos ver lo que hay en su **interior** :-)
+Se puede **acceder al interior** de cualquier bloque circuito de icestudio (bloques azules) haciendo **doble click**. Para comprobarlo, vamos a meternos en nuestro bloque **mi-bit1**, que acabamos de crear y colocar
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Inside-mi-bit1-01.png)
 
-Es justamente lo que nosotros habíamos creado. Sin embargo, lo estamos viendo en modo **sólo lectura**: no podremos modificar nada del circuito. Para la creación del bloque nos basamos en el bloque "Antorcha". Hacemos doble click en él para ver cómo está hecho :-)
+Aparece el circuito que habíamos creado. Sin embargo, lo estamos viendo en modo **sólo lectura**: no podremos modificar nada del circuito. Para la creación del bloque nos basamos en el bloque "Antorcha". Hacemos doble click en él para ver cómo está hecho :-)
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Inside-mi-bit1-02.png)
 
