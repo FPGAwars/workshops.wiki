@@ -42,7 +42,7 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
     * [Ejemplo 3: Bloque de bit personalizado](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#ejemplo-3-bloque-de-bit-constante-personalizado)
     * [Ejemplo 4: Usando nuestro bloque personalizado](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#ejemplo-4-usando-nuestro-bloque-personalizado)
     * [Ejemplo 5: Metiendo nuestro bloque en la colección Makespace-17](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#ejemplo-5-metiendo-nuestro-bloque-en-la-colecci%C3%B3n-makespace-17)
-    * []()
+    * [Viaje al interior de los bloques](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#viaje-al-interior-de-los-bloques)
 
 # Herramientas y material
 
