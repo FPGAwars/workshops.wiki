@@ -720,13 +720,31 @@ También podemos reutilizar **proyectos hechos en Verilog** y encapsularlos en n
 
 Para volver al nivel superior, pinchamos en la opción **Volver** que aparece en la esquina superior derecha. En la parte inferior podemos ver dónde nos encontramos:  **sin título/mi-bit1/1**. La primera cadena es el nombre del documento, que como no lo hemos grabado todavía, no tiene nombre, y por defecto se le asigna **sin título**. El segundo nivel lo forma el bloque mi-bit1, y el tercer nivel el bloque 1
 
-### Stickers
+### Probando los Stickers
+
+Los ***Stickers** son bloques que no tienen **ni entradas ni salidas**. No forman parte de nuestros circuitos (no ocupan espacio), pero nos sirven para decorar, documentar o frikear :-)
+
+Podemos ver algunos de los stickers ya creados cargando el ejemplo **Archivo/Ejemplos/02-Bloques-personalizados/06-stickers**
+
+![](wiki/frikeando/Bloques-personalizados/Sticker-I-01.png)
+
+Se nos abre un ejemplo que tiene **15 stickers**
+
+![](wiki/frikeando/Bloques-personalizados/Sticker-I-02.png)
+
+Podemos colocar los stickers desde la opción de menú **Varios/Stickers**
+
+![](wiki/frikeando/Bloques-personalizados/Sticker-I-03.png)
+
+Ponemos como ejemplo otro otro stickers de **GNU/Linux**
+
+![](wiki/frikeando/Bloques-personalizados/Sticker-I-04.png)
 
 
-TODO
+
+### TODO
 
 (bloque 1 "inception")  
-(Bloque troll-face!)  
 
 
 ## Ejemplos básicos II
