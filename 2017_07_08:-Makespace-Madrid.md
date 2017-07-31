@@ -726,7 +726,7 @@ Los ***Stickers** son bloques que no tienen **ni entradas ni salidas**. No forma
 
 Podemos ver algunos de los stickers ya creados cargando el ejemplo **Archivo/Ejemplos/02-Bloques-personalizados/06-stickers**
 
-![](wiki/frikeando/Bloques-personalizados/Sticker-I-01.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Sticker-I-01.png)
 
 Se nos abre un ejemplo que tiene **15 stickers**
 
