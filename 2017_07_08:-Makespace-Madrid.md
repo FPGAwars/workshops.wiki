@@ -730,17 +730,15 @@ Podemos ver algunos de los stickers ya creados cargando el ejemplo **Archivo/Eje
 
 Se nos abre un ejemplo que tiene **15 stickers**
 
-![](wiki/frikeando/Bloques-personalizados/Sticker-I-02.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Sticker-I-02.png)
 
 Podemos colocar los stickers desde la opción de menú **Varios/Stickers**
 
-![](wiki/frikeando/Bloques-personalizados/Sticker-I-03.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Sticker-I-03.png)
 
 Ponemos como ejemplo otro otro stickers de **GNU/Linux**
 
-![](wiki/frikeando/Bloques-personalizados/Sticker-I-04.png)
-
-
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Sticker-I-04.png)
 
 ### TODO
 
