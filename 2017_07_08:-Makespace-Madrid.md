@@ -720,9 +720,11 @@ También podemos reutilizar **proyectos hechos en Verilog** y encapsularlos en n
 
 Para volver al nivel superior, pinchamos en la opción **Volver** que aparece en la esquina superior derecha. En la parte inferior podemos ver dónde nos encontramos:  **sin título/mi-bit1/1**. La primera cadena es el nombre del documento, que como no lo hemos grabado todavía, no tiene nombre, y por defecto se le asigna **sin título**. El segundo nivel lo forma el bloque mi-bit1, y el tercer nivel el bloque 1
 
-### TODO
+### Stickers
 
-(stickers)
+
+TODO
+
 (bloque 1 "inception")  
 (Bloque troll-face!)  
 
