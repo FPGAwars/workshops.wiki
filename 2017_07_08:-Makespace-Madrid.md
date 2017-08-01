@@ -750,9 +750,9 @@ Ponemos como ejemplo otro otro stickers de **GNU/Linux**
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Sticker-I-05.png)
 
-### TODO
-
 ## Ejemplos básicos II
+
+### TODO
 
 * Bombeo de bits: Ejemplo de led parpadeante
 * Dos leds que parpadean a diferentes velocidades
