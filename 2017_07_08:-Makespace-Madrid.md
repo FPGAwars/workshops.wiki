@@ -46,8 +46,8 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
     * [Probando los Stickers](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#probando-los-stickers)
       * [Ejercicio: Sticker personalizado](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#ejercicio-sticker-personalizado)
       * [Ejercicio: Stickers anidados (Inception)](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#ejercicio-stickers-anidados-inception)
-* [Ejemplos Básicos II](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#ejemplos-b%C3%A1sicos-ii)
-
+  * [Ejemplos Básicos II](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#ejemplos-b%C3%A1sicos-ii)
+    * [Ejemplo 1: Led parpadeante](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#ejemplo-1-led-parpadeante)
 
 # Herramientas y material
 
