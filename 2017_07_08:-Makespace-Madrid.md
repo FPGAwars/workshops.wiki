@@ -757,11 +757,24 @@ Ponemos como ejemplo otro otro stickers de **GNU/Linux**
 
 ## Ejemplos básicos II
 
-### TODO
+Seguiremos haciendo **ejemplos sencillos**, que encienden y apagan leds, para familiarizarnos con la electrónica digital y **la forma de pensar en hardware**
 
-* Bombeo de bits: Ejemplo de led parpadeante
+### Ejemplo 1: Led parpadeante
+
+Hacer **parpadear un led** es uno de los ejemplos típicos que se usan para aprender programación con Arduino. Aquí lo haremos, pero en harware. Para lograrlo, necesitamos **bombear bits hacia el led**, en vez de conectar un bit a 1 fijo, como hemos hecho hasta ahora
+
+El componente para **bombear** bits es el corazón, que se encuentra en el menú: **Varios/Bombeo/Corazon_x1**. Colocamos un corazón x1, un pin de salida asociado al LED7 y tiramos un cable. El circuito nos queda así
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-2/Ejemplo1-ledp-01.png)
+
+Al cargarlo, el led empezará a parpadear a una velocidad de **un parpadeo por segundo**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-2/Ejemplo1-ledp-anim.gif)
+
+
+### TODO
+* Ejercicio: dos leds parpadeando a la vez (LED7, LED0)
 * Dos leds que parpadean a diferentes velocidades
-* Dos leds palpitando a la vez
 * Puerta NOT: Dos leds palpitando alternativamente
 
 * Botón "Hola mundo": conectar el sw1 a un led
