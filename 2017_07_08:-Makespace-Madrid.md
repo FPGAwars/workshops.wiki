@@ -740,10 +740,17 @@ Ponemos como ejemplo otro otro stickers de **GNU/Linux**
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Sticker-I-04.png)
 
+### Ejercicio: Sticker personalizado
+
+* Se propone como ejercicio crear tu propio **Sticker personalizado**, con la imagen que quieras. Inclúyelo en la colección Makespace-17
+
+### Ejercicio: Stickers anidados (Inception!)
+
+* Se propone como ejercicio hacer un Sticker con **Stikers anidados dentro**. Abrir el ejemplo de **Archivo/Ejemplos/02-Bloques-personalizados/07-Sticker-Trollface-inception** para ver un ejemplo de anidación de varios niveles
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/Bloques-personalizados/Sticker-I-05.png)
+
 ### TODO
-
-(bloque 1 "inception")  
-
 
 ## Ejemplos básicos II
 
