@@ -791,7 +791,7 @@ En los siguientes apartados veremos **cómo se hace** el multiplexor 2 a 1 a par
 
 ### Creando multiplexores 2:1 a partir de puertas lógicas
 
-Aunque no es el objetivo hacer un curso de electrónica digital y Álgebra de boole, pero se mostrarán los **pasos** para la **implementación del multiplexor**. Son:
+Aunque no es el objetivo hacer un curso de electrónica digital y Álgebra de boole, se mostrarán los **pasos** para la **implementación del multiplexor** con puertas lógicas. Son:
 
 1. Crear la tabla de verdad
 2. Obtener la ecuación booleana simplificada
