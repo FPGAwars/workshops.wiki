@@ -771,6 +771,100 @@ Al cargarlo, el led empezará a parpadear a una velocidad de **un parpadeo por s
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-2/Ejemplo1-ledp-anim.gif)
 
+# Parte III: Avanzado
+
+Esta parte no se vió en el taller, sin embargo se incluye aquí para que los que quieran puedan **profundizar más** en los **fundamentos de la electrónica digital** y entender **cómo están hechos** algunos de los bloques
+
+Todos los **circuitos digitales**, por muy complejos que sean, están formados sólo por **3 elementos básicos**: **puertas lógicas** (and, or, not), **Biestables** y **cables** (En realidad, los biestables también se obtienen directamente de las puertas lógicas, pero aquí los usaremos como bloques básicos)
+
+## Multiplexores 2:1 (Mux 2:1)
+
+Los **multiplexores** nor permiten **seleccionar** cuál de sus entradas se sacan por la salida. Los más básicos son los **multiplexores 2 a 1**, que tienen 2 entradas de **datos**, una de **selección** y una salida. Según el valor dado a su entrada de selección (Sel), por la salida saldrá una u otra de sus entradas
+
+En este circuito se muestra un **ejemplo** de su uso. Se usa un multiplexor 2 a 1 para seleccionar cuál de los dos **corazones** emplear para hacer **parpadear** un led: el corazón de **1Hz** o el de **4Hz**. La selección se realiza mediante el **pulsador SW1** de la Icezum Alhambra
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Mux/mux2-1-01.png)
+
+En los siguientes apartados veremos **cómo se hace** el multiplexor 2 a 1 a partir de **puertas lógicas**
+
+### Creando multiplexores 2:1 a partir de puertas lógicas
+
+Aunque no es el objetivo hacer un curso de electrónica digital y Álgebra de boole, pero se mostrarán los **pasos** para la **implementación del multiplexor**. Son:
+
+1. Crear la tabla de verdad
+2. Obtener la ecuación booleana simplificada
+3. Crear el circuito a partir de la ecuación
+4. Implementar el circuito en Icestudio
+
+#### Tabla de verdad del Mux 2:1
+
+El Mux 2:1 tiene **3 entradas**: Sel, i1, i0, y unn salida o. Primero creamos su tabla de verdad, **dando valores a las 3 entradas** para **cubrir** todos los casos:
+
+|  Sel | i1  |   i0   | o  |
+|------|-----|--------|----    
+| 0    | 0   |  0     |    |
+| 0    | 0   |  1     |    |
+| 0    | 1   |  0     |    |
+| 0    | 1   |  1     |    |
+| 1    | 0   |  0     |    |
+| 1    | 0   |  1     |    |
+| 1    | 1   |  0     |    |
+| 1    | 1   |  1     |    |
+
+Sabiendo cómo funciona el multiplexor, rellenamos las salidas. Siempre que **Sel = 0**, la salida será igual a la de **i0**. Cuando **Sel = 1**, la salida será igual a **i1**. Con esta información ya sabemos lo que se obtendrá en la salida en todos los casos
+
+|  Sel | i1      |   i0   | o      |        
+|------|---------|--------|--------|    
+| 0    | 0       |  **0** |  **0** |
+| 0    | 0       |  **1** |  **1** |
+| 0    | 1       |  **0** | **0**  |
+| 0    | 1       |  **1** |  **1** |
+| 1    | **0**   |  0     |  **0** |
+| 1    | **0**   |  1     |  **0** |
+| 1    | **1**   |  0     |  **1** |
+| 1    | **1**   |  1     |  **1** |
+
+#### Ecuación booleana simplificada
+
+A partir de la tabla obtenemos la **ecuación booleana simplificada**. Esto se puede hacer por varios métodos. Uno es **obteniendo** la ecuación directamente y luego usando las **reglas del álgebra de boole** para **simplificarla**. La otra es usando el métido de **Karnaugh**. Usaremos el Primero
+
+Nos fijamos en las filas cuya salida es 1. Vemos que hay en total **4.** Esto significa que **la función de salida tiene 4 términos**, es decir, que la salida será:  **o = algo + algo + algo + algo**
+
+Ahora **desarrollamos cada una de las filas**, multiplicando las entradas. Cuando una entrada es 1 se pone la variable de entrada tal cual. Y si es 0, se pone su negada. Así, al desarrollar la fila 2, tenemos que Sel = 0, i1 = 0, i0 = 1, por lo que su desarrollo será
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Mux/mux2-1-02.png)
+
+Repetimos para el resto de las 3 filas y obtenemos la ecuación:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Mux/mux2-1-03.png)
+
+Aplicamos las **reglas del álgebra de Boole**, que son muy parecidas a las que usamos en las matemáticas clásicas. Nos fijamos en los dos primero términos. Podemos **sacar factor común** a Sel negada, y en los dos últimos a Sel, quedando:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Mux/mux2-1-04.png)
+
+En el primer término **sacamos factor común** a **i0**, y en el segundo a **i1**, quedando:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Mux/mux2-1-05.png)
+
+Ahora aplicamos la regla del Algebra de Boole que dice que **algo más su negado** es siempre **verdad**, por lo que **i0 + i0 negado** es igual a **1**. Y lo mismo con **i1 + i1 negado**. Nos queda:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Mux/mux2-1-06.png)
+
+Y por último, sabemos que **cualquier cosa por 1, es cualquier cosa**. Lo mismo en el Álgebra de Boole. **La ecuación final nos queda**:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Mux/mux2-1-07.png)
+
+#### Crear circuito a partir de la ecuación
+
+Convertir la ecuación en circuito es muy fácil: el **operador +** es una **puerta OR** de dos entradas, mientras que el **producto** es una **AND**. Para la **negación** de Sel usamos una **puerta NOT**. El circuito final que define un multiplexor de 2 a 1 queda así:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Mux/mux2-1-08.png)
+
+#### Implementar el circuito en Icestudio
+
+Por último implementamos este circuito en Icestudio. Si colocamos el multiplexor 2 a 1 y hacemos doble click en él, podremos ver sus tripas y aparecerá este circuito:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Mux/mux2-1-09.png)
 
 ### TODO
 * Ejercicio: dos leds parpadeando a la vez (LED7, LED0)
