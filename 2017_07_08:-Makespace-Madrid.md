@@ -54,6 +54,7 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
     * [Creando Multiplexores 2 a 1 a partir de puertas lógicas](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#creando-multiplexores-21-a-partir-de-puertas-l%C3%B3gicas)
       * [Paso 1: Tabla de verdad del mux 2:1](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#paso-1-tabla-de-verdad-del-mux-21)
       * [Paso 2: Ecuaciones booleanas simplificadas](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#paso-2-ecuaci%C3%B3n-booleana-simplificada)
+      * [Paso 3: Crear circuito a partir de la ecuación](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#paso-3-crear-circuito-a-partir-de-la-ecuaci%C3%B3n)
 
 # Herramientas y material
       
