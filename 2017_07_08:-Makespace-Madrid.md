@@ -781,9 +781,9 @@ Todos los **circuitos digitales**, por muy complejos que sean, están formados s
 
 ## Multiplexores 2:1 (Mux 2:1)
 
-Los **multiplexores** nor permiten **seleccionar** cuál de sus entradas se sacan por la salida. Los más básicos son los **multiplexores 2 a 1**, que tienen 2 entradas de **datos**, una de **selección** y una salida. Según el valor dado a su entrada de selección (Sel), por la salida saldrá una u otra de sus entradas
+Los **multiplexores** nos permiten **seleccionar** cuál de las entradas se saca por la salida. Los más básicos son los **multiplexores 2 a 1**, que tienen 2 entradas de **datos**, una de **selección** y una salida. Según el valor dado a su entrada de selección (Sel), por la salida saldrá una u otra de sus entradas
 
-En este circuito se muestra un **ejemplo** de su uso. Se usa un multiplexor 2 a 1 para seleccionar cuál de los dos **corazones** emplear para hacer **parpadear** un led: el corazón de **1Hz** o el de **4Hz**. La selección se realiza mediante el **pulsador SW1** de la Icezum Alhambra
+En este circuito se muestra un **ejemplo**. Se usa un multiplexor 2 a 1 para seleccionar cuál de los dos **corazones** emplear para hacer **parpadear** un led: el corazón de **1Hz** o el de **4Hz**. La selección se realiza mediante el **pulsador SW1** de la Icezum Alhambra
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Mux/mux2-1-01.png)
 
