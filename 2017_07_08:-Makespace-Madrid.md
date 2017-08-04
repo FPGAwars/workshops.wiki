@@ -49,6 +49,8 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
   * [Ejemplos Básicos II](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#ejemplos-b%C3%A1sicos-ii)
     * [Ejemplo 1: Led parpadeante](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#ejemplo-1-led-parpadeante)
 
+* [Parte III: Avanzado](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#parte-iii-avanzado)
+
 # Herramientas y material
 
 |     |      |
