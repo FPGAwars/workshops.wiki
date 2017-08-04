@@ -51,7 +51,7 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
 
 * [Parte III: Avanzado](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#parte-iii-avanzado)
   * [Multiplexores 2:1 (Mux 2:1)](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#multiplexores-21-mux-21)
-
+    * [Creando Multiplexores 2 a 1 a partir de puertas lógicas](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#creando-multiplexores-21-a-partir-de-puertas-l%C3%B3gicas)
 # Herramientas y material
 
 |     |      |
@@ -799,7 +799,7 @@ Aunque no es el objetivo hacer un curso de electrónica digital y Álgebra de bo
 3. Crear el circuito a partir de la ecuación
 4. Implementar el circuito en Icestudio
 
-#### Tabla de verdad del Mux 2:1
+#### Paso 1: Tabla de verdad del Mux 2:1
 
 El Mux 2:1 tiene **3 entradas**: Sel, i1, i0, y unn salida o. Primero creamos su tabla de verdad, **dando valores a las 3 entradas** para **cubrir** todos los casos:
 
@@ -827,7 +827,7 @@ Sabiendo cómo funciona el multiplexor, rellenamos las salidas. Siempre que **Se
 | 1    | **1**   |  0     |  **1** |
 | 1    | **1**   |  1     |  **1** |
 
-#### Ecuación booleana simplificada
+#### Paso 2: Ecuación booleana simplificada
 
 A partir de la tabla obtenemos la **ecuación booleana simplificada**. Esto se puede hacer por varios métodos. Uno es **obteniendo** la ecuación directamente y luego usando las **reglas del álgebra de boole** para **simplificarla**. La otra es usando el métido de **Karnaugh**. Usaremos el Primero
 
@@ -857,13 +857,13 @@ Y por último, sabemos que **cualquier cosa por 1, es cualquier cosa**. Lo mismo
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Mux/mux2-1-07.png)
 
-#### Crear circuito a partir de la ecuación
+#### Paso 3: Crear circuito a partir de la ecuación
 
 Convertir la ecuación en circuito es muy fácil: el **operador +** es una **puerta OR** de dos entradas, mientras que el **producto** es una **AND**. Para la **negación** de Sel usamos una **puerta NOT**. El circuito final que define un multiplexor de 2 a 1 queda así:
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Mux/mux2-1-08.png)
 
-#### Implementar el circuito en Icestudio
+#### Paso 4: Implementar el circuito en Icestudio
 
 Por último implementamos este circuito en Icestudio. Si colocamos el multiplexor 2 a 1 y hacemos doble click en él, podremos ver sus tripas y aparecerá este circuito:
 
