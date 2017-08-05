@@ -875,6 +875,25 @@ Por último implementamos este circuito en Icestudio. Si colocamos el multiplexo
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Mux/mux2-1-09.png)
 
+### Multiplexores 2:1 de 2 bits (Buses)
+
+El multiplexor 2:1 del apartado anterior funciona con entradas de 1 bit. También es posible usar multiplexores con **entradas de varios bits** (buses). Son muy útiles para seleccionar números. El más básico es el **multiplexor 2:1 de 2 bits**, que nos permite sacar por su salida cualquiera de los dos **números de 2 bits** de su entrada.
+
+En este **ejemplo** se usa un mux 2:1 de buses de 2 bits para mostrar por los leds el número **1** ó **2**, según si el botón SW1 está apretado o no
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Mux/mux2-2-01.png)
+
+
+#### Creacion de un mux 2:1 de 2 bits
+
+Construimos un mux de 2:1 de 2 bits usando un multiplexor 2:1 para **cada uno** de los bits individuales. En este caso necesitamos dos, uno para seleccionar el bit 0 (**Mux 0**) y el otro para el 1 (**Mux 1**)
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Mux/mux2-2-02.png)
+
+Lo **implementamos** en Icestudio usando **buses de 2 bits**. Necesitamos los bloques **split** para separar el bus en sus dos cables, y el bloque **join** para volver a crear el bus de salida
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Mux/mux2-2-03.png)
+
 ### TODO
 * Ejercicio: dos leds parpadeando a la vez (LED7, LED0)
 * Dos leds que parpadean a diferentes velocidades
