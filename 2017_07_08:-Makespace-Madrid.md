@@ -58,6 +58,8 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
       * [Paso 4: Implementar el circuito en Icestudio](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#paso-4-implementar-el-circuito-en-icestudio)
     * [Multiplexores 2:1 de 2 bits (Buses)](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#multiplexores-21-de-2-bits-buses)
       * [Creacion de un mux 2:1 de 2 bits](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#creacion-de-un-mux-21-de-2-bits)
+    * [Multiplexores 2:1 de N bits](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#multiplexores-21-de-n-bits)
+
 
 # Herramientas y material
       
@@ -913,7 +915,7 @@ Para hacer un multiplexor 2:1 de 4 bits utilizamos **4 multiplexores** 2:1: **mu
 
 La entrada de **selección** entra en **todos los multiplexores** a la vez
 
-La **implementación** en Icetudio es igual, pero hay que añadir los bloques de **Split** y **Join** para separar y agrupar los buses de 4 bits en cables
+La **implementación** en Icestudio es igual, pero hay que añadir los bloques de **Split** y **Join** para separar y agrupar los buses de 4 bits en cables
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Mux/mux2-4-03.png)
 
