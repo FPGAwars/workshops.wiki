@@ -896,6 +896,27 @@ Lo **implementamos** en Icestudio usando **buses de 2 bits**. Necesitamos los bl
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Mux/mux2-2-03.png)
 
+### Multiplexores 2:1 de N bits
+
+Los **multiplexores 2:1 de N bits** se crean igual que los que hemos visto en el apartado anterior: hay que colocar un **mux 2:1 por cada bit**. Si las entradas tiene **N bits**, habrá que colocar **N multiplexores 2:1**
+
+En este **ejemplo** se muestra un **mux 2:1 de 4 bits**, que saca por los leds los números **6** y **9** según el estado del pulsador sw1
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Mux/mux2-4-01.png)
+
+
+#### Ejemplo: multiplexor 2:1 de 4 bits
+
+Para hacer un multiplexor 2:1 de 4 bits utilizamos **4 multiplexores** 2:1: **mux0**, **mux1**, **mux2** y **mux3**. Cada uno selecciona uno de los dos bits de cada entrada: el mux0 selecciona entre los bits de menor peso, el mux1 entre los bits 1, el mux2 entre los bits 2 y finalmente el mux3 entre los dos bits de mayor peso
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Mux/mux2-4-02.png)
+
+La entrada de **selección** entra en **todos los multiplexores** a la vez
+
+La **implementación** en Icetudio es igual, pero hay que añadir los bloques de **Split** y **Join** para separar y agrupar los buses de 4 bits en cables
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Mux/mux2-4-03.png)
+
 ### TODO
 * Ejercicio: dos leds parpadeando a la vez (LED7, LED0)
 * Dos leds que parpadean a diferentes velocidades
