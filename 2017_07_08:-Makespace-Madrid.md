@@ -798,6 +798,13 @@ En este circuito se muestra un **ejemplo**. Se usa un multiplexor 2 a 1 para sel
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Mux/mux2-1-01.png)
 
+La **tabla de verdad simplificada** de este multiplexor 2:1 es la siguiente:
+
+|  Sel   |   o   |
+|--------|-------|
+|   0    |   i0  |
+|   1    |   i1  |
+
 En los siguientes apartados veremos **cómo se hace** el multiplexor 2 a 1 a partir de **puertas lógicas**
 
 ### Creando multiplexores 2:1 a partir de puertas lógicas
