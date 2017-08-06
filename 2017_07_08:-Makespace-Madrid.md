@@ -926,6 +926,47 @@ La **implementación** en Icestudio es igual, pero hay que añadir los bloques d
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Mux/mux2-4-03.png)
 
+## Multiplexores 4:1
+
+Los siguientes multiplexores en complejidad son los de **4 a 1**. Tienen **4 entradas de 1 bit**, y mediante su entrada de **selección** de **2 bits** se saca una por la salida
+
+En este **ejemplo** se puede ver su funcionamiento. El led puede estar en 4 estados: apagado, encendido, parpadeo lento y parpadeo rápido. Con cada pulsación del pulsador SW1 se pasa al siguiente estado
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Mux/mux4-1-01.png)
+
+Está implementado mediante un **multiplexor de 4 a 1**. Su **entradas** son las señales para el led: un 0 (apagado), un 1 (encendido), un corazón de un 1hz y otro de 4hz. La entrada de **selección** está conectada a un **contador de 2 bits**, que se incrementa con cada pulsación.
+
+Cuando el **contador** es **0**, está seleccionada la **entrada i0**, por la que llega un 0, y por tanto el LED0 está **apagado**. Cuando vale **1**, se selecciona **i1**, que está conectad al bit constante 1, por lo que el led se **enciende**. Con 2 se selecciona **i2**, conectada al **corazón de 1Hz**, por lo que el led **parpadea a 1Hz**. Finalmente, cuando vale **3**, se selecciona **i3**, que está conectada a un **corazón de 4Hz**, y el led **parpadea más rápido**
+
+### Creación de un multiplexor de 4:1
+
+El multiplexor de 4 a 1 se podría implementar igual que el 2:1, a partir de las puertas lógicas. Pero es mucho más fácil hacerlo **a partir de multiplexores 2:1** que ya hemos implementando antes con puertas lógicas. El circuito es el siguiente:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Mux/mux4-1-02.png)
+
+Las cuatro entradas se dividen en **dos grupos**, las dos de **menor peso**, **i0** e **i1**, y las dos de mayor: **i2** e **i3**. Cada grupo de lleva a un **Mux 2:1** y ambos multiplexores se controlan con la misma señale de selección **Sel0**. La salida de estos multiplexores se introduce por un tercero, controlado por la señal **Sel1**, que selecciona el grupo. Cuando **sel1 = 0** se selecciona el grupo con los bits de **menor peso**, y con **Sel1 = 1** el grupo con las de **mayor**
+
+Es fácil comprobar la **tabla de verdad** (reducida):
+
+| Sel1  |  Sel0  | o  |
+|-------|--------|----|
+|  0    |    0   | i0 |
+|  0    |    1   | i1 |
+|  1    |    0   | i2 |
+|  1    |    1   | i3 |
+
+Mostraremos aquí sólo la **comprobación** para el caso **Sel = 2** (Sel1 = 1, Sel0 = 0), pero es **similar** para los otros 3 casos
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Mux/mux4-1-03.png)
+
+Se han marcado en **rojo** el **estado de los multiplexores**. Como Sel0 = 0, por las salidas de los dos primeros multiplexores sale lo que entra por su entrada 0. En el multiplexor final, como Sel1 = 1, por su salida se saca lo que viene por la entrada 1. De esta forma, **hay un camino que va desde i2 hasta o** (marcado en **verde**). Es **la entrada i2 la que sale por la salida**
+
+Cuando **implementamos** este circuito en Icestudio queda así:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Mux/mux4-1-04.png)
+
+La única variación es la entrada **Sel**, que se usa una de **bus de 2 bits** (en vez de los dos bits sueltos). Mediante el bloque **split** se divide en sus dos cables
+
 ### TODO
 * Ejercicio: dos leds parpadeando a la vez (LED7, LED0)
 * Dos leds que parpadean a diferentes velocidades
