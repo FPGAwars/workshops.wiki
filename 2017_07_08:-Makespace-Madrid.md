@@ -66,7 +66,7 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
   * [Multiplexores N:1 de M bits](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#multiplexores-n1-de-m-bits)
   * [Biestables](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#biestables)
     * [Biestable D](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#biestable-d) 
-    * [Biestable T]()
+    * [Biestable T](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#biestables-t)
 
 # Herramientas y material
       
