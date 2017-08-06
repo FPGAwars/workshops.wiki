@@ -969,6 +969,26 @@ Cuando **implementamos** este circuito en Icestudio queda así:
 
 La única variación es la entrada **Sel**, que se usa una de **bus de 2 bits** (en vez de los dos bits sueltos). Mediante el bloque **split** se divide en sus dos cables
 
+### Creación de un multiplexor de 4:1 de 2 bits
+
+Podemos tener **multiplexores de 4:1 de datos de N bits**. Se construyen usando **N multiplexore 4:1 de 1 bit**. En este apartado haremos uno sencillo: para **datos de 2 bits**
+
+En este **ejemplo** usamos un **multiplexor 4:1 de 2 bits** para mostrar por los leds los números 0, 1, 2, 3. Cada vez que se pulse el botón se selecciona el siguiente número y se muestra en los **leds**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Mux/mux4-1-06.png)
+
+ Para construir un **mux 4:1 de 2 bits** necesitaremos **2 multiplexores de 4:1 de 1 bit**. El conexionado es el mostrado en la siguiente figura:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Mux/mux4-1-05.png)
+
+Y esta es su **implementación** en Icestudio:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Mux/mux4-1-07.png)
+
+### Multiplexores N:1 de M bits
+
+Con todo lo que hemos visto en estos apartados, ya podemos construir cualquier **mutiplexor de N:1** (Siendo N una potencia de 2: 2, 4, 8, 16...) y de **M bits de datos** (Siendo M=1,2,3,4...)
+
 ### TODO
 * Ejercicio: dos leds parpadeando a la vez (LED7, LED0)
 * Dos leds que parpadean a diferentes velocidades
