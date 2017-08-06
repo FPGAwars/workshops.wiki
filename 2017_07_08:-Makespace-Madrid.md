@@ -61,7 +61,7 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
     * [Multiplexores 2:1 de N bits](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#multiplexores-21-de-n-bits)
       * [Ejemplo: Multiplexor 2:1 de 4 bits](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#ejemplo-multiplexor-21-de-4-bits)
   * [Multiplexores 4:1](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#multiplexores-41)
-
+    * [Creación de un multiplexor de 4:1](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#creaci%C3%B3n-de-un-multiplexor-de-41)
 
 # Herramientas y material
       
