@@ -991,6 +991,40 @@ Y esta es su **implementación** en Icestudio:
 
 Con todo lo que hemos visto en estos apartados, ya podemos construir cualquier **mutiplexor de N:1** (Siendo N una potencia de 2: 2, 4, 8, 16...) y de **M bits de datos** (Siendo M=1,2,3,4...)
 
+## Biestables
+
+Partiremos del **biestable D**, que usaremos como bloque básico, y construiremos a partir de él otros biestables más avanzados (D con enable, T y T síncrono). Los biestables son **elementos de memoria**, que permiten **almacenar 1 bit de información**
+
+### Biestable D
+
+Uno de los **biestables** más usados es el **tipo D** que simplemente **almacena el bit** que recibe por su **entrada** cuando llega un **flanco de subida reloj**. Se puede construir a partir de puertas lógicas, sin embargo aquí lo usaremos como **bloque básico**, a partir del cual constuiremos oros biestables y elementos de memoria
+
+Para **más información** sobre cómo crear el **biestable D** desde **puertas lógicas** se puede consultar el ejemplo **Archivo/Ejemplos/03.Puertas/07.Bietable D** que viene en la **colección default**.
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Biestables/Biestable-D/Biestable-D-01.png)
+
+Este ejemplo está tomado del **Apéndice A.8** del libro **Computer organization and design. The hardware/software interface. Risc-V edition". Hennessy & Patterson. Ed. Morgan Kaufmann. 2018**
+
+En este ejemplo se muestra el **biestable D genérico** en acción. Es un **biestable paramétrico**, que está inicializado con el valor **DINI** que se pasa como **parámetro**. En este ejemplo es **1**. Por la entrada se coloca un 0 constante. Su salida está conectada a un **led**, por lo que inicialmente este led estará **encendido**. Al apretar **el botón** se captura el **0** y el led se **apaga**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Biestables/Biestable-D/Biestable-D-02.png)
+
+Este Biestable está **implementando** en **Verilog**. Si nos metemos dentro del bloque lo veremos
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Biestables/Biestable-D/Biestable-D-03.png)
+
+A la hora de usar los biestables es más cómodo **tenerlos ya inicializadoa**, bien a 1 o bien a 0, en vez de estar colocando un parámetro cada vez. Por ello, creamos los biestables **D-0** y **D-1**, ya **inicializados**, a **0** y **1** respectivamente. Se muestra cómo ejemplo cómo se ha creado el **D-0**:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Biestables/Biestable-D/Biestable-D-04.png)
+
+El parámetro ini está asignado al valor 0, y se ha activado la opción de **Parámetro Local**
+
+ En este **ejemplo** tenemos los dos biestables nuevos creados, **D-0** y **D-1** en acción. Uno conectado al **pulsador SW1** y el otro a **SW2**. Al apretar SW1 se captura el 1 y se **enciende** el **LED0**. Al apretar **SW2** se captura el 0 y se **apaga** el **LED1**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Biestables/Biestable-D/Biestable-D-05.png)
+
+### Biestables T
+
 ### TODO
 * Ejercicio: dos leds parpadeando a la vez (LED7, LED0)
 * Dos leds que parpadean a diferentes velocidades
