@@ -63,7 +63,7 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
   * [Multiplexores 4:1](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#multiplexores-41)
     * [Creación de un multiplexor de 4:1](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#creaci%C3%B3n-de-un-multiplexor-de-41)
     * [Creación de un multiplexor 4:1 de 2 bits](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#creaci%C3%B3n-de-un-multiplexor-de-41-de-2-bits)
-    * [Multiplexores N:1 de M bits](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#multiplexores-n1-de-m-bits)
+  * [Multiplexores N:1 de M bits](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#multiplexores-n1-de-m-bits)
 
 # Herramientas y material
       
@@ -987,7 +987,7 @@ Y esta es su **implementación** en Icestudio:
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Mux/mux4-1-07.png)
 
-### Multiplexores N:1 de M bits
+## Multiplexores N:1 de M bits
 
 Con todo lo que hemos visto en estos apartados, ya podemos construir cualquier **mutiplexor de N:1** (Siendo N una potencia de 2: 2, 4, 8, 16...) y de **M bits de datos** (Siendo M=1,2,3,4...)
 
