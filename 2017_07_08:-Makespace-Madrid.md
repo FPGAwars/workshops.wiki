@@ -1088,6 +1088,18 @@ Cuando **el enable NO está activado** (en = 0), el multiplexor selecciona el pr
 
 Sin embargo, cuando **en = 1**, se selecciona **la entrada d**, que se captura por el biestable en el **flanco de reloj**
 
+### Biestable D con reset
+
+Los **biestables D** también pueden tener una entrada de **reset** (rst). Hay dos tipos de reset, el ****síncrono y el **asíncrono**. El que más se usa es el síncrono: el biestble se inicializa cuando su entrada de **rst** esté **activada** y llegue un **flanco de reloj**
+
+En este **ejemplo** se usa un biestable D con entrada de **reset síncrona**. El reloj está conectado al **pulsador SW1**. Su salida se saca a un led. Inicialmente el biestable está a 0, y el led apagado. Al apretar el pulsador, se captura el 1 de la entrada y se **enciede** el led. El **botón SW2** está conectado a la entrada de **reset**. Al apretarlo, el led **NO se apaga**, porque es una entrada síncrona. Para apagarlo se tiene que **apretar SW2** y luego **SW1** para que llegue un flanco
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Biestables/Biestable-D/Biestable-D-08.png)
+
+Este biestable está implementado a partir de un **biestable D genérico** que tiene un multiplexor en su entrada. En su estado normal, cuando **rst = 0**, por la entrada llega la **señal d**. Pero cuando **rst = 1**, le llega el **valor genérico de la inicialización** (determinado por el parámetro **INI**)
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Biestables/Biestable-D/Biestable-D-09.png)
+
 
 ### TODO
 
