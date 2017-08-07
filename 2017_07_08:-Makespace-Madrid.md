@@ -68,6 +68,8 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
     * [Biestable D](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#biestable-d) 
     * [Biestable T](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#biestables-t)
     * [Biestable D con enable](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#bietables-d-con-enable)
+    * [Biestable D con reset](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#biestable-d-con-reset)
+
 
 # Herramientas y material
       
@@ -1090,7 +1092,7 @@ Sin embargo, cuando **en = 1**, se selecciona **la entrada d**, que se captura p
 
 ### Biestable D con reset
 
-Los **biestables D** también pueden tener una entrada de **reset** (rst). Hay dos tipos de reset, el ****síncrono y el **asíncrono**. El que más se usa es el síncrono: el biestble se inicializa cuando su entrada de **rst** esté **activada** y llegue un **flanco de reloj**
+Los **biestables D** también pueden tener una entrada de **reset** (rst). Hay dos tipos de reset, el **síncrono** y el **asíncrono**. El que más se usa es el síncrono: el biestble se inicializa cuando su entrada de **rst** esté **activada** y llegue un **flanco de reloj**
 
 En este **ejemplo** se usa un biestable D con entrada de **reset síncrona**. El reloj está conectado al **pulsador SW1**. Su salida se saca a un led. Inicialmente el biestable está a 0, y el led apagado. Al apretar el pulsador, se captura el 1 de la entrada y se **enciede** el led. El **botón SW2** está conectado a la entrada de **reset**. Al apretarlo, el led **NO se apaga**, porque es una entrada síncrona. Para apagarlo se tiene que **apretar SW2** y luego **SW1** para que llegue un flanco
 
