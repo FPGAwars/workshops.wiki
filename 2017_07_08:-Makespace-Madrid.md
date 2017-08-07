@@ -1028,6 +1028,20 @@ El parámetro ini está asignado al valor 0, y se ha activado la opción de **Pa
 
 ### Biestables T
 
+Los **biestables T** tiene una entrada de reloj. Cada vez que llega un flanco de subida **cambian a su valor negado**, pasando de **0 a 1** ó de **1 a 0**
+
+En este **ejemplo** vemos dos biestables T, con **valores iniciales** de **0** y **1**. Están conectados a los pulsadores **SW1** y **SW2**. Cada vez que apretamos el botón correspondiente, el **led cambia de estado**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Biestables/Biestable-T/Biestable-T-01.png)
+
+Estos dos biestables, **T-0** y **T-1**, están hechos a partir de un **Biestable T genérico**, al que se le pasa como parámetro **el valor de la inicialización**. La implementación del **biestable T-1** es:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Biestables/Biestable-T/Biestable-T-02.png)
+
+El **biestable T genérico** se construye a partir de un **biestable D genérico**, al que se le conecta un **inversor** (puerta NOT) a la salida que se vuelve a introducir por su entrada. De esta forma, cada vez que llega un flanco de reloj en el biestable D se captura su **valor negado**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Biestables/Biestable-T/Biestable-T-03.png)
+
 ### TODO
 * Ejercicio: dos leds parpadeando a la vez (LED7, LED0)
 * Dos leds que parpadean a diferentes velocidades
