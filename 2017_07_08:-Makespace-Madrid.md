@@ -791,6 +791,33 @@ Al cargarlo, el led empezará a parpadear a una velocidad de **un parpadeo por s
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/frikeando/ejemplos-basicos-2/Ejemplo1-ledp-anim.gif)
 
+### TODO
+
+* Ejercicio: dos leds parpadeando a la vez (LED7, LED0)
+* Dos leds que parpadean a diferentes velocidades
+* Puerta NOT: Dos leds palpitando alternativamente
+
+* Botón "Hola mundo": conectar el sw1 a un led
+* Dos botones sin memoria, conectados a leds
+* Modificar un botón para que sea "con memoria": Pulsador de cambio
+* Meterse dentro del pulsador de cambio ¿Qué hay? Es un ejemplo de bloque definido mediante verilo (avanzado)
+* TEMPORIZADOR: ejemplo de un led encendido durante 5 segundos, y que luego se apaga
+* Entrar dentro del temporizador: Ejemplo de bloque hecho a partir de otros bloques
+* Ejemplo de Servo: Servobit90: conectar el servo Futaba 3003 al botón (OJO! Está calibrado para un Futaba 3003!!). 
+* Ejemplo del MONÓCULO!!!
+* Ajustando los valores de las posiciones del servo: ServoBit: Concepto de Parámetro. Conectar otros servos que no sean futaba 3003... o usar un Futaba 3003 pero cambiando las posiciones
+* CREAR un componente nuevo (MiServobit) con los nuevos valores
+* Ejercicio: Barrera de entrada manual. Al dar a un pulsador se abre la puerta. Al volver a dar se cierra
+* Ejercicio: Puerta temporizada: Al darle al pulsador se abre la barrera/puerta. Al cabo de 3 segundos se cierra sola
+* Mismo ejercicio: pero la detección se hace automáticamente, mediante un sensor de IR
+* Ejercicio: Barrera de enrada con detección de entrada / salida con IR (Necesarios 2 IRs)
+* Ejemplo: Perrito Contento: Conectar un corazón al servo, para que oscile de un lado a otro
+* Ejemplo: Posicionamiento de un servo en cualquier posición: Con ServoTime
+* Ejemplo: Secuencia de movimiento desde una rom (8 posiciones)
+* Puerto Serie: Uso de la señal DTR para mover el ServoBit
+* Posicionamiento del ServoTime en la posición especificada desde el ordenador (ScriptCommunicator)
+
+
 # Parte III: Avanzado
 
 Esta parte no se vió en el taller, sin embargo se incluye aquí para que los que quieran puedan **profundizar más** en los **fundamentos de la electrónica digital** y entender **cómo están hechos** algunos de los bloques
@@ -1042,30 +1069,27 @@ El **biestable T genérico** se construye a partir de un **biestable D genérico
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Biestables/Biestable-T/Biestable-T-03.png)
 
-### TODO
-* Ejercicio: dos leds parpadeando a la vez (LED7, LED0)
-* Dos leds que parpadean a diferentes velocidades
-* Puerta NOT: Dos leds palpitando alternativamente
+### Bietables D con enable
 
-* Botón "Hola mundo": conectar el sw1 a un led
-* Dos botones sin memoria, conectados a leds
-* Modificar un botón para que sea "con memoria": Pulsador de cambio
-* Meterse dentro del pulsador de cambio ¿Qué hay? Es un ejemplo de bloque definido mediante verilo (avanzado)
-* TEMPORIZADOR: ejemplo de un led encendido durante 5 segundos, y que luego se apaga
-* Entrar dentro del temporizador: Ejemplo de bloque hecho a partir de otros bloques
-* Ejemplo de Servo: Servobit90: conectar el servo Futaba 3003 al botón (OJO! Está calibrado para un Futaba 3003!!). 
-* Ejemplo del MONÓCULO!!!
-* Ajustando los valores de las posiciones del servo: ServoBit: Concepto de Parámetro. Conectar otros servos que no sean futaba 3003... o usar un Futaba 3003 pero cambiando las posiciones
-* CREAR un componente nuevo (MiServobit) con los nuevos valores
-* Ejercicio: Barrera de entrada manual. Al dar a un pulsador se abre la puerta. Al volver a dar se cierra
-* Ejercicio: Puerta temporizada: Al darle al pulsador se abre la barrera/puerta. Al cabo de 3 segundos se cierra sola
-* Mismo ejercicio: pero la detección se hace automáticamente, mediante un sensor de IR
-* Ejercicio: Barrera de enrada con detección de entrada / salida con IR (Necesarios 2 IRs)
-* Ejemplo: Perrito Contento: Conectar un corazón al servo, para que oscile de un lado a otro
-* Ejemplo: Posicionamiento de un servo en cualquier posición: Con ServoTime
-* Ejemplo: Secuencia de movimiento desde una rom (8 posiciones)
-* Puerto Serie: Uso de la señal DTR para mover el ServoBit
-* Posicionamiento del ServoTime en la posición especificada desde el ordenador (ScriptCommunicator)
+Las **reglas de diseño síncron**o nos dicen que hay que utilizar **una única señal de reloj para todo el circuito**. Cuando colocamos un pulsador en la entrada de reloj del biestable, estamos **violando** esta regla. En circuitos sencillo, no hay mayor problema. Pero cuando se hacen diseños más complejos, conviene no romper esta regla
+
+Esto se consigue usando **biestables D con entrada de enable**. En este ejemplo se muestra el funcionamiento de esta biestable. Por su **entrada de datos** (d) se introduce un **1** constante. Por su **entrada de reloj** se conecta el **reloj del sistema** (para cumplir la primera regla del diseño síncrono). El pulsador se lleva a la **entrada de enable** (en). El dato se captura cuando la entrada de enable está a 1 (botón apretdo) y llega un pulso del reloj del sistema
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Biestables/Biestable-D/Biestable-D-06.png)
+
+El funcionamiento es el mismo que en el ejemplo original del biestable D, pero ahora se **están cumpliendo las normas del diseño síncrono**
+
+Este biestable está creado a partir de un **biestable D genérico con enable**, que a su vez se implementa como se muestra en este circuito
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Biestables/Biestable-D/Biestable-D-07.png)
+
+Cuando **el enable NO está activado** (en = 0), el multiplexor selecciona el propio valor del biestable D, que **se introduce de nuevo** al llegar un flanco de reloj del sistema. Es decir, que con **en = 0**, **el biestable NO cambia su valor**. Permanece siempre en el mismo estado
+
+Sin embargo, cuando **en = 1**, se selecciona **la entrada d**, que se captura por el biestable en el **flanco de reloj**
+
+
+### TODO
+
 
 
 # Descargas
