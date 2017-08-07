@@ -1102,6 +1102,18 @@ Este biestable está implementado a partir de un **biestable D genérico** que t
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Biestables/Biestable-D/Biestable-D-09.png)
 
+### Biestable D con reset y enable
+
+Los dos biestables anteriores se pueden combinar, para tener uno con **reset** y entrada de **enable**. Cuando hay más de una entrada, se asigna **prioridad** a alguna de ellas para evitar las ambigüedades. ¿Qué pasa si se **activan a la vez rst y enable?** ¿Se hacer reset o se captura?. En nuestro biestable le daremos **prioridad al reset**, de forma que cuando **rst = 1**, se **inicializa** el biestable, con independencia del estado de la entrada de enable
+
+El funcionamiento se muestra en este ejemplo. El pulsador **SW1** está conectado a la entrada **enable**. Al apretarlo se captura el 1 de la entrada (en el flanco de reloj de la señal del sistema). El pulsador **SW2** está conectado a la entrada de **reset**. Al apretarlo se inicializa el biestable y se apaga el led
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Biestables/Biestable-D/Biestable-D-19.png)
+
+Para su **implementación** se han utilizando dos **multiplexores de 2:1**. Uno selecciona entre el valor del biestable y el que viene por **d**, y el otro entre esta señal y la de **reset**. Como este segundo multiplexor está más cerca del biestable, es el que manda, y define la **alta prioridad del reset**. Cuando rst=1, se introduce el valor de inicialización en el biestable, con independencia de lo que haya pasado en el otro multiplexor.
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Biestables/Biestable-D/Biestable-D-11.png)
+
 
 ### TODO
 
