@@ -69,7 +69,7 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
     * [Biestable T](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#biestables-t)
     * [Biestable D con enable](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#bietables-d-con-enable)
     * [Biestable D con reset](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#biestable-d-con-reset)
-
+    * [Biestable D con reset y enable](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#biestable-d-con-reset-y-enable)
 
 # Herramientas y material
       
@@ -1108,7 +1108,7 @@ Los dos biestables anteriores se pueden combinar, para tener uno con **reset** y
 
 El funcionamiento se muestra en este ejemplo. El pulsador **SW1** está conectado a la entrada **enable**. Al apretarlo se captura el 1 de la entrada (en el flanco de reloj de la señal del sistema). El pulsador **SW2** está conectado a la entrada de **reset**. Al apretarlo se inicializa el biestable y se apaga el led
 
-![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Biestables/Biestable-D/Biestable-D-19.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Biestables/Biestable-D/Biestable-D-10.png)
 
 Para su **implementación** se han utilizando dos **multiplexores de 2:1**. Uno selecciona entre el valor del biestable y el que viene por **d**, y el otro entre esta señal y la de **reset**. Como este segundo multiplexor está más cerca del biestable, es el que manda, y define la **alta prioridad del reset**. Cuando rst=1, se introduce el valor de inicialización en el biestable, con independencia de lo que haya pasado en el otro multiplexor.
 
