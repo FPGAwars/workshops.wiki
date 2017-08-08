@@ -1114,6 +1114,20 @@ Para su **implementación** se han utilizando dos **multiplexores de 2:1**. Uno 
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Biestables/Biestable-D/Biestable-D-11.png)
 
+### Biestable D con set y reset
+
+Otro biestable D similar al anterior es el que tiene las entradas **set** y **reset**. No tiene entrada de datos d. **Almacena un 1** al activarse la señale **set**, y un **0** al **activarse reset**. El **reset** tiene **prioridad** sobre el **set**
+
+Este es un circuito de **ejemplo** de su uso: se han conectado dos pulsadores, sw1 y sw2 conectados a sus entradas set y reset respectivamente. Inicialmente está a 0. **Apretando los pulsadores se enciende o se apaga el led**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Biestables/Biestable-D/Biestable-D-12.png)
+
+Este biestable resulta muy útil para conectarlo a **sensores de presensencia**. Con set se conecta el sensor que indica que un objeto ha entrado en un recinto, y con reset el que detecta que ha salido
+
+Se **implementa** utilizando dos **multiplexores 2:1**. El primero selecciona entre el **valor del biestable** y el **1**, según el valor de **set**. El segundo entre la **salida del primer mux** y un **0**, según el valor de **reset**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Biestables/Biestable-D/Biestable-D-13.png)
+
 
 ### TODO
 
