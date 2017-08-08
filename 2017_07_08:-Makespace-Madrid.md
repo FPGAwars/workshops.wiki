@@ -1129,6 +1129,17 @@ Se **implementa** utilizando dos **multiplexores 2:1**. El primero selecciona en
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Biestables/Biestable-D/Biestable-D-13.png)
 
+### Biestable T síncrono
+
+El **biestable T síncrono** es igual que el que vimos en los apartados anteriores, pero está pensado para que los circuitos cumplan con **las normas del diseño síncrono**. Por ello, además de la entrada para el **reloj del sistema**, tiene otra que es la que **habilita el cambio**
+
+Su modo de funcionamiento es el mismo que ya conocemos. En este cirucito de **ejemplo** se muestra cómo hacer **cambiar un led** de estado al **apretar** el pulsador **SW1**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Biestables/Biestable-T/Biestable-T-04.png)
+
+Se **implementa** a partir de un **biestable D con enable** y una **puerta NOT**. La salida del biestable d negada  se vuelve a introducir por su entrada, y se captura cuando llega un pulso por enable y un flanco de subida en el reloj del sistema
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Biestables/Biestable-T/Biestable-T-05.png)
 
 ### TODO
 
