@@ -72,6 +72,8 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
     * [Biestable D con reset y enable](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#biestable-d-con-reset-y-enable)
     * [Biestable D con set y reset](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#biestable-d-con-set-y-reset)
     * [Biestable T síncrono](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#biestable-t-s%C3%ADncrono)
+    * [Resumen de biestables](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#resumen-de-biestables)
+
 
 # Herramientas y material
       
