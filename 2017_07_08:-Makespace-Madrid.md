@@ -831,6 +831,50 @@ Esta parte no se vió en el taller, sin embargo se incluye aquí para que los qu
 
 Todos los **circuitos digitales**, por muy complejos que sean, están formados sólo por **3 elementos básicos**: **puertas lógicas** (and, or, not), **Biestables** y **cables** (En realidad, los biestables también se obtienen directamente de las puertas lógicas, pero aquí los usaremos como bloques básicos)
 
+## Buses
+
+  Por cada **cable** se transmite **un bit**. Así por ejemplo, para **encender 4 leds**, colocamos **4 cables** en paralelo
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Buses/buses-01.png)
+
+  En los circuitos digitales se trabaja con números de **varios bits**, por lo que hay que tirar **muchos cables**. Para **simplificar** los esquemas, y que quede más compactos, se **agrupan los cables en Buses**
+
+  Así, el ejemplo anterior se puede simplificar usando un **bus de 4 bits**, en vez de 4 cables en paralelo. Y también usar la **constante 15 de 4 bits**, que en binario es el número **1111**
+
+  Primero colocamos la **constante 15** con la opción **Const/Bus/04_bits/Valor_15_4bits**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Buses/buses-02.png)
+
+Aparece un bloque con el número 15, y un **bus de salida** en su derecha, con el texto **K[3:0]**, que indica que la salida se llama K y es un **bus de 4 bits** (desde el bit 0 hasta el 3)
+
+Ahora colocamos una salida de bus, pinchando en **Básico/Salida** y usando el nombre **LED[3:0]**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Buses/buses-03.png)
+
+Colocamos el **bloque con las 4 salidas**. En su parte izquierda tenemos su bus de entrada
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Buses/buses-04.png)
+
+**Unimos la constante** con el bloque de salidas, de la misma forma que tiramos un cable normal
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Buses/buses-05.png)
+
+Aparece un **cable más gordo**, con el número 4 en su parte central. Es un **bus de 4 bits**
+
+Finalmente **asignamos los pines** al bloque de salida: **LED3**, **LED2**, **LED1** y **LED0**
+
+![](![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Buses/buses-06.png))
+
+Este circuito hace exactamente lo mismo que el inicial, de hecho es el mismo circuito, pero al representarlo mediante buses y números todo se **simplifica** bastante
+
+Este bus podemos separarlo en cables, usando el bloque **Split** que se encuentra en **Varios/Buses/04_bits/Split-4**. Es un bloque pasivo, que **NO consume** ningún recurso. Simplemente se usa para **separar** el bus y tener acceso a los **cables individuales**
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Buses/buses-07.png)
+
+El bloque **Join** hace justo lo contrario. **Agrupa cables en un bus**, y tampoco consume recursos. En este circuito de **ejemplo** se usan ambos bloques, Split y Join para separar un bus de 4 bits en 4 cables, y unirlos de nuevo en un bus, sin realizar manipulaciones. Es equivalente al primer circuito de ejemplo mostrado
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Buses/buses-08.png)
+
+
 ## Multiplexores 2:1 (Mux 2:1)
 
 Los **multiplexores** nos permiten **seleccionar** cuál de las entradas se saca por la salida. Los más básicos son los **multiplexores 2 a 1**, que tienen 2 entradas de **datos**, una de **selección** y una salida. Según el valor dado a su entrada de selección (Sel), por la salida saldrá una u otra de sus entradas
@@ -1150,48 +1194,6 @@ Aquí están **recopilados** todos los biestables de los apartados anteriores (s
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Biestables/Resumen-biestables.png)
 
-## Buses
-
-  Por cada **cable** se transmite **un bit**. Así por ejemplo, para **encender 4 leds**, colocamos **4 cables** en paralelo
-
-![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Buses/buses-01.png)
-
-  En los circuitos digitales se trabaja con números de **varios bits**, por lo que hay que tirar **muchos cables**. Para **simplificar** los esquemas, y que quede más compactos, se **agrupan los cables en Buses**
-
-  Así, el ejemplo anterior se puede simplificar usando un **bus de 4 bits**, en vez de 4 cables en paralelo. Y también usar la **constante 15 de 4 bits**, que en binario es el número **1111**
-
-  Primero colocamos la **constante 15** con la opción **Const/Bus/04_bits/Valor_15_4bits**
-
-![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Buses/buses-02.png)
-
-Aparece un bloque con el número 15, y un **bus de salida** en su derecha, con el texto **K[3:0]**, que indica que la salida se llama K y es un **bus de 4 bits** (desde el bit 0 hasta el 3)
-
-Ahora colocamos una salida de bus, pinchando en **Básico/Salida** y usando el nombre **LED[3:0]**
-
-![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Buses/buses-03.png)
-
-Colocamos el **bloque con las 4 salidas**. En su parte izquierda tenemos su bus de entrada
-
-![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Buses/buses-04.png)
-
-**Unimos la constante** con el bloque de salidas, de la misma forma que tiramos un cable normal
-
-![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Buses/buses-05.png)
-
-Aparece un **cable más gordo**, con el número 4 en su parte central. Es un **bus de 4 bits**
-
-Finalmente **asignamos los pines** al bloque de salida: **LED3**, **LED2**, **LED1** y **LED0**
-
-![](![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Buses/buses-06.png))
-
-Este circuito hace exactamente lo mismo que el inicial, de hecho es el mismo circuito, pero al representarlo mediante buses y números todo se **simplifica** bastante
-
-Este bus podemos separarlo en cables, usando el bloque **Split** que se encuentra en **Varios/Buses/04_bits/Split-4**. Es un bloque pasivo, que **NO consume** ningún recurso. Simplemente se usa para **separar** el bus y tener acceso a los **cables individuales**
-![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Buses/buses-07.png)
-
-El bloque **Join** hace justo lo contrario. **Agrupa cables en un bus**, y tampoco consume recursos. En este circuito de **ejemplo** se usan ambos bloques, Split y Join para separar un bus de 4 bits en 4 cables, y unirlos de nuevo en un bus, sin realizar manipulaciones. Es equivalente al primer circuito de ejemplo mostrado
-
-![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Buses/buses-08.png)
 
 ### TODO
 
