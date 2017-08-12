@@ -1195,6 +1195,58 @@ Aquí están **recopilados** todos los biestables de los apartados anteriores (s
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Biestables/Resumen-biestables.png)
 
+## Registros
+
+Los **registros** son elementos de **memoria de N bits**. Así, un registro de N bits, es un elemento que almacena **números de N bits**. Desde este punto de vista, un biestable en realidad se puede considerar como un registro de 1 bit, ya que sólo almacena 1 bit de información
+
+Los registros se construyen a partir de la **unión en paralelo de biestables de D.**
+
+### Registros de 2 bits
+
+El registro más sencillo es el de **2 bits**, que nos permite almacenar un **número de 2 bits**. En este ejemplo se ha colocado un registro de 2 bits, a cuya entrada se ha puesto la **constante 3** (11 en binario). Al apretar el pulsador **SW1**, el número se captura en el registro y se muestra en los leds
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Registros/Reg-01.png)
+
+#### Registro básico de 2 bits
+
+Este registro se construye con **dos Biestables tipo D en paralelo**, conectados a la **misma señal de reloj**. La entrada de **datos d** llega por un **bus de 2 bits**, que se desdobla con un bloque **Split** y se lleva a las entradas de ambos biestables. Sus salidas se vuelven a agrupar en otro bus de 2 bits con el bloque **Join**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Registros/Reg-02.png)
+
+#### Regístro de 2 bits con entrada load
+
+El ejemplo anterior se ha mostrado para enseñar el funcionamiento del registro de 2 bits, sin embargo, **no cumple las reglas del diseño síncrono**: se ha conectado un pulsador a su entrada de reloj.  Aunque en circuitos sencillos como este no hay mayor problema, conviene que en diseños más complejos se cumplan estas normas.
+
+El circuito equivalente que **sí** cumple con estas normas es el siguiente:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Registros/Reg-03.png)
+
+El funcionamiento es el mismo: cuando se aprieta el pulsador, se **captura** el número 3 y se **almacena** en el registro, encendiéndose los dos leds. Ahora la entrada de reloj del registro está conectado al **reloj del sistema**, y el pulsador a la entrada **load**.  Cuando se recibe un pulso por load y llega un flanco de subida en el reloj del sistema, se captura el dato
+
+Este registro se construye de la misma forma que el básico, pero usando **biestables D con entrada de enable**. La señal de **load** se conecta a ambas entradas
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Registros/Reg-04.png)
+
+#### Registro de 2 bits con entrada rst
+
+Los registros también pueden tener una entrada de **reset** para inicializarse a 0. En este ejemplo se muestra su funcionamiento, aunque no se cumplen las reglas de diseño síncrono. Se muestra sólo como ejemplo de funcionamiento. Con el botón **SW1** se captura el dato, y al apretar el sw2 y generar un flanco con sw1, el registro se inicializa a 0 y se apagan los leds
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Registros/Reg-05.png)
+
+Se construye igual que el anterior, pero sustituyendo los **biestables D** por otros con **entrada de rst**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Registros/Reg-06.png)
+
+#### Registro de 2 bits con load y rst
+
+**Combinando** las dos entradas tenemos el registro de dos bits con la entrada de **load** y **reset** síncrono. En este circuito de ejemplo se usa para capturar el valor 3 al apretar el pulsador SW1 y hacer reset al pulsar SW2. **Cumple con las reglas de diseño síncrono**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Registros/Reg-07.png)
+
+Se obtiene **uniendo en paralelo** dos biestables D con enable y reset:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Registros/Reg-08.png)
+
 
 ### TODO
 
