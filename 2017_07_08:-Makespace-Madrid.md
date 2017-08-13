@@ -1251,6 +1251,30 @@ Se obtiene **uniendo en paralelo** dos biestables D con enable y reset:
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Registros/Reg-08.png)
 
+### Registro de 4 bits
+
+Como segundo **ejemplo** veremos un **registro de 4 bits**, que almacena **números de 4 bits**. En este circuito se usa un registro de 4 bits con entrada de **load** y **reset síncrono**. Por la entrada se introduce la constante 15 (1111 en binario). Al apretar el pulsador **sw1** se captura y se se **encienden** todos los **leds**. Al apretar **SW2** se inicializa el registro a 0 y se **apagan** todos los leds
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Registros/Reg-09.png)
+
+Este registro está formado por **4 biestables tipo D** con entradas de **enable** y **reset**, colocados en **paralelo**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Registros/Reg-10.png)
+
+Cuando se crear registros de mayor numero de bits, el cableado se puede complicar, por ello, otra opción, es **crearlos a partir de otros registros**. El resultado es el mismo, y se consumen los mismos recursos, pero el diseño queda más claro
+
+Así, el **registro de 4 bits** se puede crear colocando **2 registros de 2 bits en paralelo**:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Registros/Reg-11.png)
+
+Las **señales** de **reloj**, **load** y **rst** se llevan a los dos registros. El **bus de 4 bits** se divide en **2 buses de 2 bits**, cada uno se lleva a uno de los registros. Y sus buses de salida se **agrupan** nuevamente en otro de **4 bits**.
+
+### Registro de N bits
+
+Los **registros de N bits** almacenan números de **N bits**. Se puede construir bien colocando biestables D en paralelo, registros en paraleo o combionaciones de ambos. Por ejemplo, un registro de 21 bits se puede construir colocando en paralelo un registro de 16 bits, otro de 4 y un biestable. Esta opción es mejor que colocar 21 biestables D.
+
+Realmente, la mejor forma de hacerlo es usando una **descripción en Verilog**, que nos permite hacer **componentes paramétricos** con muy poco código. Pero no es el objetivo de este taller
+
 
 ### TODO
 
