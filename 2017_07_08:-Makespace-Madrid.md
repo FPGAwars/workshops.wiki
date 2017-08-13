@@ -75,6 +75,7 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
     * [Biestable T síncrono](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#biestable-t-s%C3%ADncrono)
     * [Resumen de biestables](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#resumen-de-biestables)
   * [Registros](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#registros)
+    * [Registro de 2 bits](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#registros-de-2-bits)
 
 # Herramientas y material
       
