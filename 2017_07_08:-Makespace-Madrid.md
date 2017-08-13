@@ -77,6 +77,7 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
   * [Registros](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#registros)
     * [Registro de 2 bits](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#registros-de-2-bits)
       * [Registro de 2 bits con entrada load](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#reg%C3%ADstro-de-2-bits-con-entrada-load)
+      * [Registro de 2 bits con entrada rst](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#registro-de-2-bits-con-entrada-rst)
 
 # Herramientas y material
       
