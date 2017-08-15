@@ -899,13 +899,13 @@ La **puerta NAND** es un **AND negado**. Su salida siempre es 1 salvo que sus do
 
 Su funcionamiento se puede comprobar con este **circuito de pruebas**:
 
-![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-01.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-01.png)
 
 Al cargarlo en la placa se enciende el **LED0**. Sólo cuando se aprietan los **dos pulsadores** a la vez, se **apaga**
 
 La **ecuación** que describe la puerta NAND es esta:
 
-![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-07.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-07.png)
 
 Y su descripción verbal sería: "**algo por algo, negado**"
 
@@ -925,23 +925,23 @@ La **toolchain libre** para síntesis (yosys + icestorm) genera la puerta  NAND 
 
 Sin embargo, a **nivel físico**, una puerta NAND se implementa a partir de la unión de **varios transistores**. La tecnología actual es CMOS
 
-![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-02.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-02.png)
 
 Icestudio nos permite crear nuestros propios bloques, con información en su interior, para poder documentar. Estos bloques de transistores no consumen recursos de la FPGA: sólo están ahí para aportar **información**. Si nos metemos dentro de ellos bajamos al siguiente nivel: los **semiconductores**
 
-![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-03.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-03.png)
 
 Los semiconductores, a su vez, están creados a partir de **cristal de silicio**, que se dopa para darle las propiedades de semiconductor
 
-![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-04.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-04.png)
 
 Y en el nivel más bajo tenemos los **átomos de Sílicio**, que se combinan para formar los cristales de silicio
 
-![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-05.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-05.png)
 
 Podemos meternos dentro del bloque del átomo, pero ya entramos en el terreno de la **física de partículas** :-) Nos encontramos con este bloque de texto
 
-![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-06.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-06.png)
 
 Recorriendo resumidamente estos niveles en orden inverso, partimos del **átomo de Silicio** (Nivel 1). Cada uno de ellos está unido a otros 4 átomos de Silicio, formando un tetraedro, y todos los tetraedros forman el **cristal de Silicio** (nivel 2). Sustituyendo algunos de estos átomos por otros, mediante un proceso que se llama dopar el silicio, aparecen dos tipos de **semiconductores** (Nivel 3) P y N, que al unirnos nos permiten implementar diodos y **transistores** (Nivel 4). Finalmente, uniendo transistores implementamos **puertas lógicas** (por ejemplo la NAND) y a partir de la NAND todas las demás (Nivel 5). Estamos en el nivel de la **electrónica digital**
 
@@ -956,19 +956,19 @@ La puerta más simple es la **NOT**: saca por su salida el negado de la entrada.
 
 Y el circuito **hola mundo** de prueba es:
 
-![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-08.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-08.png)
 
 La **ecuación** de la puesta NOT es:
 
-![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-09.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-09.png)
 
 Si partimos de la **ecuación de la puerta NAND** y colocamos por sus dos entradas el mismo valor a, tenemos que:
 
-![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-10.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-10.png)
 
 obtenemos la **ecuación de la NOT**. Es decir, para tener una puerta NOT, hay que partir de una NAND e introducir el operando por sus dos entradas
 
-![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-11.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-11.png)
 
 Es lo que vemos si hacemos **doble click** en la puerta Not, y nos metemos dentro
 
@@ -987,15 +987,15 @@ La puerta AND se activa cuando sus **dos entradas están a 1**. Su **tabla de ve
 
 y **el circuito de pruebas**:
 
-![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-12.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-12.png)
 
 La **ecuación** de la puerta **AND** es:
 
-![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-13.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-13.png)
 
 Se implementa a partir de una **NAND** y una puerta **NOT**:
 
-![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-14.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-14.png)
 
 Y ya hemos visto que la NOT también se implementa con puertas NAND, por lo que la AND también
 
@@ -1014,19 +1014,19 @@ La **puerta OR** activa su salida cuando alguna de sus puertas tiene un 1. Su ta
 
 y el **circuito de pruebas**:
 
-![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-15.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-15.png)
 
 La **ecuación** de la **OR** es:
 
-![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-16.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-16.png)
 
 Partiendo de la ecuación de la OR y aplicacando algunas **leyes del Algebra de Boole**, tenemos:
 
-![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-17.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-17.png)
 
 que es igual a una NAND cuyos **operandos de entrada están negados**. Es lo que veremos si nos metemos dentro del bloque OR:
 
-![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-18.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-18.png)
 
 Y como la NOT también se puede expresar con puertas NAND, tenemos que **la OR también se puede obtener sólo con puertas NAND**
 
@@ -1047,19 +1047,19 @@ La puerta XOR se utiliza muchísimo para **implementar operaciones aritméticas*
 
 El **circuito de pruebas** es:
 
-![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-19.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-19.png)
 
 La **ecuación** de la puerta **OR** es:
 
-![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-20.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-20.png)
 
 Y si la desarrollamos aplicando algunas leyes del **Algebra de Boole** llegamos a la expresión:
 
-![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-21.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-21.png)
 
 que nos indica que podemos implementar la puerta XOR con **3 puertas NAND** y **2 NOT**. Si hacemos doble click en la puerta XOR veremos su implementación
 
-![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-22.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-22.png)
 
 Y como las puertas NOT también se pueden implementar con puertas NAND, tenemos que **la XOR se puede implementar con 5 NANDS**
 
@@ -1076,15 +1076,15 @@ La **puerta NOR** es una **OR negada**. Tiene la característica de que **sólo 
 | 1  |  0  |  1  |
 | 1  |  1  |  0  |
 
-![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-24.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-24.png)
 
 La **ecuación** de la **puerta NOR** es:
 
-![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-23.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-23.png)
 
 Se puede implementar directamente con una **OR** y una **NOT**, ya que ambas ya han sido implementadas previamente con la NAND. Si nos metemos **dentro de la NOR**:
 
-![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-25.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Puertas-logicas/logic-gates-25.png)
 
 Ya disponemos de la **puerta NOR**, que podemos usar para la implementación de circuitos digitales. **¡Logro desbloqueado!**
 
