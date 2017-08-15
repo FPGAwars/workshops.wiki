@@ -58,7 +58,7 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
     * [Puerta AND](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#puerta-and)
     * [Puerta OR](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#puerta-or)
     * [Puerta XOR](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#puerta-xor)
-    * [Puerta NAND](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#puerta-nor)
+    * [Puerta NOR](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#puerta-nor)
   * [Multiplexores 2:1 (Mux 2:1)](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#multiplexores-21-mux-21)
     * [Creando Multiplexores 2 a 1 a partir de puertas lógicas](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#creando-multiplexores-21-a-partir-de-puertas-l%C3%B3gicas)
       * [Paso 1: Tabla de verdad del mux 2:1](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#paso-1-tabla-de-verdad-del-mux-21)
