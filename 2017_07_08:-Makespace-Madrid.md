@@ -1491,6 +1491,135 @@ Los **registros de N bits** almacenan números de **N bits**. Se puede construir
 
 Realmente, la mejor forma de hacerlo es usando una **descripción en Verilog**, que nos permite hacer **componentes paramétricos** con muy poco código. Pero no es el objetivo de este taller
 
+## Operaciones aritméticas
+
+A partir de **puertas lógicas** podemos crear **circuitos digitales** que hagan **operaciones aritméticas**. Veremos las más sencillas: sumas y restas
+
+### Sumador de 1 bit
+
+Empezamos por lo más sencillo: un **sumador de números de 1 bit**. Es un circuito que tiene 2 entradas de 1 bit. Por cada entrada puede llegar 0 ó 1. En la siguiente tabla ponemos todas las **sumas posibles**, en decimal:
+
+| Tabla de sumas |
+|----------------|
+| 0 + 0 = 0      |
+| 0 + 1 = 1      |
+| 1 + 0 = 1      |
+| 1 + 1 = 2      |
+
+La suma máxima es de 2, por lo que necesitamos 2 bits para representar la salida. Cuando se hace la suma de 1 + 1 en binario, el resultado es 10 (2 en binario). El 0 de la derecha es el resultado de la suma, y el 1 de la izquierda es el acarreo. Es lo que "nos tenemos que llevar"
+
+El sumador de 1 bit tiene **2 entradas de datos de 1 bit** (a y b),  **la salida de la suma** (S) de 1 bit, y el **acarreo** (Co). Estle último se denota por Co (Carry out) que significa acarreo de salida
+
+Este es el **circuito de pruebas**, donde las dos entradas de datos están conectadas a los pulsadores **SW1** y **SW2**. La suma y el acarreo se sacan por los leds, por **LED0** y **LED1** respectivamente. En ellos podemos ver el resultado de la suma en binario
+
+![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Sumadores/sumador-01.png)
+
+Inicialmente los leds están apagados, ya que se está haciendo la suma (0 + 0 = 0). Si apretamos sólo SW1, se encenderá LED0. Si apretamos sólo SW1. Estos casos se corresponden con las sumas 0 + 1 = 1 y 1 + 0 = 1. Finalmente, si apretamos los dos pulsadores a la vez, se encenderá LED1 y LED0 estará apagado. Se corresponde con la suma en binario ( 1 + 1 = 10)
+
+**Diseñaremos este circuito** haciendo los **pasos** clásicos:
+1. Tabla de verdad
+2. Obtención de las ecuaciones de las salidas
+3. Implemententación con puertas lógicas
+4. Bloque en Icestudio
+
+La **tabla de verdad** la obtenemos poniendo en binario la tabla de sumar:
+
+| a  |  b  |  Co  |  S  |
+|----|-----|------|-----|
+| 0  |  0  |  0   |  0  |
+| 0  |  1  |  0   |  1  |
+| 1  |  0  |  0   |  1  |
+| 1  |  1  |  1   |  0  |
+
+Las ecuaciones de Co y S las obtenemos a **simple vista**, ya que viendo la tabla de verdad podemos reconocer las operaciones **AND** para Co y **XOR** para S. Por tanto, **las ecuaciones son**:
+
+![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Sumadores/sumador-02.png)
+
+Y la **implementación** en bloques de icestudio es:
+
+![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Sumadores/sumador-03.png)
+
+
+#### Sumador de 1 bit con acarreo de entrada
+
+El sumador anterior en realidad no nos sirve de mucho. Necesitamos crear uno que podamos **** para **construir sumadores de números de más de 1 bit**. Esto lo logramos haciendo un sumador de 1 bit con **acarreo de entrada**
+
+Este sumador es igual que el anterior, pero con una entrada más: **Ci**, el acarreo de entrada que llega de la etapa anterior. La suma que se realiza es de **3 operandos** de 1 bit:  **a  +  b  + Ci**
+
+El **circuito de pruebas** es el siguiente:
+
+![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Sumadores/sumador-04.png)
+
+Por la entrada Ci se deja un 1 fijo, para probar. Las dos entradas de datos se conectan a los pulsadores, y las salidas **Co** y **S** a los leds **LED1** y **LED0** respectivamente, igual que en el ejemplo del apartado anterior
+
+Inicialmente el LED0 está encendido, ya que se está sumando (0 + 0 + 1). Al apretar sólo el pulsador SW1, LED0 se apaga y LED1 se enciende, ya que la suma es 2 (0 + 1 + 1). Lo mismo si se pulsa sólo SW2. Al apretar los dos pulsadores se encienden los dos leds, correspondiente al número 3 (1 + 1 + 1)
+
+La **tabla de verdad** de este sumador es:
+
+| Ci  | a  |  b  |  Co  |   S  |
+|-----|----|-----|------|------|
+| 0   | 0  |  0  |  0   |   0  |  
+| 0   | 0  |  1  |  0   |   1  |
+| 0   | 1  |  0  |  0   |   1  |
+| 0   | 1  |  1  |  1   |   0  |
+| 1   | 0  |  0  |  0   |   1  |
+| 1   | 0  |  1  |  1   |   0  |
+| 1   | 1  |  0  |  1   |   0  |
+| 1   | 1  |  1  |  1   |   1  |
+
+Vamos a obtener las ecuaciones de S y Co. Nos será de utilizar conocer la **ecuación de la XOR negada**.
+
+![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Sumadores/sumador-05.png)
+
+que se obtiene bien desarrollando su tabla de verdad, o bien aplicando el **Álgebra de Boole** a la expresión de la XOR negada:
+
+![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Sumadores/sumador-06.png)
+
+Para obtener la ecuación de **S** nos fijamos en su tabla de verdad.
+Como se pone cuatro veces a 1, será la suma de 4 términos. Los desarrollamos:
+
+![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Sumadores/sumador-07.png)
+
+S se obtiene mediante la **operación XOR de Ci, a y b**. Para la obtención de **Co** hacemos lo mismo: desarrollamos la tabla de verdad. Tiene también 4 valores a 1, por lo que será la suma de 4 términos:
+
+![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Sumadores/sumador-08.png)
+
+A partir de las ecuaciones de S y Co obtenemos el **circuito con puertas lógicas**:
+
+![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Sumadores/sumador-09.png)
+
+Si nos fijamos en el circuito, está formado for **dos sumadores de 1 bit sin accareo** de entrada (apartado anterior) y una **puerta OR**. En Icestudio lo implementamos con los sumadores creados anteriormente:
+
+![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Sumadores/sumador-10.png)
+
+### Sumador de 2 bits
+
+A partir del **sumador de 1 bit con acarreo de entrada**, podemos **construir sumadores** de números de **mayor número de bits**. Vamos a construir uno de **2 bits**, con dos entradas de 2 bits (Buses), y una salida de 2 bits (bus) más el acarreo
+
+El circuito de **ejemplo** es el siguiente:
+
+![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Sumadores/sumador-11.png)
+
+Por una entrada introducimos la **constante 3** y por la otra **2**, para calcular la suma **3 + 2 = 5**. Como este número no cabe en 2 bits (que es la salida), se activa el acarreo de salida, que se saca por LED2. La suma se saca por LED1 y LED0
+
+Al cargar este circuito en la placa, vemos el **número 101** en los leds, que es **5** (LEDS 2 y 0 encendidos, 1 apagado)
+
+![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Sumadores/sumador-12.jpg)
+
+La forma de crearlo es a partir de **dos suamdores de 1 bits**, con acarreos de entrada. El **acarreo de salida** del primer sumador se introduce por el **acarreo de entrada** del segundo. Por el acarreo de entrada del primer sumador ponemos un 0. Los **dos buses de entrada** se **separan** en dos cables cada uno. Los de **menor peso** se llevan al sumador inicial, en la parte inferior, y los dos de mayor peso al sumador superior. El acarreo de salida del sumador 2 es el acarreo final del sumador de 2 bits. Los bits de salida de los dos sumadores se agrupan en un **bus de 2 bits**
+
+![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Sumadores/sumador-13.png)
+
+También se puede hacer la versión de **sumador de 2 bits con un accareo de entrada**, para poder encadenarlos con otros sumadores. El **circuito de pruebas** es:
+
+![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Sumadores/sumador-14.png)
+
+Se suman las constantes **3** y **2** mas el **acarreo de entrada** que se introduce por el pulsador **SW1**. Inicialmente por los leds de salida sale el resultados **5** (3 + 2 + 0). Al apretar el pulsador se obtiene **6** (3 + 2 + 1)
+
+Está implementando de la misma forma que el anterior, pero en vez de introducir 0 por el acarreo de entrada (Ci), se saca al exterior, como una entrada adicional
+
+![](/home/obijuan/develop/FPGAwars/workshops/2017-07-08-makespace-madrid/wiki/avanzado/Sumadores/sumador-15.png)
+
 
 ### TODO
 
