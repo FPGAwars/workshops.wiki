@@ -92,6 +92,7 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
   * [Operaciones aritméticas](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#operaciones-aritm%C3%A9ticas)
     * [Sumador de 1 bit](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#sumador-de-1-bit)
       * [Sumador de 1 bit con acarreo de entrada](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#sumador-de-1-bit-con-acarreo-de-entrada)
+    * [Sumador de 2 bits](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#sumador-de-2-bits)
     
 
 # Herramientas y material
