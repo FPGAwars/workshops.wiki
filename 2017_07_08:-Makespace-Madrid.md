@@ -1615,6 +1615,8 @@ La forma de crearlo es a partir de **dos suamdores de 1 bits**, con acarreos de 
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Sumadores/sumador-13.png)
 
+#### Sumador de 2 bits con acarreo de entrada
+
 También se puede hacer la versión de **sumador de 2 bits con un accareo de entrada**, para poder encadenarlos con otros sumadores. El **circuito de pruebas** es:
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Sumadores/sumador-14.png)
