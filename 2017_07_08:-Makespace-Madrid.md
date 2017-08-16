@@ -90,6 +90,8 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
     * [Registro de 4 bits](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#registro-de-4-bits)
     * [Registro de N bits](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#registro-de-n-bits)
   * [Operaciones aritméticas](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#operaciones-aritm%C3%A9ticas)
+    * [Sumador de 1 bit](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#sumador-de-1-bit)
+    
 
 # Herramientas y material
       
