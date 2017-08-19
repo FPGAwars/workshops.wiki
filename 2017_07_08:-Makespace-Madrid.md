@@ -1628,6 +1628,36 @@ Está implementando de la misma forma que el anterior, pero en vez de introducir
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Sumadores/sumador-15.png)
 
+### Sumador de 4 bits
+
+El **sumador de 4 bits** es igual al de 2 bits. Se pone como ejemplo de generalización. Cualquier sumador de N bits tendrá esta pinta. Tiene **dos entradas** de datos de **4 bits**, y una de **acarreo de entrada** (Ci). El resultado de la suma se saca por una **salida de 4 bits** (S) junto al **acarreo de salida** (Co)
+
+Un circuito de ejemplo es este:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Sumadores/sumador-16.png)
+
+Se realiza la suma de **15 + 15 = 30**, cuando el acarreo de entrada es 0 (Pulsador SW1 no apretado). 30 en binario es **11110**, por lo que se encenderán los LEDS 1,2,3 Y 4, y el 0 estará apagado:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Sumadores/sumador-17.jpg)
+
+
+ Si se aprieta el pulsador SW1, se obtiene **15 + 15 + 1 = 31**, que en binario es 11111. Todos los LEDs del 0 al 4 estarán **encendidos**
+
+ ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Sumadores/sumador-18.jpg)
+
+El **sumador de 4 bits** se construye a partir de la **unión** en cadena de dos **sumadores de 2 bits**:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Sumadores/sumador-19.png)
+
+El sumador inferior realiza la suma de los bits menos significativos de los datos de entrada, junto al acarreo de entrada. Su acarreo de salida está conectado al sumador superior, que suma los 2 bits más significativos
+
+Los datos entran por dos **buses de 4 bits**, que se dividen en dos **sub-buses de 2 bits** a través de los bloques **split**. Los dos buses de **2 bits de salida** se unen a través del bloque **join** para formar el **bus final de 4 bits de salida**, con el resultado de la suma. El **acarreo de salida** del sumador superior es el que contiene el acarreo total de la suma y se saca directamente hacia fuera del **sumador**
+
+Esta es la versión del **sumador de 4 bits sin acarreo de entrada**. Está hecho a partir de la versión anterior poniendo 0 en Cin.
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Sumadores/sumador-20.png)
+
+Se realiza la suma **14 + 15 = 27** (11011 en binario), y se saca por los leds
 
 ### TODO
 
