@@ -99,6 +99,7 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
       * [Sumador de 8 bits y el puerto serie](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#sumador-de-8-bits-y-el-puerto-serie)
       * [Circuito generador de la secuencia de Fibonacci](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#circuito-generador-de-la-secuencia-de-fibonacci)
     * [Operación de incremento](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#operaci%C3%B3n-de-incremento)
+      * [Incremento para números de 2 bits](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#incremento-para-n%C3%BAmeros-de-2-bits)
 
 # Herramientas y material
       
