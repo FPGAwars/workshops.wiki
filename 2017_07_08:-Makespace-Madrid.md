@@ -1659,6 +1659,54 @@ Esta es la versión del **sumador de 4 bits sin acarreo de entrada**. Está hech
 
 Se realiza la suma **14 + 15 = 27** (11011 en binario), y se saca por los leds
 
+### Sumador de 8 bits
+
+Los **números de 8 bits** son un estándar en el mundo de los microprocesadores. Este circuito de prueba con un sumador de 8 bits realiza la suma **113 + 131 = 244** (11110100 en binario) y se muestra el resultado por los leds. Se le suma el acarreo de entrada que se introduce por el **pulsador SW1**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Sumadores/sumador-21.png)
+
+Al **cargarlo**  en la Icezum Alhambra, se podrá ver el número 244 en binario (**11110100**) en los leds:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Sumadores/sumador-23.jpg)
+
+El sumador está construido a partir de **2 sumadores de 4 bits**:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Sumadores/sumador-22.png)
+
+#### Sumador de 8 bits y el puerto serie
+
+Para probar el sumador se puede utilizar el **puerto serie** para enviar los **datos de 8 bits** y visualizar en el terminal los resultados de la suma
+
+Este es un circuito de prueba que **suma 1** al dato recibido desde el ordendor y envía de vuelta el resultado, de forma que lo podemos ver en el **terminal de comunicaciones**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Sumadores/sumador-24.png)
+
+El dato se recibe en serie por el **pin RX**, y la **unidad de recepción serie** lo convierte a paralelo y lo saca por el **bus de 8 bits**. Este dato lleva al sumador para sumarle la **constante 1**, además de visualizarse por los **8 leds**. El resultado se lleva al transmisor serie que lo envía de vuelta al PC
+
+Desde el **ScriptCommunicator** enviamos datos de prueba, por ejemplo los números 1, 2 y 3. En la pestana Dec vemos en decimal tanto los datos enviados (1,2,3) como los recibidos: **2**, **3** y **4**. Comprobamos que **ha sumado 1** a cada uno de ellos
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Sumadores/sumador-25.png)
+
+#### Circuito generador de la secuencia de Fibonacci
+
+Como **ejemplo de aplicación** del sumador, vamos a hacer un circuito que calcule los números de [la sucesión de Fibonacci](https://es.wikipedia.org/wiki/Sucesi%C3%B3n_de_Fibonacci). Los primeros números de esta serie son: **0**, **1**, **1**, **3**, **5**, **8**, **13**, **21**, **34**, **55**, **89**, **144**, **233** ... El siguiente sería 377 pero ya no se puede representar en 8 bits
+
+El **circuito** que los calcula es este:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Sumadores/sumador-26.png)
+
+Hay **dos registros de 8 bits**. El de la izquierda está inicializado a 1, y el de la derecha a 0. La salida del primero está conectada a la entrada del segundo, de forma que todo lo que se almacena en él, en el pulso siguiente estará almacenado en el de la derecha
+
+El registro de la **derecha** contiene el **número de fibonacci actual**, y el otro registro el **siguiente**. Es decir, almacenan los dos últimos números de fibonacci, que inicialmente son 1 y 0. A partir de ellos se van calculando los siguientes, que no son más que la suma de estos dos. Ambos registros se llevan al sumador y su salida se conecta a la entrada del registro izquierdo. De esta manera, cada vez que llega un pulso por load, en este registro se almacena **la suma de los dos anteriores**, que es el siguiente término de fibonacci
+
+El **número actual** se muestra en binario por los **leds** de la **icezum Alhambra**, como se muestra en esta animación:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Sumadores/sumador-27.gif)
+
+y también se envía por el **puerto serie** para ver el resultado en el **terminal de comunicaciones**, en decimal, y comprobar que **la sucesión es correcta**:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Sumadores/sumador-29.gif)
+
 ### TODO
 
 
