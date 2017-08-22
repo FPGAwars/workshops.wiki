@@ -1711,6 +1711,34 @@ y también se envía por el **puerto serie** para ver el resultado en el **termi
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Sumadores/sumador-29.gif)
 
+### Operación de incremento
+
+La operación de **incrementar en una unidad** se utiliza mucho, por ello es interesante tenerla en su propio circuito. La usaremos para obtener el **complemento a 2** de un número (pasarlo a negativo) y para implementar los **contadores ascendentes**
+
+Se implementa muy fácilmente a partir de un **sumador** y la **constante de bus 1**
+
+#### Incremento para números de 2 bits
+
+Empezamos creando el **incrementador** para números de **2 bits**. Este es el **circuito de prueba**, que realiza la operación **1 + 1 = 2** :-)
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Inc/Inc-01.png)
+
+Su **implementación** se realiza mediante un **sumador de 2 bits** y la **constante 1 de 2 bits**, en los que se ignoran tanto el acarreo de entrada como el de salida
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Inc/Inc-02.png)
+
+#### Incremento para números de N bits
+
+En general, hacer un incrementador para **números de N bits** sólo tenemos que tener creado el **sumador de N bits** al que le introducimos la **constante 1 de N bits** por una de sus entradas
+
+Particularizando para **N=4**, un circuito de **ejemplo** sería así:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Inc/Inc-03.png)
+
+En el que se está haciendo la suma **7 + 1 = 8**. La **implementación** de este incrementador de 4 bits es:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Inc/Inc-04.png)
+
 ### TODO
 
 
