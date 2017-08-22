@@ -1725,6 +1725,10 @@ Empezamos creando el **incrementador** para números de **2 bits**. Este es el *
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Inc/Inc-01.png)
 
+Y en este **gif animado** se puede ver cómo se ha creado:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Inc/Inc--05.gif)
+
 Su **implementación** se realiza mediante un **sumador de 2 bits** y la **constante 1 de 2 bits**, en los que se ignoran tanto el acarreo de entrada como el de salida
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Inc/Inc-02.png)
