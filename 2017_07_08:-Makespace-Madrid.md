@@ -1809,6 +1809,47 @@ y lo **comprobamos** con el Scriptcommunicator
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Restadores/resta-08.png)
 
+### Paso a negativo: Complemento a 2
+
+Para representar un número en **complemento a dos** hay que **invertir sus bits** y **sumarle uno**. Crearemos un bloque para realizar esta operción, a partir de los bloques anteriores
+
+#### Complemento a 2 de números de 4 bits
+
+Es es un circuito de ejemplo para calcular el complemento a 2 del número 1, y obtener -1, que se saca por los leds
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Com2/com-01.png)
+
+Al cargarlo en la Icezum Alhambra los **4 leds** se **encenderán**. El bloque que calcula el complemento a 2 (COM) está formado por dos elementos: una **puerta not** de bus y un **incrementador** para sumar 1:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Com2/com-02.png)
+
+La **puerta NOT** de bus está formada por **4 inversores**, cada uno aplicado a uno de los **cables** del bus de 4 bits:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Com2/com-03.png)
+
+Para **restar** un número podemos usar directamente la constante en complemento a 2, como hemos hecho en los apartados anteriores, o utilizar **el bloque de complemento a dos**, como se hace en este ejemplo que calcula **4 - 1**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Com2/com-04.png)
+
+Por la salida se obtiene **3**, y se encienden los **LEDS 1** y **0**
+
+#### Complemento a 2 de números de 8 bits
+
+El bloque para complementar a 2 se puede hacer para números de cualquier tamaño de bits, por ejemplo 8. En este **circuito de prueba** se realiza la operación 64 - 1 que se saca por los **leds** (Se encienden todos salvo el 6 y 7) y además se envía por el **puerto serie** para ver el resultado, al apretar el **pulsador SW1**:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Com2/com-05.png)
+
+En el **ScriptCommunicator** veremos el resultado: **63**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Com2/com-06.png)
+
+El bloque de **complemento a 2 de 8 bits** se hace exactamente igual que el de 4, pero usando componentes de **buses de 8 bits**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Com2/com-07.png)
+
+y la **puerta NOT** de **bus de 8** se hace a partir de **2** puertas nots de **bus de 4 bits**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Com2/com-08.png)
 
 
 
