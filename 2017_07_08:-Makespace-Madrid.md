@@ -1763,7 +1763,7 @@ El convenio usado para la representación de los números negativos se llama **c
 
 Observamos que **todos los números negativos tiene su bit de mayor peso a 1** (es la forma de saber si un número es negativo o no). **Todos los positivos este bit a 0**. Se denomina **bit de signo**
 
-Para obtener un **número negativo** (en complemento a dos=, hay que hacer la siguinte operación: **negar todos sus bits y sumarle 1**. Así, para obtener -1 en binario, partimos del 1 en binario (de 4 bits): 0001, negamos todos su bits: 1110, y sumamos uno: 1110 + 1 = 1111.
+Para obtener un **número negativo** (en complemento a dos), hay que hacer la siguinte operación: **negar todos sus bits y sumarle 1**. Así, para obtener -1 en binario, partimos del 1 en binario (de 4 bits): 0001, negamos todos su bits: 1110, y sumamos uno: 1110 + 1 = 1111.
 
 **El complemento a 2 nos permite hacer restas usando la misma circuitería que para las sumas**. Simplemente hay que representar los números negativos en **complemento a dos**. Así, para calcular 4 - 1 hacemos: 0100 + 1111 = 0011 (el acarreo de salida final lo ignoramos)
 
