@@ -1759,7 +1759,7 @@ Al cargarlo en la placa veremos los **LEDs 1** y **0 encendedidos**, ya que el r
 
 El convenio usado para la representación de los números negativos se llama **complemento a 2**. Para el caso de **números de 4 bits**, la **tabla** de números positivos y negativos es:
 
-![](![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Restadores/resta-02.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Restadores/resta-02.png)
 
 Observamos que **todos los números negativos tiene su bit de mayor peso a 1** (es la forma de saber si un número es negativo o no). **Todos los positivos este bit a 0**. Se denomina **bit de signo**
 
