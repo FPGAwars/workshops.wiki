@@ -1745,6 +1745,71 @@ En el que se está haciendo la suma **7 + 1 = 8**. La **implementación** de est
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Inc/Inc-04.png)
 
+### Restador de 4 bits
+
+Los circuitos para restar **son los mismos que para sumar**. Así, la operación con números de 4 bits **4 - 1** es en realidad **4 + (-1)**. La magia no está en el circuito que hace la operación, sino en **cómo se representan los números negativos** para que se pueda utilizar la misma operación de suma
+
+Este es un circuito de ejemplo que usa un **sumador de 4bits**, el mismo que hemos usado hasta ahora, para **realizar** la operación **4 + (-1) = 3**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Restadores/resta-01.png)
+
+Al cargarlo en la placa veremos los **LEDs 1** y **0 encendedidos**, ya que el resultado es **0011**
+
+El convenio usado para la representación de los números negativos se llama **complemento a 2**. Para el caso de **números de 4 bits**, la **tabla** de números positivos y negativos es:
+
+![](![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Restadores/resta-02.png)
+
+Observamos que **todos los números negativos tiene su bit de mayor peso a 1** (es la forma de saber si un número es negativo o no). **Todos los positivos este bit a 0**. Se denomina **bit de signo**
+
+Para obtener un **número negativo** (en complemento a dos=, hay que hacer la siguinte operación: **negar todos sus bits y sumarle 1**. Así, para obtener -1 en binario, partimos del 1 en binario (de 4 bits): 0001, negamos todos su bits: 1110, y sumamos uno: 1110 + 1 = 1111.
+
+**El complemento a 2 nos permite hacer restas usando la misma circuitería que para las sumas**. Simplemente hay que representar los números negativos en **complemento a dos**. Así, para calcular 4 - 1 hacemos: 0100 + 1111 = 0011 (el acarreo de salida final lo ignoramos)
+
+Es muy importante darnos cuenta de que **la interpretación la ponemos nosotros**. Si nos preguntan, ¿qué números estamos sumando aquí:  **0100 + 1111**? La respuesta es **"depende"**. Si lo interpretamos como números **enteros sin signo**, se refiere a la suma **4 + 15**.  Si la interpretamos como **números con signo**, se refiere a la operación **4 - 1**. En ambos casos, el **circuito hardware** para hacer la operación **es el mismo** :-)
+
+Cuando trabajamos con **número de 4 bits**, los **rangos** son:
+
+| Interpretación      |  Rango   |
+|---------------------|----------|
+|  Enteros positivos  |  [ 0, 15 ]  |
+| Enteros con signo   |  [ -8, 7 ] |
+
+### Restador de 8 bits
+
+Como otro ejemplo más se muestra aquí un **restador de 8 bits**, que igual que ocurria con el de 4 bits, se implementa con un **sumador de 8 bits**, pero introduciendo el dato a restar en **complemento a 2**. Se realiza la operación **64 - 1 = 63**, que en binario es (**00111111**). Se endencerán todos los leds salvo el **LED7** y el **LED6**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Restadores/resta-03.png)
+
+Cuando trabajamos con **números de 8 bits**, los rangos son:
+
+| Interpretación      |  Rango   |
+|---------------------|----------|
+|  Enteros positivos  |  [ 0, 255 ]  |
+| Enteros con signo   |  [ -128, 127 ] |
+
+Lo bueno de trabajar con **números de 8 bits** es que los podemos enviar por el **puerto serie** para comprobar los resultados de las operaciones con números negativos. En el **ScriptCommunicator** tenemos que configurar la pestaña DEC para que muestre los números enteros con signo. Esto se hace marcando **int8** en el desplegable de la pestaña **Console Option** en la ventana de **Settings**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Restadores/resta-04.png)
+
+Ahora probamos este **circuito de pruebas** que realiza la suma de dos números negativos: **-2 + (-1) = -3**. El resultado se envía al PC cuando se aprieta el pulsador SW1
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Restadores/resta-05.png)
+
+Desde la pesaña **DEC** del **ScriptCommunicator**  podemos ver que el resultado es **correcto**: -3
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Restadores/resta-06.png)
+
+En este otro circuito hacemos la prueba con un número positivo al que le restamos otro mayor, y el resultado debe salir negativo: **50 - 100 = -50**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Restadores/resta-07.png)
+
+y lo **comprobamos** con el Scriptcommunicator
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Restadores/resta-08.png)
+
+
+
+
 ### TODO
 
 
