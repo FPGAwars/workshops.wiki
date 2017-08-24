@@ -1853,7 +1853,17 @@ y la **puerta NOT** de **bus de 8** se hace a partir de **2** puertas nots de **
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Com2/com-08.png)
 
+### Operación de decremento
 
+Al igual que hicimos con la operación de incrementar, crearemos un **bloque para decrementar** números de **8 bits** en una unidad. Este es el **circuito de ejemplo** que calcula **64 - 1 = 63**, y muestra el resultado por los leds (todos encendidos salvo el 6 y 7)
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Dec/dec-01.png)
+
+El **decrementador** está formado por un **sumador de 8 bits** y la **constante -1**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Dec/dec-02.png)
+
+Para hacer **decrementadores** de **números de N bits**, sólo hay que **sustituir** en el diseño el **bloque suma** y la **constante** de 8 bits por otros de **N bits**
 
 ### TODO
 
