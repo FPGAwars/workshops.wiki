@@ -103,7 +103,8 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
       * [Incremento para números de N bits](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#incremento-para-n%C3%BAmeros-de-n-bits)
     * [Restador de 4 bits](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#restador-de-4-bits)
   * [Paso a negativo: complemento a 2](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#paso-a-negativo-complemento-a-2)
-
+    * [Complemento a 2 de números de 4 bits](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#complemento-a-2-de-n%C3%BAmeros-de-4-bits)
+    * [Complemento a 2 de números de 8 bits]()
 
 # Herramientas y material
       
