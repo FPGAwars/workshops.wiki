@@ -1866,6 +1866,270 @@ El **decrementador** está formado por un **sumador de 8 bits** y la **constante
 
 Para hacer **decrementadores** de **números de N bits**, sólo hay que **sustituir** en el diseño el **bloque suma** y la **constante** de 8 bits por otros de **N bits**
 
+### Comparadores de 1 bit
+
+Empezamos por lo más sencillo: **comparadores de números de 1 bit**
+
+#### Igualdad
+
+ En el siguiente **circuito de ejemplo** vemos el comparador de **igualdad en acción**. Como entrada se introducen los dos pulsadores de la icezum alhambra: **SW1** y **SW2**. El resultado de la comparación se muestra por el **LED0**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Comparadores/comparador-01.png)
+
+Inicialmente **el led está encendido** porque los dos pulsadores están a **0**. Si apretamos uno de ellos, dejarán de ser iguales, y el led se **apagará**. Si apretamos los dos a la vez, ambos estará a **1** y el led se **encenderá**
+
+Para el **diseño del circuito** partimos de la **tabla de verdad**
+
+| a  |  b  |  =  |
+|----|-----|-----|
+| 0  |  0  |  1  |
+| 0  |  1  |  0  |
+| 1  |  0  |  0  |
+| 1  |  1  |  1  |
+
+Podemos desarrollar las **ecuaciones booleanas** directamente a partir de esta tabla, sin embargo nuestros ojos ya están entrenados y nos damos cuenta de que se corresponde con la **tabla de verdad** de **la puerta XOR negada**, así que la ecuación es:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Comparadores/comparador-03.png)
+
+y la **implementación del comparador de igualdad** es
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Comparadores/comparador-04.png)
+
+#### Mayor que
+
+Circuito de **prueba** en acción:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Comparadores/comparador-05.png)
+
+Las **entradas** del bloque mayor que están **etiquetadas** con **"a"** y **"b"**, a diferencia del bloque de igualdad. Esto es debido a que la operación mayor que **NO es conmutativa** y el **orden** por el que se introduzcan los operandos de entrada es **MUY IMPORTANTE**
+
+Inicialmente el **LED0** está **apagado**, ya que los dos pulsadores valen 0. Al **apretar SW1**, tenemos que **SW1=1**, **SW2=0**, por lo que **SW1 > SW2** y se **enciende el led**. En el resto de caso permanecerá apagado
+
+La **tabla de verdad** es la siguiente:
+
+| a  |  b  |  >  |
+|----|-----|-----|
+| 0  |  0  |  0  |
+| 0  |  1  |  0  |
+| 1  |  0  |  1  |
+| 1  |  1  |  0  |
+
+Sólo hay **un caso** en el que la **salida es 1**, cuando **a** está a 1 y **b** está a 0. En el resto de casos no se cumple la relación >
+
+Obtenemos la **ecuación booleana**:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Comparadores/comparador-06.png)
+
+Por tanto, la **implementación** del bloque de **mayor que** se puede hacer con una **puerta NOT** y una **AND**:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Comparadores/comparador-07.png)
+
+#### Mayor o igual que
+
+Circuito de **prueba**:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Comparadores/comparador-08.png)
+
+Es una operación **NO CONMUTATIVA**, por eso las entradas al circuito están **etiquetadas** con **"a"** y **"b"**
+
+**Inicialmente** el **LED0 está encendido**, ya que **SW1=SW2**. Si se aprieta el pulsador SW1, permanecerá encendido, dado que **SW1 = 1**, **SW2 = 0** y se cumple que **SW1 > SW2**. También si se **aprietan ambos** a la vez, **SW1 = 1**, **SW2 = 1** (SW1 = SW2). En el caso de que sólo se apriete SW2, el led se apaga, ya que **SW1 = 0**, **SW2 = 1** y no se cumple que **SW1 >= SW2**
+
+la **tabla de verdad** es:
+
+| a  |  b  |  >= |
+|----|-----|-----|
+| 0  |  0  |  1  |
+| 0  |  1  |  0  |
+| 1  |  0  |  1  |
+| 1  |  1  |  1  |
+
+Sin embargo, el circuito lo **crearemos a partir de los bloques = y >**, dado que la condición >= se cumple cuando se cumpla > o =
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Comparadores/comparador-09.png)
+
+#### Distintos
+
+Circuito de **pruebas**:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Comparadores/comparador-10.png)
+
+El LED0 se encenderá cuando los pulsadores están en **diferentes estados** (uno pulsado y el otro no). Inicialmente el LED0 está apagado porque **SW1=SW2=0**. Si apretamos cualquiera de los dos, se cumplirá que son diferentes y el led se encenderá. Si se aprietan ambos a la vez se apagará
+
+Es una **operación CONMUTATIVA**. Da igual el orden de las entradas
+
+La **tabla de verdad** es:
+
+| a  |  b  |  Distintos |
+|----|-----|-----|
+| 0  |  0  |  0  |
+| 0  |  1  |  1  |
+| 1  |  0  |  1  |
+| 1  |  1  |  0  |
+
+Esta operacion se corresponde con una **puerta XOR**. Sin embargo, la implementaremos a partir de la **negación de la operación de igualdad**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Comparadores/comparador-11.png)
+
+#### Menor que
+
+Circuito de **pruebas**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Comparadores/comparador-12.png)
+
+El **LED0** se **encenderá** sólo cuando **SW2 esté apretado**, ya es el único caso en que **SW1=0, SW2=1** y por tanto **SW1 < SW2**
+
+Es una operación **NO CONMUTATIVA**
+
+La **tabla de verdad** es:
+
+| a  |  b  |  < |
+|----|-----|-----|
+| 0  |  0  |  0  |
+| 0  |  1  |  1  |
+| 1  |  0  |  0  |
+| 1  |  1  |  0  |
+
+La **implementaremos** a partir del **bloque mayor que**, dado que **a < b** es equivalente a **b > a**. Es decir, que la operación menor que la implementamos a partir de la operación mayor que pero **cambiando el orden de las entradas**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Comparadores/comparador-13.png)
+
+#### Menor o igual que
+
+Cicuito de **pruebas**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Comparadores/comparador-14.png)
+
+Es una operación **NO CONMUTATIVA**
+
+El **LED0** sólo se apagará cuando se apriete **SW1**, ya que es el único caso en el que **SW1 es estrictamente mayor que SW2** y por tanto **no** se cumple la condición de SW1<=SW2
+
+| a  |  b  |  <= |
+|----|-----|-----|
+| 0  |  0  |  1  |
+| 0  |  1  |  1  |
+| 1  |  0  |  0  |
+| 1  |  1  |  1  |
+
+Este bloque se **implementa** a partir del bloque **mayor o igual que**, ya que **a<=b** es equivalente a **b>=a**. Sólo hay que cambiar el **orden de las entradas**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Comparadores/comparador-15.png)
+
+### Comparadores de 2 bits
+
+Los bloques de **igualdad** y **mayor que** para números de **2 bits** los obtendremos a partir de los mismos bloques que ya tenemos para números de **1 bit**.  Y el resto de bloques: mayor o igual que, distintos, menor que, menor o igual que para **números de 2 bits** los crearemos igual que en el apartado anterior, a partir de los **bloques de igualdad** y **mayor que** de **2 bits**
+
+Vamos a usar la **tabla de verdad** como **guía**, y para comprobar en los siguientes apartados que nuestra intuición es correcta
+
+| a1 | a0 | b1 | b0 | = | > |
+|----|----|----|----|---|---|
+| 0  |  0 |  0 | 0  | **1** | 0 |
+| 0  |  0 |  0 | 1  | 0 | 0 |
+| 0  |  0 |  1 | 0  | 0 | 0 |
+| 0  |  0 |  1 | 1  | 0 | 0 |
+| 0  |  1 |  0 | 0  | 0 | **1** |
+| 0  |  1 |  0 | 1  | **1** | 0 |
+| 0  |  1 |  1 | 0  | 0 | 0 |
+| 0  |  1 |  1 | 1  | 0 | 0 |
+| 1  |  0 |  0 | 0  | 0 | **1** |
+| 1  |  0 |  0 | 1  | 0 | **1** |
+| 1  |  0 |  1 | 0  | **1** | 0 |
+| 1  |  0 |  1 | 1  | 0 | 0 |
+| 1  |  1 |  0 | 0  | 0 | **1** |
+| 1  |  1 |  0 | 1  | 0 | **1** |
+| 1  |  1 |  1 | 0  | 0 | **1** |
+| 1  |  1 |  1 | 1  | **1** | 0 |
+
+#### Igualdad de números de 2 bits
+
+Comenzamos con un **circuito de pruebas** del comparador de **números de 2 bits**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Comparadores/comparador-16.png)
+
+Se usa un **multiplexor de 2 bits** para seleccionar entre los números **1** y **2** para realizar las comparaciones **2 = 1**, y **2 = 2**. Inicialmente el **LED0** estará **apagado** porque al no estar apretado SW1, el número seleccionado es 1, y la comparación que se hace es **2 = 1**, que no se cumple. Al **apretar SW1**, se selecciona el **2** y se hace la comparación **2 = 2** que sí se cumple, **encendiéndose** el LED
+
+Para **implementar** el circuito utilizaremos la **definición de igualdad** entre números de 2 bits: "**Los números de 2 bits a (a1,a0) y b (b1, b0) son iguales si sus bits más significativos son iguales (a1=b1) y sus bits de menor peso también (a0=b0)**". Esto es justo lo que está representado en la tabla de verdad. Sin embargo, en vez de deducir las ecuaciones booleanas de la tabla, aplicamos la definición y obtenemos su implementación
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Comparadores/comparador-17.png)
+
+Usamos **dos comparadores de igualdad de 1 bit**. El de arriba realiza la comparación entre los **bits de mayor peso** de los números (**a1 y b1**) y el inferior de los de **menor peso** (**a0 y a1**). El resultado de estas comparaciones se lleva a una **puerta AND**, ya que sólo se cumple la igualdad si ambas condiciones son correctas
+
+Aunque no es necesario, vamos a hacer una **comprobación analítica**, a partir de las **ecuaciones booleanas**. Al implementar este circuito en lógica tradicional, es necesario emplear las ecuaciones boobleanas para asegurarse de que se obtiene la expresión **más reducida posible**, y usar así el **menor número posible de puertas**. Sin embargo, al trabajar con **FPGAs**, el **sintetizador ya realiza esta labor por nosotros**: simplifica la lógica para que ocupe los mínimos recursos. Por ello, lo importante es centrarse en crear **circuitos correctos**, pero no hay que prestar demasiada atención a la **optimización**. No obstante, obtendremos las ecuaciones a de la tabla de verdad
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Comparadores/comparador-18.png)
+
+Al final obtenemos lo mismo que nos decía el sentido común: la función de igualdad es la **AND** entre las **funciones de igualdad** de **a1 y b1**, y **a0 y b0**
+
+#### Mayor que, para números de 2 bits
+
+Este es un **circuito de pruebas**, similar al del apartado anterior
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Comparadores/comparador-19.png)
+
+Se hace la comparación **2 > 1**, por lo que el **LED0** se **enciende**. Al apretar **SW1**, se hace **2 > 3**, que no se cumple, por lo que el **led** se **apaga**
+
+La **implementación** del circuito la haremos también usando la **intuición**. Para saber si un **número de 2 bits** es **mayor que** otro, primero nos fijamos en su **bit más significativo**. Comparamos ambos bits (comparación de 1 bit). Si son diferentes sabremos si se cumple que uno es mayor que otro. Pero si estos bits son iguales, entonces hay que **mirar el bit de menor peso**. Si son diferentes, sabemos que uno es mayor que otro, y si no, sabemos que no se cumple esta condición
+
+Por ello, escrito verbalmente, el **circuito mayor** que entre los números a (a1,a0) y b (b1,b0) queda **definido** por: **"a será mayor que b si bien a1 es mayor que b1 o bien, siendo a1=b1, que a0 sea mayor que b0"**. Esto lo podemos resumir en esta **ecuación**:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Comparadores/comparador-21.png)
+
+que se **implementa** con los **comparadores de 1 bit** de esta manera
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Comparadores/comparador-20.png)
+
+Usando los **bloques split**, obtenemos los dos cables de cada bus (a1,a0,b1 y b0). El bloque superior hace la **comparación entre los bits más significativos** (a1 y b1). Esta es una de las condiciones. Como sale al exterior por una **puerta OR**, si esta condición se cumple, se cumple que a > b.  Por el otro lado de la OR se comprueba la otra condición: que **a1=b1** y **a0 mayor que b0**, usándose una **puerta AND** entre el bloque de igualdad y mayor que de 1 bit.
+
+También se puede obtener la **ecuación** directamente a través de la **tabla de verdad**, tal y como hacemos en el siguiente desarrollo:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Comparadores/comparador-22.png)
+
+que es **la misma ecuación** que habíamos obtenido por "intuición"
+
+### Comparadores de N bits
+
+En general, para **números de N bits** podemos crear los **comparadores** basándonos en comparadores de **numeros de menor número de bits**
+
+Como ejemplo, crearemos los **comparadores para N=4 bits**
+
+#### Comparador de igualdad para N bits
+
+Dados los números **a** y **b** de **N bits**, sabemos que serán iguales si **todos los bits con mismo peso son iguales**, es decir, si **ai = bi** con i entre 0 y N-1
+
+Como **ejemplo** construiremos uno de **4 bits**, cuyo circuito de pruebas es este
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Comparadores/comparador-23.png)
+
+Inicialmente se realiza la comparación **7 = 7**, por lo que el **LED0 se enciende**. Al apretar el pulsador se hace **8 = 7**, y el **led se apaga**
+
+La **implementación** está hecha a partir de dos **comparadores de igualdad de 2 bits**, puestos en **paralelo**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Comparadores/comparador-24.png)
+
+#### Comparador de mayor que para N bits
+
+Dados los números **a** y **b** de **N bits**, sabemos que a será mayor que b si se cumple **alguna de estas condiciones**:
+
+* que el bit de mayor peso de **a** sea mayor que el de mayor peso de **b**
+* o que los bits de mayor peso de **a** y **b** sean iguales, pero en el siguiente en peso, el de **a** sea mayor que el de **b**
+* o que los dos bits de mayor peso sean iguales en **a** y **b**, pero en el tercero el de **a** sea mayor que el de **b**
+* o que los tres bits de mayor peso sean iguales, pero en el cuarto sea mayor el de 4...  
+...
+* o que los **N-1 bits** de mayor peso de **a** y **b** sean iguales, pero el de menor peso de **a** sea mayor que el de **b**
+
+Podemos escribir esto en forma de **ecuación** para que yo haya ambigüedades
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Comparadores/comparador-25.png)
+
+Haremos un ejemplo para **N=4**. Este es el **circuito de prueba**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Comparadores/comparador-26.png)
+
+Inicialmente se realiza la comparación **7 > 6**, y el **LED0 se enciende**. Al apretar **SW1**, se hace **7 > 8**, y el led se **apaga**
+
+El **comparador de 4 bits** está formado a partir de **3 comparadores de 2 bits**. Uno de **igualdad** y otro **mayor que**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Comparadores/comparador-27.png)
+
 ### TODO
 
 
