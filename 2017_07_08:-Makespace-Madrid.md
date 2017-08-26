@@ -118,6 +118,7 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
       * [Igualdad de números de 2 bits](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#igualdad-de-n%C3%BAmeros-de-2-bits)
       * [Mayor que, para números de 2 bits](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#mayor-que-para-n%C3%BAmeros-de-2-bits)
     * [Comparadores de N bits](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#comparadores-de-n-bits)
+      * [Comparador de igualdad para N bits](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#comparador-de-igualdad-para-n-bits) 
 
 # Herramientas y material
       
