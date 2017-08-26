@@ -111,6 +111,7 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
       * [Igualdad](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#igualdad)
       * [Mayor que](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#mayor-que)
       * [Mayor o igual que](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#mayor-o-igual-que)
+      * [Distintos](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#distintos)
 
 # Herramientas y material
       
