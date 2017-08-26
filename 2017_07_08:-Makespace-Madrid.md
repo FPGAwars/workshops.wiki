@@ -108,6 +108,7 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
   * [Operación de decremento](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#operaci%C3%B3n-de-decremento)
   * [Comparadores](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#comparadores)
     * [Comparadores de 1 bit](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#comparadores-de-1-bit)
+      * [Igualdad](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#igualdad)
 
 # Herramientas y material
       
