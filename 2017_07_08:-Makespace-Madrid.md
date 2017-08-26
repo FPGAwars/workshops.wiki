@@ -1866,6 +1866,16 @@ El **decrementador** está formado por un **sumador de 8 bits** y la **constante
 
 Para hacer **decrementadores** de **números de N bits**, sólo hay que **sustituir** en el diseño el **bloque suma** y la **constante** de 8 bits por otros de **N bits**
 
+## Comparadores
+
+Los **comparadores** son circuitos que nos indican la relación entre dos números. Nos permiten saber si son igules, o si uno es mayor que otro. A partir de los operandos de **igualdad** (=) y **mayor que** (<) se pueden construir los demas: **mayor o igual** (>=), **distinto** (!=), **menor que** (<) y **menor o igual que** (<=)
+
+La **operación de igualdad** es **conmutativa**, por lo que el resultado es el mismo si introducimos los números por diferentes entradas. Sin embargo la operación **mayor que** (>) **NO es conmutativa**. Hay que introducir los números por las entradas en el orden correcto
+
+Los **bloques de comparación** que crearemos son estos:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Comparadores/comparador-01.png)
+
 ### Comparadores de 1 bit
 
 Empezamos por lo más sencillo: **comparadores de números de 1 bit**
@@ -1874,7 +1884,7 @@ Empezamos por lo más sencillo: **comparadores de números de 1 bit**
 
  En el siguiente **circuito de ejemplo** vemos el comparador de **igualdad en acción**. Como entrada se introducen los dos pulsadores de la icezum alhambra: **SW1** y **SW2**. El resultado de la comparación se muestra por el **LED0**
 
-![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Comparadores/comparador-01.png)
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Comparadores/comparador-02.png)
 
 Inicialmente **el led está encendido** porque los dos pulsadores están a **0**. Si apretamos uno de ellos, dejarán de ser iguales, y el led se **apagará**. Si apretamos los dos a la vez, ambos estará a **1** y el led se **encenderá**
 
