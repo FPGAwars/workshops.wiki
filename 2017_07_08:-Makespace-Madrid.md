@@ -107,6 +107,7 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
     * [Complemento a 2 de números de 8 bits](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#complemento-a-2-de-n%C3%BAmeros-de-8-bits)
   * [Operación de decremento](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#operaci%C3%B3n-de-decremento)
   * [Comparadores](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#comparadores)
+    * [Comparadores de 1 bit](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#comparadores-de-1-bit)
 
 # Herramientas y material
       
