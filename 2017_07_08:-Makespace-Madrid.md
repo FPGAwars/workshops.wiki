@@ -2265,6 +2265,8 @@ Este es un **circuito de pruebas**, de un contador **módulo 10**, con **entrada
 
 Se usa un **corazón de 1Hz**, por lo que la cuenta se actualiza cada segundo. Cuenta de 0 a 9. En el décimo segundo vuelve a **0**
 
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Contadores/contador-18.gif)
+
 El **contador módulo M de 4 bits** está **implementado** a partir de un **contador de 4**, con **reset síncrono** cuya salida se **compara** con el número **M**. Si son iguales, se activa la señal de reset del contador para que vuelva a 0.
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Contadores/contador-16.png)
