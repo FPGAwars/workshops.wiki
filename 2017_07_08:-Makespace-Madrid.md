@@ -121,6 +121,8 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
       * [Comparador de igualdad para N bits](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#comparador-de-igualdad-para-n-bits) 
       * [Comparador de mayor que para N bits](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#comparador-de-mayor-que-para-n-bits)
   * [Contadores](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#contadores)
+    * [Contadores ascendentes de 4 bits](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#contadores-ascendentes-de-4-bits)
+
 
 # Herramientas y material
       
