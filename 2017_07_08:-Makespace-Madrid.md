@@ -123,6 +123,7 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
   * [Contadores](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#contadores)
     * [Contadores ascendentes de 4 bits](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#contadores-ascendentes-de-4-bits)
       * [Contador básico](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#contador-b%C3%A1sico)
+      * [Contador con entrada de reset síncrono](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid#contador-con-entrada-de-reset-s%C3%ADncrono)
 
 
 # Herramientas y material
