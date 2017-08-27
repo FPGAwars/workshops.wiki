@@ -2154,6 +2154,115 @@ El **comparador de 4 bits** está formado a partir de **3 comparadores de 2 bits
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Comparadores/comparador-27.png)
 
+## Contadores
+
+Los contadores son componentes **muy importantes** en los circuitos digitales. Los usamos para medir el tiempo, generar señales de diferentes frecuencias, recorrer memorias, generar secuencias, contar pulsos... se usan en prácticamente todos los **periféricos**: controladores de servos, generadores de pwm, unidades de comunicaciones, temporizadores, etc, y todos los **microprocesadores** llevan uno para leer las instrucciones de memoria: el contador de programa
+
+Al igual que los registros, los contadores son de **N bits**, y funcionan con el **flanco de subida** (o bajada) del reloj. Al llegar el flanco, actualizan su valor
+
+Según cómo realizan la cuenta, hay tres tipos de contadores: **ascendentes**, **descendentes** y **ascendentes/descendentes**. Según el tipo de cuenta, pueden ser naturales o **módulo M**. Los primeros cuentan hasta llegar al número máximo según los bits (2 elevano a N, menos 1). Los segundo realizan la cuenta de **0** hasta **M-1**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Contadores/contador-17.png)
+
+Todas estas variadades, además, según el **tipo de entradas** que tengan pueden ser **básicos**, con **reset síncrono**, con **entrada de cuenta** o **ambas**
+
+### Contadores ascendentes de 4 bits
+
+Describiremos **cuatro tipos de contadores ascendentes**: contador **básico**, **básico con entrada de reset síncrona**, con **entrada de cuenta**, y con **entrada de cuenta** y **reset síncrono**:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Contadores/contador-10.png)
+
+#### Contador básico
+
+Empezaremos con un **contador básico**: uno de 4 bits, que **inicialmente** tiene almacenado el valor **0** y se **incrementa** en cada **flanco de subida** de la **entrada de reloj**
+
+Este es un **circuito de prueba** que muestra una cuenta en binario en 4 leds de la Icezum Alhambra. El contador se incrementa en cada segundo
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Contadores/contador-01.png)
+
+La **entrada de reloj** está conectada a un **corazón de 1Hz** (1 pulso/segundo) de manera que se incrementa cada segundo
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Contadores/contador-03.gif)
+
+El **contador de 4 bits** se construye a partir de un **registro de 4 bits**, que almacena la cuenta actual. Inicialmente tiene el valor 0. Su salida se pasa por un **bloque de incremento**, de forma que por su entrada se tiene siempre el siguiente valor incrementando. Al llegar el pulso de reloj, se captura el nuevo valor en el registro. La salida de este registro es la que se saca hacia el exterior: contiene el valor actual de la cuenta
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Contadores/contador-02.png)
+
+#### Contador con entrada de reset síncrono
+
+Igual que en los registros, los contadores pueden tener una **entrada de reset síncrono**. Cuando esta entrada se pone a 1 y llega un flanco de reloj, se **inicializan a 0**. Mientras que rst esté activado, el contador no cuenta. Este es un **circuito de prueba**:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Contadores/contador-04.png)
+
+Se **implementa** igual que el contador básico, pero usando un **registro de 4 bits con entrada de reset**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Contadores/contador-05.png)
+
+#### Contador con entrada de cuenta
+
+Los ejemplos mostrados anteriormente **NO** cumplen las **reglas del diseño síncrono**, donde sólo puede haber **una única señal de reloj**. La señal que sale del corazón se introduce por la entrada de reloj del contador, y esto viola la norma. Para circuitos simples no hay mayor problema, sin embargo para diseños más complejos hay que respetar esta norma. Para ello se utilizan **contadores con entrada de cuenta** (cnt). El contador se incrementa cuando la señal de cuenta está a 1 y llega un pulso de reloj. Este es el **circuito de ejemplo**:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Contadores/contador-06.png)
+
+Ahora la señal de 1Hz del corazón se introduce por la **entrada cnt del contador**, y se **cumplen** las reglas del diseño síncrono. El funcionamiento del circuito es similar al del contador básico. La única diferencia es que la señal que entre por cnt debe ser **un pulso de anchura igual a la del reloj del sistema**, ya que sino el contador se incrementará en más de 1 unidad (si el pulso tiene una anchura de 4 ciclos de reloj, el contador se incrementará 4 veces)
+
+Es contador se implementa con un **registro con entrada de load**, al que se le conecta la entrada de cuenta. Cada vez que se recibe un pulso por cnt, y llega un flanco de reloj, el registro se carga con el nuevo valor incrementado
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Contadores/contador-07.png)
+
+#### Contador con entrada de cuenta y de reset
+
+Y podemos combinar la entrada de **cuenta** y la de **reset**. Este es el **circuito de ejemplo**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Contadores/contador-08.png)
+
+Es un **contador manual**, que cuenta las veces que se aprieta el pulsador **SW1**. Al apretar **SW2** se hace un **reset** y se vuelve a **0**
+
+El contador se implementa igaul que los anteriores, pero usando un **registro de 4 bits** con entrada de **load** y **reset**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Contadores/contador-09.png)
+
+### Contador descendente de 4 bits
+
+Los **contadores descendentes** son iguales que los ascendentes, pero realizan la **cuenta hacia atrás**, comenzando también por **0**. Tenemos las mismos 4 tipos, pero sólo mostraremos el contador descendente con **entrada de cuenta**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Contadores/contador-11.png)
+
+Se **implementa** igual que el ascendente, pero ahora usando un **decrementador** en vez de un incrementador
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Contadores/contador-12.png)
+
+### Contador ascendente/descendete de 4 bits
+
+Ambos tipos de contadores: ascendentes y descendentes, se pueden combinar en uno que haga las dos operaciones según el valor de su **entrada down**. Cuando **down=1**, es descendete, y cuando **down=0** es ascendente. Este es el **circuito de ejemplo**:
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Contadores/contador-13.png)
+
+El contador empieza desde **0**, contando hacia arriba. Al apretar el pulsador **SW1**, se cambia a **modo descendente**. El modo actual se muestra por el **LED7**: 0 es ascendente y 1 descendente
+
+Se **implementa** con un **sumador de 4 bits**, en el que por un lado se introduce la salida del registro y por el otro un dato de 4 bits que viene de un **multiplexor**, y que puede ser **-1** ó **1** según lo que esté seleccionado. Cuando se selecciona su entrada 0, se envía el 1 por lo que se incrementa el valor actual. Cuando se selecciona la entrada 1, se envía -1 y se decrementa. Esta pata de selección es la entrada **down** contador
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Contadores/contador-14.png)
+
+### Contador módulo M de 4 bits
+
+Los contadores de **N bits** cuentan entre **0 y 2^N -1**. Los contadores **módulo M** lo hacen entre **0 y M-1**. Son muy útiles para generar señales de cualquier frecuencia, entre otras cosas. Por ejemplo, un contador de 4bits realiza la cuenta entre 0 y 15. Un contador **módulo 10** cuenta entre **0** y **9**
+
+Además de la salida con la cuenta, tiene una **salida de 1 bit** que indica que han llegado hasta el **tope** (M-1), y que vuelve a comenzar desde **0**
+
+Este es un **circuito de pruebas**, de un contador **módulo 10**, con **entrada de cuenta**
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Contadores/contador-15.png)
+
+Se usa un **corazón de 1Hz**, por lo que la cuenta se actualiza cada segundo. Cuenta de 0 a 9. En el décimo segundo vuelve a **0**
+
+El **contador módulo M de 4 bits** está **implementado** a partir de un **contador de 4**, con **reset síncrono** cuya salida se **compara** con el número **M**. Si son iguales, se activa la señal de reset del contador para que vuelva a 0.
+
+![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/avanzado/Contadores/contador-16.png)
+
+## Corazón de 1Hz
+
+
 ### TODO
 
 
