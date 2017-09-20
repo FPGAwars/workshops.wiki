@@ -153,7 +153,7 @@ Dejaremos instalado y configurado el programa Icestudio. Estos pasos **sólo hay
 
 Elegir la opción de 64 ó 32 bits, según el ordenador que se tenga:
 
-* **GNU/Linux**: ([AppImage-64bits](https://github.com/FPGAwars/icestudio/releases/download/0.3.0/icestudio-0.3.0-linux64.AppImage)) o  ([AppImage-32bits](https://github.com/FPGAwars/icestudio/releases/download/0.3.0/icestudio-0.3.0-linux32.AppImage))
+* **GNU/Linux**: ([icestudio-0.3.0-linux32.zip](https://github.com/FPGAwars/icestudio/releases/download/0.3.0/icestudio-0.3.0-linux32.zip)) o  ([icestudio-0.3.0-linux64.zip](https://github.com/FPGAwars/icestudio/releases/download/0.3.0/icestudio-0.3.0-linux64.zip]))
 
 * **Mac**: ([dmg-64bits](https://github.com/FPGAwars/icestudio/releases/download/0.3.0/icestudio-0.3.0-osx64.dmg))
 
@@ -161,13 +161,13 @@ Elegir la opción de 64 ó 32 bits, según el ordenador que se tenga:
 
 ### Paso 2: Ejecutar el instalador
 
-* **GNU/Linux**: Paso no necesario. Pasar al siguiente paso
+* **GNU/Linux**: Paso no necesario en Linux
 * **Mac**: ??
 * **Windows**: Arrancar el instalador, y en las opciones que aparecen apretar siempre en la tecla siguiente
 
 ### Paso 3: Arrancar Icestudio
 
-* **GNU/LInux**: Dar permisos de escritura al fichero descargado en el paso 1 y ejecutarlo
+* **GNU/LInux**: Descromprimir el fichero .zip. Entrar en la carpeta creada y ejecutar icestudio
 * **Mac**: ???
 * **Windows**: Buscar por la aplicación Icestuddio recién instalada, y ejecutarla
 
