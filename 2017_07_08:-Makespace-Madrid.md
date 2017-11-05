@@ -135,11 +135,11 @@ Introducción al diseño de circuitos digitales usando **Icestudio** y la placa 
 
 |     |      |
 |-----|------|
-| [[https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/contenido/icestudio-logo.jpg|width=250px]] | [Icestudio 0.3](https://github.com/FPGAwars/icestudio/releases/tag/0.3.0). Entorno gráfico, libre y multiplataforma, para trabajar con placas con FPGAs libres
-| [[https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/contenido/inkscape_logo.png|width=250px]] | [Inkscape](https://inkscape.org/) Programa libre y multiplataforma para dibujo vectorial
-| [[https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/contenido/icezum-alhambra.jpg|width=250px]] | [Placa Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki). Tarjeta entrenadora con FPGA libre |
-| [[https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/contenido/Servo-futaba-3003-2.jpg|width=250px]] | Servo Futaba 3003 o compatible
-| [[https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/contenido/sensor-ir.jpg|width=250px]] |Sensor de Infrarrojos de 5v, con 3 pines: vcc, gnd y señal
+| [[https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/contenido/icestudio-logo.jpg]] | [Icestudio 0.3](https://github.com/FPGAwars/icestudio/releases/tag/0.3.0). Entorno gráfico, libre y multiplataforma, para trabajar con placas con FPGAs libres
+| [[https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/contenido/inkscape_logo.png]] | [Inkscape](https://inkscape.org/) Programa libre y multiplataforma para dibujo vectorial
+| [[https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/contenido/icezum-alhambra.jpg]] | [Placa Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki). Tarjeta entrenadora con FPGA libre |
+| [[https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/contenido/Servo-futaba-3003-2.jpg]] | Servo Futaba 3003 o compatible
+| [[https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/wiki/contenido/sensor-ir.jpg]] |Sensor de Infrarrojos de 5v, con 3 pines: vcc, gnd y señal
 
 # Parte I: Instalación de las herramientas software
 
