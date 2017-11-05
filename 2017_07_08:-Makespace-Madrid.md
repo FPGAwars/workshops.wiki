@@ -14,6 +14,9 @@
 
 ![](https://github.com/FPGAwars/workshops/raw/master/2017-07-08-makespace-madrid/images/makespacemadrid_w2-logo.png)
 
+## Colección
+* [makespace-17.zip](https://github.com/FPGAwars/workshops/blob/master/2017-07-08-makespace-madrid/makespace-17.zip): Colección usada para el taller
+
 ## Resumen
 
 Introducción al diseño de circuitos digitales usando **Icestudio** y la placa **Icezum Alhambra**, con un enfoque puramente práctico. Se comienza por lo más sencillo: encender un led y se van introduciendo otros elementos gradualmente. Se utilizan servos y sensores de IR para **hacer pequeños automatismos**
